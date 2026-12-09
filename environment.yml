@@ -1,0 +1,33 @@
+# Environment specification for reproducing the crtX analyses.
+#
+# Versions are those recorded in docs/methods.md and in the project
+# virtual environments at analysis time (December 2026). Items marked
+# "not recorded" were used but their exact version was not logged by
+# the original runs; the analyses are not expected to be sensitive to
+# their patch versions.
+name: crtx-repro
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  # External command-line tools (versions as recorded in docs/methods.md)
+  - hmmer=3.4          # profile-HMM searches (Aug 2023 release)
+  - mafft=7.526        # CrtX alignment
+  - iqtree=2.3.6       # ML trees, UFBoot / SH-aLRT, AU test
+  - ncbi-datasets-cli  # input re-download (scripts/refetch_inputs.py); version not recorded
+  # Python stack (from the project .venv, pip freeze, 2026-12)
+  - python=3.12.3
+  - pip
+  - pip:
+      - biopython==1.88
+      - DendroPy==5.1.3
+      - numpy==2.5.5
+      - pandas==3.1.2
+      - scipy==1.18.1
+      - python-dateutil==4.0.0
+      # matplotlib: used by the figure-generation scripts
+      # (scripts/screen25/, screen26/, screen27/, screen29/);
+      # exact version not recorded.
+# Reference data (not installable; see REPRODUCE.md step 0):
+#   - NCBI reference genomes, frozen 2026-12-06 (see data/ ledgers)
+#   - GTDB release r232 (host species tree and taxonomy)

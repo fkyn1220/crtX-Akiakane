@@ -1,0 +1,400 @@
+accession	species	family	cluster_type	crtE	crtB	crtI	crtY	crtZ_position	crtW	cco	complete_genome	replicon
+ALB64063.1	Cronobacter condimenti	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+ALB68152.1	Cronobacter dublinensis	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+ALB69421.1	Cronobacter muytjensii	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+ALX77279.1	Cronobacter malonaticus	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+PQX74685.1	Cronobacter sakazakii	Enterobacteriaceae	部分	P	P	P	P	別座位	不在	なし		未判定
+CBA33697.1	Cronobacter turicensis	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+STD15021.1	Cronobacter universalis	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KGT86042.1	Enterobacter cancerogenus	Enterobacteriaceae	部分	P	P	P	P	別座位	不在	なし		未判定
+WP_479403243.1	Pantoea folii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001354268B	Pantoea sp. Taur	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024B567E0	Pantoea sp. EABMAA-21	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI000BC57199	Pantoea sp. GL120224-02	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001322DC64	Pantoea sp. Seng	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KJV45524.1	Pantoea sp. BL1	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KJV28201.1	Pantoea sp. SM3	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001909CAAA	Pantoea sp. S61	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00190DBD75	Erwinia sp. S59	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABX0RPD4	Candidatus Pantoea communis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00190ABBED	Erwinia sp. S63	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PJZ07563.1	Pantoea rodasii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABX0QV54	Candidatus Pantoea formicae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ORM70154.1	Pantoea rwandensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00073E4759	Type-D symbiont	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024B60056	Pantoea sp. EA-12	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AAZ73128.1	Enterobacteriaceae bacterium DC260	Enterobacteriaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+A0A286DPG1	Candidatus Pantoea floridensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0031F5A63A	Pantoea sp. BRR-3P	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A1I3Z463	Candidatus Pantoea symbiotica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002156F8ED	Pantoea sp. SOD02	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002B21A57B	Pantoea sp. S18	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0015CED8FE	Enterobacter sp. Sphag1F	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PLR25773.1	Pantoea endophytica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0017817426	Pantoea sp. PNT03	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0022378591	Pantoea sp. JK	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C2F2F36	Pantoea sp. GbtcB22	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C97D936	Pantoea sp. DY-15	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C94F2C7	Pantoea sp. DY-5	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABV2DZD0	Pantoea leporis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI000DA2479A	Pantoea sp. AG1095	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024135337	Pantoea sp. X85	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024530C5F	Pantoea sp. SS70	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABT1VRD0	Pantoea trifolii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C96F209	Pantoea sp. DY-17	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABU8Q1C3	Pantoea nemavictus	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KNC05528.1	Pantoea sp. RIT-PI-b	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0002711E06	Pantoea sp. GM01	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AAZ73140.1	Enterobacteriaceae bacterium DC416	Enterobacteriaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+XIH04511.1	Pantoea sp. SGAir0418	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+KTR98259.1	Pantoea dispersa	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0010A7A19E	Pantoea sp. R102	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001BFF1BC7	Pantoea sp. B270	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OWS74288.1	Pantoea sp. VS1	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PPC69419.1	Pantoea sp. ICBG 828	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_058776106.1	gamma proteobacterium	未分類	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001419F053	Pantoea sp. Ap-870	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PPC71745.1	Pantoea sp. ICBG 985	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+XIH80563.1	Pantoea sp. SGAir0175	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+XIH61799.1	Pantoea sp. SGAir0184	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+UPI0014198431	Pantoea sp. Cy-640	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0035690E5A	Pantoea sp. WEP	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A518XIY2	Candidatus Pantoea soli	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+ORM73339.1	Pantoea wallisii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABS1Z5G1	Pantoea eucrina	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AJA71152.1	Pantoea sp. PSNIH1	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+OIX98283.1	Pantoea sp. Ae16	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PPC62160.1	Pantoea sp. ICBG 1758	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI000D360B98	Pantoea sp. RIT413	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00141A4B4B	Pantoea sp. Acro-807	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0012327098	Pantoea sp. M_9	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0026F13085	Pantoea sp. SIMBA_079	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AAZ73147.1	Enterobacteriaceae bacterium DC413	Enterobacteriaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+POW55325.1	Candidatus Pantoea alvi	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CAK6500851.1	Pantoea sp. Nvir	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+A0AAJ5UC21	Pantoea piersonii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+PNK70296.1	Pantoea sp. FDAARGOS_194	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_096074187.1	Pantoea septica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003DA046F7	Pantoea phyllosphaerae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OQP30621.1	Pantoea latae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A3N4NKL1	Candidatus Pantoea deserta	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0AB34CMP4	Candidatus Pantoea gossypiicola	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PXW15555.1	Pantoea sp. JKS000250	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0005356198	Pantoea sp. 9140	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_222925828.1	Pantoea alfalfae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_161735409.1	Pantoea citricola	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0021A85797	Pantoea sp. XY16	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+SFO06972.1	Candidatus Pantoea varia	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003EBBCF89	Candidatus Pantoea rara	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003AEE1D9C	Pantoea sp. R13S299	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024B9AB4A	Pantoea sp. Lij88	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABY2ZJR7	Pantoea eucalypti	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AWP34749.1	Pantoea vagans	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+UPI00177D3271	Pantoea sp. PNT01	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ABE77351.1	Pantoea sp. C1B1Y	Erwiniaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+WP_115758208.1	Pantoea pleuroti	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00142D7992	Pantoea sp. EKM10T	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KOA70011.1	Pantoea sp. CFSAN033090	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003EB9BDC3	Pantoea sp. Lu_F5_004	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00117D0A5A	Pantoea sp. paga	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001AA818F9	Pantoea sp. 1B4	Erwiniaceae	完全	P	P	D	P	クラスター内	不在	なし		未判定
+UPI00221E5079	Pantoea sp. JV6	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0022208E78	Pantoea sp. RG18	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001CBCC99A	Pantoea sp. OVA07A	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABT9T8V1	[Curtobacterium] plantarum	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002FFF3558	Pantoea sp. Haah2121	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A506QH67	Pantoea deleyi	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_427105442.1	Pantoea bangladeshensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003CFF70A5	Pantoea sp. NSTU24	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PZL95682.1	Pantoea graminicola	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ACS9WJU8	Pantoea phosphatilytica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KKB03162.1	Pantoea anthophila	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PZL89959.1	Pantoea sp. ARC270	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+VXC62996.1	Pantoea brenneri	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OXM20242.1	Pantoea sp. AV62	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ORM55917.1	Pantoea conspicua	Erwiniaceae	完全	P	P	D	P	クラスター内	不在	なし		未判定
+AAA21261.1	Pantoea agglomerans	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OAE03913.1	Pantoea sp. OXWO6B1	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+TWD38332.1	Pantoea sp. SJZ147	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+RKT90593.1	Pantoea allii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OWY75477.1	Pantoea sp. AMG 501	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PWW14062.1	Pantoea sp. AG702	Erwiniaceae	部分	P	P	P	P	別座位	不在	なし		未判定
+UPI003CF3D081	Pantoea sp. EEL5	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+XIH30779.1	Pantoea ananatis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+PXV74150.1	Pantoea sp. PNA 03-3	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+TDS67796.1	Pantoea sp. PNA 14-12	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ARF52664.1	Pantoea stewartii	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+XIH70789.1	Pantoea sp. SGAir0180	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+XIH66216.1	Pantoea sp. SGAir0183	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+XIH51269.1	Pantoea sp. SGAir0215	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+A0ACH3NDJ7	Pantoea phytostimulans	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		プラスミド
+WP_215848554.1	Candidatus Pantoea bituminis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0022AEE43B	Pantoea sp. LMR881	Erwiniaceae	完全	P	P	P	D	クラスター内	不在	候補あり		未判定
+A0ABS5T484	Rosenbergiella australiborealis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_071432229.1	Rosenbergiella collisarenosi	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABS5SXS9	Rosenbergiella gaditana	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PIJ45581.1	Tatumella sp. OPLPL6	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_241646143.1	Rosenbergiella metrosideri	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KYP94099.1	bacteria symbiont BFo2 of Frankliniella occidentalis	未分類	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0006647A84	Rosenbergiella epipactidis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+SEQ33285.1	Rosenbergiella nectarea	Erwiniaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+A0ABX0RKE8	Candidatus Pantoea multigeneris	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABR9FZ80	Halomonas colorata	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00035E2162	Vreelandella zhanjiangensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ACC5VQR9	Vreelandella aquamarina	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PRY66827.1	Vreelandella songnenensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A365TQ34	Vreelandella sulfidaeris	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A3S0W3N5	Vreelandella nanhaiensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A3S0YL35	Vreelandella populi	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABT2EH42	Halomonas dongshanensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABS8DP62	Vreelandella malpeensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0020A10DE2	Halomonas sp. 707D4	Halomonadaceae	判定不能	PD	P	P	PD	不明	不在	なし		未判定
+UPI00209C7363	Halomonas sp. 707D7	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0037457B04	Halomonas sp. HNIBRBA4712	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0021E36321	Halomonas sp. GD1P12	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+UPI0028988034	Halomonas sp. PAMB 3232	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+UPI00289E4373	Halomonas sp. PAMB 3264	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+UPI003793FA94	Halomonas sp. HMF6819	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_447957190.1	Vreelandella halophytica	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+WP_447527792.1	Vreelandella mediterranea	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_447555309.1	Vreelandella xerophytica	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+ASL27116.1	Azotobacter chroococcum	Pseudomonadaceae	完全	PD	PD	P	P	クラスター内	不在	なし		染色体
+WP_152389290.1	Azotobacter salinestris	Pseudomonadaceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+WP_376948816.1	Azorhizophilus paspali	Pseudomonadaceae	完全	PD	PD	PD	P	クラスター内	不在	なし		未判定
+WP_386360964.1	Stutzerimonas tarimensis	Pseudomonadaceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+PZP23004.1	Pseudomonas kuykendallii	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+SPZ08513.1	Pseudomonas luteola	Pseudomonadaceae	完全	P	P	PD	P	クラスター内	不在	なし		未判定
+WP_188865775.1	Pseudomonas asuensis	Pseudomonadaceae	完全	P	P	PD	P	クラスター内	不在	なし		未判定
+WP_145143001.1	Pseudomonas duriflava	Pseudomonadaceae	完全	P	P	PD	P	クラスター内	不在	なし		未判定
+WP_150338429.1	Pseudomonas oryzihabitans	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+OYT83639.1	Pseudomonas sp. PGPPP4	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+WP_133859454.1	Pseudomonas aestiva	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし	完全	未判定
+WP_280307006.1	Pseudomonas flavocrustae	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+SEO52842.1	Pseudomonas sp. Snoq117.2	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+WP_338546534.1	Pseudomonas benzopyrenica	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし	完全	未判定
+KUM44765.1	Pseudomonas sp. EpS/L25	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+WP_058787330.1	Pseudomonas rhizoryzae	Pseudomonadaceae	完全	PD	P	PD	P	クラスター内	不在	なし		未判定
+WP_106476893.1	Phytohalomonas tamaricis	Halomonadaceae	単独型	PD	PD	PD	D	別座位	不在	なし		未判定
+WP_210272665.1	Chthonobacter rhizosphaerae	Pleomorphomonadaceae	完全	PD	PD	PD	P	クラスター内	保有	なし		未判定
+KJJ64712.1	Pseudomonas sp. 10B238	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PKG94812.1	Pseudomonas sp. Choline-3u-10	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AZZ46951.1	Pseudomonadaceae bacterium SI-3	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+VXC12535.1	Pseudomonas sp. 9Ag	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_448258904.1	Stutzerimonas tianxiuensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_243604121.1	Stutzerimonas marianensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_122163577.1	Stutzerimonas zhaodongensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OCX98829.1	Pseudomonas sp. K35	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KJS80883.1	[Pseudomonas] sp. BICA1-14	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+SFJ42247.1	Stutzerimonas kunmingensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CEG54859.1	Stutzerimonas xanthomarina	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ESQ99408.1	Stutzerimonas chloritidismutans	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KRW66554.1	Pseudomonas sp. TTU2014-105ASC	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+AWM60240.1	Stutzerimonas stutzeri	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし	完全	染色体
+WP_122097853.1	Pseudomonas songnenensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AHY41271.1	Stutzerimonas decontaminans	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+GCA54299.1	Pseudomonas sp. SCT	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AWT12574.1	Stutzerimonas frequens	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし	完全	染色体
+OHC16758.1	Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	未分類	完全	PD	D	P	P	クラスター内	不在	なし		未判定
+WP_037023996.1	Pseudomonas saudiphocaensis	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし	完全	未判定
+WP_120994739.1	Stutzerimonas urumqiensis	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+WP_138406892.1	Stutzerimonas nosocomialis	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+A0A917PRY0	Pseudomonas matsuisoli	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KIP87005.1	Stenotrophomonas maltophilia	Lysobacteraceae	ほぼ完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+PKH74193.1	Stenotrophomonas sp. Betaine-02u-21	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+PKH94606.1	Stenotrophomonas sp. Bg11-02	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+PKH69701.1	Stenotrophomonas sp. Betaine-02u-23	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+WP_191768544.1	Stenotrophomonas lacuserhaii	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+A0A8J7VUR7	Coralloluteibacterium stylophorae	Lysobacteraceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ATD67888.1	Luteimonas chenhongjianii	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	なし	完全	染色体
+WP_129472336.1	Pseudoxanthomonas composti	Lysobacteraceae	完全	PD	PD	P	P	クラスター内	不在	候補あり		未判定
+ASR43375.1	Xanthomonas citri	Lysobacteraceae	完全	PD	P	P	P	クラスター内	不在	候補あり	完全	染色体
+PBJ81573.1	Lysobacteraceae bacterium NML93-0399	Lysobacteraceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A1H1Z0C9	Halopseudomonas xinjiangensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+UPI001CC0A2A2	Pseudomonas nanhaiensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+WP_188636791.1	Halopseudomonas pertucinogena	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+UPI0004ED7C47	Pseudomonas saudimassiliensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABS6ZJ09	Billgrantia antri	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+A0ACH1WVK1	Halomonas kashgarensis	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		染色体
+WP_445212332.1	Billgrantia hypersalina	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+UPI003DA52A11	Billgrantia sp. C5P2	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし	完全	未判定
+SFU77846.1	Halomonas korlensis	Halomonadaceae	完全	P	P	P	P	クラスター内	保有	なし		未判定
+WP_111413571.1	Billgrantia lactosivorans	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+WP_043529730.1	Litchfieldella xinjiangensis	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+WP_183325278.1	Halomonas cerina	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+WP_160418965.1	Vreelandella zhuhanensis	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+WP_147182764.1	Pistricoccus aurantiacus	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし	完全	未判定
+A0ABV7LZZ0	Modicisalibacter luteus	Halomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+TDX31689.1	Modicisalibacter xianhensis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_459866948.1	Halomonas shantousis	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_136550273.1	Hydrocarboniclastica marina	Alteromonadaceae	完全	PD	PD	P	P	クラスター内	U	なし		未判定
+UPI0012392E1C	Pseudomonas profundi	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+UPI0013A76C38	Pseudomonas sp. OIL-1	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし	完全	未判定
+UPI00123C0106	Pseudomonas saliphila	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+WP_458984085.1	Pseudomonas cistanchae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A1I3NLI5	Phytopseudomonas argentinensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CAH0176538.1	Pseudomonas sp. Bi70	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00178452C0	Pseudomonas sp. PDM12	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00280820F8	Pseudomonas sp. G34	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0032EC7F74	Pseudomonas sp. MGal98	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A1M7J389	Phytopseudomonas punonensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A1I1W3Y7	Phytopseudomonas straminea	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0017877B04	Pseudomonas sp. PDM11	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C46B225	Pseudomonas sp. sia0905	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0004BA3714	Pseudomonas sp. URMO17WK12:I4	Pseudomonadaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+UPI0011AD80E1	Pseudomonas sp. AG1028	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002363A220	Pseudomonas sp. CNPSo 3701	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OLU16918.1	Pseudomonas sp. PA1(2017)	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OLU33828.1	Pseudomonas sp. PA27(2017)	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OLU29410.1	Pseudomonas sp. PA15(2017)	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A7Y9XK56	Phytopseudomonas flavescens	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+WP_084303261.1	Pseudomonas flavescens	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001CEE01D0	Pseudomonas sp. MM211	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+WP_092369422.1	Phytopseudomonas seleniipraecipitans	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0A7X1KRW7	Pseudomonas baltica	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CAI3788810.1	Pseudomonas sp. MM227	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+UPI00178610C2	Pseudomonas sp. CFBP 13727	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0017866B6D	Pseudomonas sp. CFBP 8771	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00177FDAF9	Pseudomonas sp. CFBP 13602	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0017864471	Pseudomonas sp. CFBP 13710	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001780608E	Pseudomonas sp. CFBP 8758	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00177E8734	Pseudomonas sp. CFBP 13719	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABR9BXK6	Pseudomonas coleopterorum	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003392E57E	Pseudomonas sp. PvP001	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+KQQ62835.1	Pseudomonas sp. Leaf129	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KNC15972.1	Pseudomonas sp. RIT-PI-a	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00249A0014	Pseudomonas sp. PS01301	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AIS18187.1	Pseudomonas rhizosphaerae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+AMA45862.1	Pseudomonas alabamensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+WP_181131912.1	Pseudomonas capeferrum	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	候補あり		未判定
+AIR90893.1	Pseudomonas cremoricolorata	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	染色体
+WP_322463695.1	Pseudomonas gebzensis	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし		未判定
+WP_413047528.1	Pseudomonas phoenicis	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	未判定
+WP_304485336.1	Pseudomonas boreofloridensis	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	U	なし		未判定
+VVM79181.1	Pseudomonas fluorescens	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし		未判定
+POF89159.1	Pseudomonas putida	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし		未判定
+AUF96234.1	Pseudomonas sp. 02C 26	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	染色体
+WP_181107112.1	Pseudomonas plecoglossicida	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし		未判定
+WP_447734321.1	Pseudomonas shirazensis	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	未判定
+AVF57799.1	Pseudomonas fulva	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	染色体
+BBA66854.1	Pseudomonas sp. Akiakane	Pseudomonadaceae	Akiakane専用区分	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+CRN08096.1	Pseudomonas sp. URMO17WK12:I11	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし	完全	染色体
+AQW68451.1	Pseudomonas parafulva	Pseudomonadaceae	完全	PD	D	P	P	クラスター内	不在	なし	完全	染色体
+UPI001913F821	Pseudomonas sp. S36	Pseudomonadaceae	完全	PD	PD	P	P	クラスター内	不在	なし		未判定
+SYX90666.1	Pseudomonas reidholzensis	Pseudomonadaceae	完全	P	D	P	P	クラスター内	不在	なし		未判定
+WP_186553249.1	Pseudomonas urmiensis	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+A0ABS4C3G0	Pseudomonas alliivorans	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KTC12227.1	Pseudomonas marginalis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABU7ND11	Pseudomonas viridiflava	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00090EE798	Pseudomonas asturiensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ORC62104.1	Pseudomonas floridensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_231654335.1	Pseudomonas californiensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_007253232.1	Pseudomonas cannabina	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KPB71265.1	Pseudomonas syringae group genomosp. 3	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ONH52343.1	Pseudomonas cedrina	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_169375018.1	Pseudomonas azadiae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_110951263.1	Pseudomonas bohemica	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+OCX24847.1	Pseudomonas graminis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_237253163.1	Pseudomonas petrae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABR9A4H9	Pseudomonas lutea	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002553C297	Pseudomonas sp. ME-P-057	Pseudomonadaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+WP_243247522.1	Pseudomonas maioricensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+YAF60419.1	Pseudomonas sp. E102	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+WP_420763614.1	Pseudomonas algeriensis	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KFE56476.1	Pseudomonas syringae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KQQ60042.1	Pseudomonas sp. Leaf127	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_109513608.1	Pseudomonas ovata	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABX0YGH5	Pseudomonas quercus	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+WP_483831416.1	Pseudomonas artemisiae	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0015E3F3E2	Pseudomonas japonica	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0021DAB178	Pseudomonas sp. RIT-PI-S	Pseudomonadaceae	完全	PD	P	P	P	クラスター内	不在	なし		未判定
+UPI0005916C79	Pseudomonas massiliensis	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+UPI003CF47F9F	Pseudomonas sp. DC3200b2	Pseudomonadaceae	完全	P	PD	P	P	クラスター内	不在	なし		未判定
+A0ABR7Z1D4	Pseudomonas typographi	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001F2C1AAE	Pseudomonas sp. KNUC1026	Pseudomonadaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+OHZ03211.1	Salinicola sp. MIT1003	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CAO1659581.1	Salinicola sp. NYA28a	Halomonadaceae	ほぼ完全	PD	P	P	P	クラスター内	不在	なし		染色体
+WP_110635334.1	Salinicola salarius	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_110687723.1	Salinicola aestuarinus	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_110669151.1	Salinicola halophilus	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_251979126.1	Salinicola avicenniae	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_189446108.1	Salinicola rhizosphaerae	Halomonadaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UCB32635.1	Duffyella gerundensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+A0ABV4E3D1	Erwinia aeris	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABW7CHT4	Erwinia plantamica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_301250882.1	Erwinia artemisiae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0035224895	Erwinia sp. STN24	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00264D58C2	Erwinia wuhanensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003008B84D	Erwinia sp. CGal63	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0036D25F8B	Pantoea sp. sgz302252	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_246759543.1	Erwinia phyllosphaerae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0011BDCB7B	Pantoea sp. CCBC3-3-1	Erwiniaceae	完全	P	P	PD	P	クラスター内	不在	なし		未判定
+UPI0031833A0D	Pantoea sp. MBD-2R	Erwiniaceae	完全	P	P	PD	P	クラスター内	不在	なし	完全	未判定
+A0AA50DH37	Erwinia pyri	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+UPI003192E626	Erwinia magellanica	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI00299073AA	Erwinia sp. MMLR14_017	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003195650A	Erwinia psychrophila	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003D16F193	Pantoea sp. FN060301	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+UPI00055618D3	Erwinia oleae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0005576F57	Erwinia sp. 9145	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+A0ABY7HSS9	Rouxiella chamberiensis	Yersiniaceae	完全	P	P	P	D	クラスター内	不在	なし	完全	染色体
+UPI002FC81E3A	Rouxiella sp. T17	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PLR54309.1	Chimaeribacter arupi	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABS5JEK7	Nissabacter archeti	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PLR38752.1	Chimaeribacter californicus	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+PLR39353.1	Chimaeribacter coloradensis	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABP2ZIV4	Enterobacter cloacae	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AST69143.1	Kosakonia cowanii	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+UPI003D1FFB87	Kosakonia sp. 1610	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0024499330	Kosakonia sp. HypNH10	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI000F60AB2E	Kosakonia sp. CCTCC M2018092	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+KNC08449.1	Klebsiella sp. RIT-PI-d	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+POP49411.1	Superficieibacter electus	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0018844944	Superficieibacter sp. 1612_C1	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0039BFED48	Superficieibacter sp. BNK-5	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+UPI0023E1B4B2	Superficieibacter sp. HKU1	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002B2F9966	Leclercia adecarboxylata	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+A0ABS7RWB7	Leclercia barmai	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+UPI001106D3EF	Enterobacter sp. MF024	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+UPI0012E1DA79	Leclercia sp. 119287	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし	完全	未判定
+UPI001E437D44	Leclercia sp. G3L	Enterobacteriaceae	単独型	PD	P	P	P	別座位	不在	なし		未判定
+A0ABX8K0P2	Leclercia pneumoniae	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし	完全	染色体
+AUY40247.1	Leclercia sp. LSNIH3	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		染色体
+POW71511.1	Leclercia sp. LSNIH4	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+AUU86779.1	Leclercia sp. LSNIH1	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		染色体
+POV33550.1	Leclercia sp. LSNIH5	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+POW65811.1	Leclercia sp. LSNIH2	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+POU78194.1	Leclercia sp. LSNIH6	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+POW52939.1	Leclercia sp. LSNIH8	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+POU76243.1	Leclercia sp. LSNIH7	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし		未判定
+UPI000DF25D04	Leclercia sp. W6	Enterobacteriaceae	単独型	P	P	P	P	別座位	不在	なし	完全	未判定
+A0ABV4ACG3	Pseudenterobacter timonensis	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+VYT80889.1	Phytobacter massiliensis	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+ARJ41356.1	Pantoea alhagi	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+UPI003CF7D8CE	Pantoea sp. FN0302	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003CF16C4E	Pantoea sp. FN0305	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI003CE7431E	Pantoea sp. FN0307	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002856F30A	Mixta sp. BE291	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI0023B8C448	Mixta sp. Marseille-Q2659	Erwiniaceae	ほぼ完全	PD	P	P	D	クラスター内	不在	なし		未判定
+OLR19596.1	Enterobacter kobei	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001C46435F	Enterobacter sp. ENT03	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI002ABEA093	Enterobacter sp. PGRG2	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	未判定
+KAF0858414.1	Mixta calida	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AIX75037.1	Pantoea sp. PSNIH2	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+POU41207.1	Pantoea sp. PSNIH5	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+POU70319.1	Pantoea sp. PSNIH4	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+POY65699.1	Pantoea sp. PSNIH3	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+AUX92180.1	Mixta gaviniae	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし	完全	染色体
+QHM73849.1	Mixta intestinalis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+A0A506VF87	Mixta tenebrionis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+QHM76864.1	Mixta theicola	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
+SFR11360.1	Enterobacter sp. kpr-6	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+POU04019.1	Escherichia sp. ESNIH1	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+STQ61412.1	Pseudescherichia vulneris	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001CA4026B	Enterobacter sp. C2	Enterobacteriaceae	検証不能	未検証	未検証	未検証	未検証	不明	未検証	未検証		未判定
+UPI002150150D	Pseudescherichia sp. L3	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+A0ABV1PK25	Franconibacter daqui	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+KMV34607.1	Franconibacter pulveris	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+CAZ90574.1	Franconibacter helveticus	Enterobacteriaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+WP_397217452.1	Pantoea osteomyelitidis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+UPI001030D0A2	[Erwinia] mediterraneensis	Erwiniaceae	完全	P	P	P	P	クラスター内	不在	なし		未判定
+QCR35664.1	Nissabacter sp. SGAir0207	Yersiniaceae	完全	P	P	P	P	クラスター内	不在	なし		染色体
