@@ -1,0 +1,416 @@
+accession	species	set	family	genus	gcf	screen28_type	screen35_type	core_in_cluster	crtZ_gap_bp	crtZ_n_loci	basis
+A0A1H1Z0C9	Halopseudomonas xinjiangensis	main	Pseudomonadaceae	Halopseudomonas	GCF_900104945.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A1I1W3Y7	Phytopseudomonas straminea	main	Pseudomonadaceae	Phytopseudomonas	GCF_900112645.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A1I3NLI5	Phytopseudomonas argentinensis	main	Pseudomonadaceae	Phytopseudomonas	GCF_900113905.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A1I3Z463	Candidatus Pantoea symbiotica	main	Erwiniaceae	Pantoea	GCF_900114175.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A1M7J389	Phytopseudomonas punonensis	main	Pseudomonadaceae	Phytopseudomonas	GCF_900142655.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A286DPG1	Candidatus Pantoea floridensis	main	Erwiniaceae	Pantoea	GCF_900215435.1	完全クラスター型	完全クラスター型	4	558	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A365TQ34	Vreelandella sulfidaeris	main	Halomonadaceae	Vreelandella	GCF_003298795.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A3N4NKL1	Candidatus Pantoea deserta	main	Erwiniaceae	Pantoea	GCF_003813865.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A3S0W3N5	Vreelandella nanhaiensis	main	Halomonadaceae	Vreelandella	GCF_003990185.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A3S0YL35	Vreelandella populi	main	Halomonadaceae	Vreelandella	GCF_003990195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A506QH67	Pantoea deleyi	main	Erwiniaceae	Pantoea	GCF_006494415.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A506VF87	Mixta tenebrionis	main	Erwiniaceae	Mixta	GCF_006517625.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A518XIY2	Candidatus Pantoea soli	main	Erwiniaceae	Pantoea	GCF_007833795.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A7X1KRW7	Pseudomonas baltica	main	Pseudomonadaceae	Pseudomonas	GCA_014235765.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A7Y9XK56	Phytopseudomonas flavescens	main	Pseudomonadaceae	Phytopseudomonas	GCA_013408425.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A8J7VUR7	Coralloluteibacterium stylophorae	main	Lysobacteraceae	Coralloluteibacterium	GCA_018122625.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0A917PRY0	Pseudomonas matsuisoli	main	Pseudomonadaceae	Pseudomonas	GCF_014647635.1	完全クラスター型	完全クラスター型	4	1147	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0AA50DH37	Erwinia pyri	main	Erwiniaceae	Erwinia	GCF_030758455.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0AAJ5UC21	Pantoea piersonii	main	Erwiniaceae	Pantoea	GCF_027570015.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0AB34CMP4	Candidatus Pantoea gossypiicola	main	Erwiniaceae	Pantoea	GCF_008632075.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABP2ZIV4	Enterobacter cloacae	main	Enterobacteriaceae	Enterobacter	GCF_000496775.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABR7Z1D4	Pseudomonas typographi	main	Pseudomonadaceae	Pseudomonas	GCA_014694385.1	完全クラスター型	完全クラスター型	4	885	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABR9A4H9	Pseudomonas lutea	main	Pseudomonadaceae	Pseudomonas	GCA_014839365.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABR9BXK6	Pseudomonas coleopterorum	main	Pseudomonadaceae	Pseudomonas	GCA_014842455.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABR9FZ80	Halomonas colorata	main	Halomonadaceae	Halomonas	GCA_014861465.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS1Z5G1	Pantoea eucrina	main	Erwiniaceae	Pantoea	GCA_016808375.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS4C3G0	Pseudomonas alliivorans	main	Pseudomonadaceae	Pseudomonas	GCA_017826695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS5JEK7	Nissabacter archeti	main	Yersiniaceae	Nissabacter	GCA_018257325.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS5SXS9	Rosenbergiella gaditana	main	Erwiniaceae	Rosenbergiella	GCA_018494065.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS5T484	Rosenbergiella australiborealis	main	Erwiniaceae	Rosenbergiella	GCA_018494035.1	完全クラスター型	完全クラスター型	4	187	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS6ZJ09	Billgrantia antri	main	Halomonadaceae	Billgrantia	GCA_019430905.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS7RWB7	Leclercia barmai	main	Enterobacteriaceae	Leclercia	GCA_019913755.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABS8DP62	Vreelandella malpeensis	main	Halomonadaceae	Vreelandella	GCA_020622355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABT1VRD0	Pantoea trifolii	main	Erwiniaceae	Pantoea	GCA_024506435.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABT2EH42	Halomonas dongshanensis	main	Halomonadaceae	Halomonas	GCA_024790395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABT9T8V1	[Curtobacterium] plantarum	main	Erwiniaceae	Pantoea	GCA_030812275.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABU7ND11	Pseudomonas viridiflava	main	Pseudomonadaceae	Pseudomonas	GCA_036349375.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABU8Q1C3	Pantoea nemavictus	main	Erwiniaceae	Pantoea	GCF_037479095.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABV1PK25	Franconibacter daqui	main	Enterobacteriaceae	Franconibacter	GCA_040225655.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABV2DZD0	Pantoea leporis	main	Erwiniaceae	Pantoea	GCA_040538925.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABV4ACG3	Pseudenterobacter timonensis	main	Enterobacteriaceae	Pseudenterobacter	GCA_041089995.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABV4E3D1	Erwinia aeris	main	Erwiniaceae	Erwinia	GCA_041224955.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABV7LZZ0	Modicisalibacter luteus	main	Halomonadaceae	Modicisalibacter	GCA_042646725.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABW7CHT4	Erwinia plantamica	main	Erwiniaceae	Erwinia	GCA_043420595.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABX0QV54	Candidatus Pantoea formicae	main	Erwiniaceae	Pantoea	GCA_011752625.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABX0RKE8	Candidatus Pantoea multigeneris	main	Erwiniaceae	Pantoea	GCA_011752615.1	完全クラスター型	完全クラスター型	4	4	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABX0RPD4	Candidatus Pantoea communis	main	Erwiniaceae	Pantoea	GCA_011752685.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABX0YGH5	Pseudomonas quercus	main	Pseudomonadaceae	Pseudomonas	GCA_012033695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABX8K0P2	Leclercia pneumoniae	main	Enterobacteriaceae	Leclercia	GCF_018987305.1	crtX単独型	crtX単独型	0	1997508	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABY2ZJR7	Pantoea eucalypti	main	Erwiniaceae	Pantoea	GCF_006494355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ABY7HSS9	Rouxiella chamberiensis	main	Yersiniaceae	Rouxiella	GCF_026967475.1	ほぼ完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ACC5VQR9	Vreelandella aquamarina	main	Halomonadaceae	Vreelandella	GCA_020075495.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ACH1WVK1	Halomonas kashgarensis	main	Halomonadaceae	Halomonas	GCF_039691755.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ACH3NDJ7	Pantoea phytostimulans	main	Erwiniaceae	Pantoea	GCF_046118715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+A0ACS9WJU8	Pantoea phosphatilytica	main	Erwiniaceae	Pantoea	GCA_051025615.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AAA21261.1	Pantoea agglomerans	main	Erwiniaceae	Pantoea	GCF_019048385.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AAZ73128.1	Enterobacteriaceae bacterium DC260	main	Enterobacteriaceae	未分類		完全クラスター型	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+AAZ73140.1	Enterobacteriaceae bacterium DC416	main	Enterobacteriaceae	未分類		完全クラスター型	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+AAZ73147.1	Enterobacteriaceae bacterium DC413	main	Enterobacteriaceae	未分類		完全クラスター型	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+ABE77351.1	Pantoea sp. C1B1Y	main	Erwiniaceae	Pantoea		完全クラスター型	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+AHY41271.1	Stutzerimonas decontaminans	main	Pseudomonadaceae	Stutzerimonas	GCF_000661915.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AIR90893.1	Pseudomonas cremoricolorata	main	Pseudomonadaceae	Pseudomonas	GCF_000759535.1	部分クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AIS18187.1	Pseudomonas rhizosphaerae	main	Pseudomonadaceae	Pseudomonas	GCF_000761155.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AIX75037.1	Pantoea sp. PSNIH2	main	Erwiniaceae	Pantoea	GCF_000784965.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AJA71152.1	Pantoea sp. PSNIH1	main	Erwiniaceae	Pantoea	GCF_000784875.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ALB64063.1	Cronobacter condimenti	main	Enterobacteriaceae	Cronobacter	GCF_001277255.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ALB68152.1	Cronobacter dublinensis	main	Enterobacteriaceae	Cronobacter	GCF_001277235.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ALB69421.1	Cronobacter muytjensii	main	Enterobacteriaceae	Cronobacter	GCF_001277195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ALX77279.1	Cronobacter malonaticus	main	Enterobacteriaceae	Cronobacter	GCF_001277215.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AMA45862.1	Pseudomonas alabamensis	main	Pseudomonadaceae	Pseudomonas	GCF_001534745.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AQW68451.1	Pseudomonas parafulva	main	Pseudomonadaceae	Pseudomonas	GCF_002021815.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ARF52664.1	Pantoea stewartii	main	Erwiniaceae	Pantoea	GCF_002082215.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ARJ41356.1	Pantoea alhagi	main	Erwiniaceae	Pantoea	GCF_002101395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ASL27116.1	Azotobacter chroococcum	main	Pseudomonadaceae	Azotobacter	GCF_002220155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ASR43375.1	Xanthomonas citri	main	Lysobacteraceae	Xanthomonas	GCA_002240395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AST69143.1	Kosakonia cowanii	main	Enterobacteriaceae	Kosakonia	GCF_002250015.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ATD67888.1	Luteimonas chenhongjianii	main	Lysobacteraceae	Luteimonas	GCF_002327105.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AUF96234.1	Pseudomonas sp. 02C 26	main	Pseudomonadaceae	Pseudomonas	GCF_002843585.1	ほぼ完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AUU86779.1	Leclercia sp. LSNIH1	main	Enterobacteriaceae	Leclercia	GCF_002902985.1	crtX単独型	crtX単独型	0	2304042	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AUX92180.1	Mixta gaviniae	main	Erwiniaceae	Mixta	GCF_002953195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AUY40247.1	Leclercia sp. LSNIH3	main	Enterobacteriaceae	Leclercia	GCF_002935105.1	crtX単独型	crtX単独型	0	2290044	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AVF57799.1	Pseudomonas fulva	main	Pseudomonadaceae	Pseudomonas	GCF_002951475.1	ほぼ完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AWM60240.1	Stutzerimonas stutzeri	main	Pseudomonadaceae	Stutzerimonas	GCF_003001655.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AWP34749.1	Pantoea vagans	main	Erwiniaceae	Pantoea	GCF_003203695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AWT12574.1	Stutzerimonas frequens	main	Pseudomonadaceae	Stutzerimonas	GCF_003205815.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+AZZ46951.1	Pseudomonadaceae bacterium SI-3	main	Pseudomonadaceae	未分類	GCF_004010935.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+BBA66854.1	Pseudomonas sp.	main	Pseudomonadaceae	Pseudomonas		Akiakane型（crtZ分離）	登録配列上は分離・ゲノム位置未検証				登録配列 LC317091/LC317092 上は別アクセッション。ゲノム位置は未検証
+CAH0176538.1	Pseudomonas sp. Bi70	main	Pseudomonadaceae	Pseudomonas	GCF_918698015.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CAI3788810.1	Pseudomonas sp. MM227	main	Pseudomonadaceae	Pseudomonas	GCF_947090715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CAK6500851.1	Pantoea sp. Nvir	main	Erwiniaceae	Pantoea	GCF_963853465.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CAO1659581.1	Salinicola sp. NYA28a	main	Halomonadaceae	Salinicola	GCF_976982775.1	ほぼ完全クラスター型	ほぼ完全クラスター型	3	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CAZ90574.1	Franconibacter helveticus	main	Enterobacteriaceae	Franconibacter	GCF_000463115.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CBA33697.1	Cronobacter turicensis	main	Enterobacteriaceae	Cronobacter	GCF_000027065.2	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CEG54859.1	Stutzerimonas xanthomarina	main	Pseudomonadaceae	Stutzerimonas	GCF_000825645.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+CRN08096.1	Pseudomonas sp. URMO17WK12:I11	main	Pseudomonadaceae	Pseudomonas	GCF_001511775.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ESQ99408.1	Stutzerimonas chloritidismutans	main	Pseudomonadaceae	Stutzerimonas	GCF_000495915.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+GCA54299.1	Pseudomonas sp. SCT	main	Pseudomonadaceae	Pseudomonas	GCF_003864275.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KAF0858414.1	Mixta calida	main	Erwiniaceae	Mixta	GCF_009866505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KFE56476.1	Pseudomonas syringae	main	Pseudomonadaceae	Pseudomonas	GCA_000737245.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KGT86042.1	Enterobacter cancerogenus	main	Enterobacteriaceae	Enterobacter	GCA_000773965.1	部分クラスター型	部分クラスター型	2		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KIP87005.1	Stenotrophomonas maltophilia	main	Lysobacteraceae	Stenotrophomonas	GCA_000834105.1	ほぼ完全クラスター型	ほぼ完全クラスター型	3	36	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KJJ64712.1	Pseudomonas sp. 10B238	main	Pseudomonadaceae	Pseudomonas	GCA_000970615.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KJS80883.1	[Pseudomonas] sp. BICA1-14	main	Pseudomonadaceae	Stutzerimonas	GCA_000802035.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KJV28201.1	Pantoea sp. SM3	main	Erwiniaceae	Pantoea	GCA_000963995.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KJV45524.1	Pantoea sp. BL1	main	Erwiniaceae	Pantoea	GCA_000963985.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KKB03162.1	Pantoea anthophila	main	Erwiniaceae	Pantoea	GCA_000969395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KMV34607.1	Franconibacter pulveris	main	Enterobacteriaceae	Franconibacter	GCA_001077855.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KNC05528.1	Pantoea sp. RIT-PI-b	main	Erwiniaceae	Pantoea	GCA_001187905.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KNC08449.1	Klebsiella sp. RIT-PI-d	main	Enterobacteriaceae	Klebsiella	GCA_001187865.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KNC15972.1	Pseudomonas sp. RIT-PI-a	main	Pseudomonadaceae	Pseudomonas	GCA_001187875.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KOA70011.1	Pantoea sp. CFSAN033090	main	Erwiniaceae	Pantoea	GCA_001264395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KPB71265.1	Pseudomonas syringae group genomosp. 3	main	Pseudomonadaceae	Pseudomonas	GCF_001293575.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KQQ60042.1	Pseudomonas sp. Leaf127	main	Pseudomonadaceae	Pseudomonas	GCF_001423155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KQQ62835.1	Pseudomonas sp. Leaf129	main	Pseudomonadaceae	Pseudomonas	GCF_001423465.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KRW66554.1	Pseudomonas sp. TTU2014-105ASC	main	Pseudomonadaceae	Pseudomonas	GCF_001446975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KTC12227.1	Pseudomonas marginalis	main	Pseudomonadaceae	Pseudomonas	GCA_001467325.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KTR98259.1	Pantoea dispersa	main	Erwiniaceae	Pantoea	GCA_001476295.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KUM44765.1	Pseudomonas sp. EpS/L25	main	Pseudomonadaceae	Pseudomonas	GCF_001512295.1	完全クラスター型	完全クラスター型	4	886	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+KYP94099.1	bacteria symbiont BFo2 of Frankliniella occidentalis	main	未分類	未分類	GCA_001602535.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OAE03913.1	Pantoea sp. OXWO6B1	main	Erwiniaceae	Pantoea	GCF_001641135.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OCX24847.1	Pseudomonas graminis	main	Pseudomonadaceae	Pseudomonas	GCF_001705435.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OCX98829.1	Pseudomonas sp. K35	main	Pseudomonadaceae	Pseudomonas	GCA_001706005.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OHC16758.1	Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	main	未分類	未分類	GCA_001828735.1	ほぼ完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OHZ03211.1	Salinicola sp. MIT1003	main	Halomonadaceae	Salinicola	GCF_001858555.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OIX98283.1	Pantoea sp. Ae16	main	Erwiniaceae	Pantoea	GCF_001881025.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OLR19596.1	Enterobacter kobei	main	Enterobacteriaceae	Enterobacter	GCF_001940295.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OLU16918.1	Pseudomonas sp. PA1(2017)	main	Pseudomonadaceae	Pseudomonas	GCF_001945375.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OLU29410.1	Pseudomonas sp. PA15(2017)	main	Pseudomonadaceae	Pseudomonas	GCF_001945395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OLU33828.1	Pseudomonas sp. PA27(2017)	main	Pseudomonadaceae	Pseudomonas	GCF_001945445.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ONH52343.1	Pseudomonas cedrina	main	Pseudomonadaceae	Pseudomonas	GCF_001983175.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OQP30621.1	Pantoea latae	main	Erwiniaceae	Pantoea	GCF_002077695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ORC62104.1	Pseudomonas floridensis	main	Pseudomonadaceae	Pseudomonas	GCF_002087235.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ORM55917.1	Pantoea conspicua	main	Erwiniaceae	Pantoea	GCF_002095315.1	ほぼ完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ORM70154.1	Pantoea rwandensis	main	Erwiniaceae	Pantoea	GCF_002095475.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+ORM73339.1	Pantoea wallisii	main	Erwiniaceae	Pantoea	GCF_002095485.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OWS74288.1	Pantoea sp. VS1	main	Erwiniaceae	Pantoea	GCF_002207995.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OWY75477.1	Pantoea sp. AMG 501	main	Erwiniaceae	Pantoea	GCF_002215245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OXM20242.1	Pantoea sp. AV62	main	Erwiniaceae	Pantoea	GCF_002233725.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+OYT83639.1	Pseudomonas sp. PGPPP4	main	Pseudomonadaceae	Pseudomonas	GCF_002256045.1	完全クラスター型	完全クラスター型	4	747	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PBJ81573.1	Lysobacteraceae bacterium NML93-0399	main	Lysobacteraceae	未分類	GCF_002307375.1	完全クラスター型	完全クラスター型	4	7	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PIJ45581.1	Tatumella sp. OPLPL6	main	Erwiniaceae	Tatumella	GCF_002752555.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PJZ07563.1	Pantoea rodasii	main	Erwiniaceae	Pantoea	GCF_002811195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PKG94812.1	Pseudomonas sp. Choline-3u-10	main	Pseudomonadaceae	Pseudomonas	GCF_002836195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PKH69701.1	Stenotrophomonas sp. Betaine-02u-23	main	Lysobacteraceae	Stenotrophomonas	GCF_002836645.1	完全クラスター型	完全クラスター型	4	36	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PKH74193.1	Stenotrophomonas sp. Betaine-02u-21	main	Lysobacteraceae	Stenotrophomonas	GCF_002836675.1	完全クラスター型	完全クラスター型	4	36	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PKH94606.1	Stenotrophomonas sp. Bg11-02	main	Lysobacteraceae	Stenotrophomonas	GCF_002836635.1	完全クラスター型	完全クラスター型	4	36	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PLR25773.1	Pantoea endophytica	main	Erwiniaceae	Pantoea	GCF_002858935.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PLR38752.1	Chimaeribacter californicus	main	Yersiniaceae	Chimaeribacter	GCF_002858675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PLR39353.1	Chimaeribacter coloradensis	main	Yersiniaceae	Chimaeribacter	GCF_002858715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PLR54309.1	Chimaeribacter arupi	main	Yersiniaceae	Chimaeribacter	GCF_002858805.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PNK70296.1	Pantoea sp. FDAARGOS_194	main	Erwiniaceae	Pantoea	GCF_002313185.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POF89159.1	Pseudomonas putida	main	Pseudomonadaceae	Pseudomonas	GCF_002906715.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POP49411.1	Superficieibacter electus	main	Enterobacteriaceae	Superficieibacter	GCF_002915575.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POU04019.1	Escherichia sp. ESNIH1	main	Enterobacteriaceae	Escherichia	GCF_002918705.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POU41207.1	Pantoea sp. PSNIH5	main	Erwiniaceae	Pantoea	GCF_002918995.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POU70319.1	Pantoea sp. PSNIH4	main	Erwiniaceae	Pantoea	GCF_002919015.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POU76243.1	Leclercia sp. LSNIH7	main	Enterobacteriaceae	Leclercia	GCF_002919035.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POU78194.1	Leclercia sp. LSNIH6	main	Enterobacteriaceae	Leclercia	GCF_002919525.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POV33550.1	Leclercia sp. LSNIH5	main	Enterobacteriaceae	Leclercia	GCF_002919545.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POW52939.1	Leclercia sp. LSNIH8	main	Enterobacteriaceae	Leclercia	GCF_002920195.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POW55325.1	Candidatus Pantoea alvi	main	Erwiniaceae	Pantoea	GCF_002920175.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POW65811.1	Leclercia sp. LSNIH2	main	Enterobacteriaceae	Leclercia	GCF_002920235.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POW71511.1	Leclercia sp. LSNIH4	main	Enterobacteriaceae	Leclercia	GCF_002920265.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+POY65699.1	Pantoea sp. PSNIH3	main	Erwiniaceae	Pantoea	GCF_002922505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PPC62160.1	Pantoea sp. ICBG 1758	main	Erwiniaceae	Pantoea	GCF_002928325.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PPC69419.1	Pantoea sp. ICBG 828	main	Erwiniaceae	Pantoea	GCF_002928355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PPC71745.1	Pantoea sp. ICBG 985	main	Erwiniaceae	Pantoea	GCF_002928365.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PQX74685.1	Cronobacter sakazakii	main	Enterobacteriaceae	Cronobacter	GCF_002974415.1	部分クラスター型	部分クラスター型	1		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PRY66827.1	Vreelandella songnenensis	main	Halomonadaceae	Vreelandella	GCF_003002925.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PWW14062.1	Pantoea sp. AG702	main	Erwiniaceae	Pantoea	GCF_003182295.1	部分クラスター型	部分クラスター型	2	267604	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PXV74150.1	Pantoea sp. PNA 03-3	main	Erwiniaceae	Pantoea	GCF_003201175.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PXW15555.1	Pantoea sp. JKS000250	main	Erwiniaceae	Pantoea	GCF_003201065.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PZL89959.1	Pantoea sp. ARC270	main	Erwiniaceae	Pantoea	GCF_003236725.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PZL95682.1	Pantoea graminicola	main	Erwiniaceae	Pantoea	GCF_003236715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+PZP23004.1	Pseudomonas kuykendallii	main	Pseudomonadaceae	Pseudomonas	GCF_003241145.1	完全クラスター型	完全クラスター型	4	606	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+QCR35664.1	Nissabacter sp. SGAir0207	main	Yersiniaceae	Nissabacter	GCF_005491205.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+QHM73849.1	Mixta intestinalis	main	Erwiniaceae	Mixta	GCF_009914055.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+QHM76864.1	Mixta theicola	main	Erwiniaceae	Mixta	GCF_009914075.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+RKT90593.1	Pantoea allii	main	Erwiniaceae	Pantoea	GCF_003634335.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SEO52842.1	Pseudomonas sp. Snoq117.2	main	Pseudomonadaceae	Pseudomonas	GCF_900110545.1	完全クラスター型	完全クラスター型	4	746	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SEQ33285.1	Rosenbergiella nectarea	main	Erwiniaceae	Rosenbergiella	GCF_900111105.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SFJ42247.1	Stutzerimonas kunmingensis	main	Pseudomonadaceae	Stutzerimonas	GCF_900114065.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SFO06972.1	Candidatus Pantoea varia	main	Erwiniaceae	Pantoea	GCF_900115075.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SFR11360.1	Enterobacter sp. kpr-6	main	Enterobacteriaceae	Enterobacter	GCF_900116015.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SFU77846.1	Halomonas korlensis	main	Halomonadaceae	Halomonas	GCF_900116705.1	完全クラスター型	完全クラスター型	4	8666	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SPZ08513.1	Pseudomonas luteola	main	Pseudomonadaceae	Pseudomonas	GCF_900455515.1	完全クラスター型	完全クラスター型	4	808	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+STD15021.1	Cronobacter universalis	main	Enterobacteriaceae	Cronobacter	GCF_900447325.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+STQ61412.1	Pseudescherichia vulneris	main	Enterobacteriaceae	Pseudescherichia	GCF_900450975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+SYX90666.1	Pseudomonas reidholzensis	main	Pseudomonadaceae	Pseudomonas	GCF_900536025.1	Akiakane型（crtZ分離）	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+TDS67796.1	Pantoea sp. PNA 14-12	main	Erwiniaceae	Pantoea	GCF_004364735.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+TDX31689.1	Modicisalibacter xianhensis	main	Halomonadaceae	Modicisalibacter	GCF_004366455.1	完全クラスター型	完全クラスター型	4	17	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+TWD38332.1	Pantoea sp. SJZ147	main	Erwiniaceae	Pantoea	GCF_007828605.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UCB32635.1	Duffyella gerundensis	main	Erwiniaceae	Duffyella	GCF_020342335.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0002711E06	Pantoea sp. GM01	main	Erwiniaceae	Pantoea	GCF_000282675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00035E2162	Vreelandella zhanjiangensis	main	Halomonadaceae	Vreelandella	GCF_000377665.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0004BA3714	Pseudomonas sp. URMO17WK12:I4	main	Pseudomonadaceae	Pseudomonas		判定不能	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+UPI0004ED7C47	Pseudomonas saudimassiliensis	main	Pseudomonadaceae	Pseudomonas	GCA_000945315.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0005356198	Pantoea sp. 9140	main	Erwiniaceae	Pantoea	GCF_000745295.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00055618D3	Erwinia oleae	main	Erwiniaceae	Erwinia	GCF_000770305.1	完全クラスター型	完全クラスター型	4	1257	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0005576F57	Erwinia sp. 9145	main	Erwiniaceae	Erwinia	GCF_000745075.1	完全クラスター型	完全クラスター型	4	1257	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0005916C79	Pseudomonas massiliensis	main	Pseudomonadaceae	Pseudomonas	GCF_000826105.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0006647A84	Rosenbergiella epipactidis	main	Erwiniaceae	Rosenbergiella	GCA_001078095.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00073E4759	Type-D symbiont	main	Enterobacteriaceae	未分類	GCF_059731125.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00090EE798	Pseudomonas asturiensis	main	Pseudomonadaceae	Pseudomonas	GCF_900143095.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI000BC57199	Pantoea sp. GL120224-02	main	Erwiniaceae	Pantoea	GCF_900215395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI000D360B98	Pantoea sp. RIT413	main	Erwiniaceae	Pantoea	GCF_003057675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI000DA2479A	Pantoea sp. AG1095	main	Erwiniaceae	Pantoea	GCF_003208415.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI000DF25D04	Leclercia sp. W6	main	Enterobacteriaceae	Leclercia	GCF_003336345.1	crtX単独型	crtX単独型	0	2376165	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI000F60AB2E	Kosakonia sp. CCTCC M2018092	main	Enterobacteriaceae	Kosakonia	GCF_003864115.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001030D0A2	[Erwinia] mediterraneensis	main	Erwiniaceae	Pantoea	GCF_900604315.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0010A7A19E	Pantoea sp. R102	main	Erwiniaceae	Pantoea	GCF_004916815.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001106D3EF	Enterobacter sp. MF024	main	Enterobacteriaceae	Enterobacter	GCF_005843915.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00117D0A5A	Pantoea sp. paga	main	Erwiniaceae	Pantoea	GCF_007558755.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0011AD80E1	Pseudomonas sp. AG1028	main	Pseudomonadaceae	Pseudomonas	GCF_007993955.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0011BDCB7B	Pantoea sp. CCBC3-3-1	main	Erwiniaceae	Pantoea	GCF_007981265.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0012327098	Pantoea sp. M_9	main	Erwiniaceae	Pantoea	GCF_008631385.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0012392E1C	Pseudomonas profundi	main	Pseudomonadaceae	Pseudomonas	GCF_008638305.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00123C0106	Pseudomonas saliphila	main	Pseudomonadaceae	Pseudomonas	GCF_008638345.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0012E1DA79	Leclercia sp. 119287	main	Enterobacteriaceae	Leclercia	GCF_009734485.1	crtX単独型	crtX単独型	0	2334605	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001322DC64	Pantoea sp. Seng	main	Erwiniaceae	Pantoea	GCA_009829935.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001354268B	Pantoea sp. Taur	main	Erwiniaceae	Pantoea	GCA_009830025.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0013A76C38	Pseudomonas sp. OIL-1	main	Pseudomonadaceae	Pseudomonas	GCF_010669185.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0014198431	Pantoea sp. Cy-640	main	Erwiniaceae	Pantoea	GCA_011752635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001419F053	Pantoea sp. Ap-870	main	Erwiniaceae	Pantoea	GCA_011752515.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00141A4B4B	Pantoea sp. Acro-807	main	Erwiniaceae	Pantoea	GCA_011752675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00142D7992	Pantoea sp. EKM10T	main	Erwiniaceae	Pantoea	GCF_011800685.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0015CED8FE	Enterobacter sp. Sphag1F	main	Enterobacteriaceae	Enterobacter	GCA_014193275.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0015E3F3E2	Pseudomonas japonica	main	Pseudomonadaceae	Pseudomonas	GCA_013522925.1	完全クラスター型	完全クラスター型	4	6	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00177D3271	Pantoea sp. PNT01	main	Erwiniaceae	Pantoea	GCA_014852315.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00177E8734	Pseudomonas sp. CFBP 13719	main	Pseudomonadaceae	Pseudomonas	GCA_014842095.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00177FDAF9	Pseudomonas sp. CFBP 13602	main	Pseudomonadaceae	Pseudomonas	GCA_014842725.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001780608E	Pseudomonas sp. CFBP 8758	main	Pseudomonadaceae	Pseudomonas	GCA_014841725.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0017817426	Pantoea sp. PNT03	main	Erwiniaceae	Pantoea	GCA_014852515.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00178452C0	Pseudomonas sp. PDM12	main	Pseudomonadaceae	Pseudomonas	GCA_014852485.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00178610C2	Pseudomonas sp. CFBP 13727	main	Pseudomonadaceae	Pseudomonas	GCA_014841915.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0017864471	Pseudomonas sp. CFBP 13710	main	Pseudomonadaceae	Pseudomonas	GCA_014842235.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0017866B6D	Pseudomonas sp. CFBP 8771	main	Pseudomonadaceae	Pseudomonas	GCA_014841695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0017877B04	Pseudomonas sp. PDM11	main	Pseudomonadaceae	Pseudomonas	GCA_014851505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0018844944	Superficieibacter sp. 1612_C1	main	Enterobacteriaceae	Superficieibacter	GCF_015234305.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001909CAAA	Pantoea sp. S61	main	Erwiniaceae	Pantoea	GCA_016625145.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00190ABBED	Erwinia sp. S63	main	Erwiniaceae	Erwinia	GCA_016625195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00190DBD75	Erwinia sp. S59	main	Erwiniaceae	Erwinia	GCA_016625125.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001913F821	Pseudomonas sp. S36	main	Pseudomonadaceae	Pseudomonas	GCA_016647875.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001AA818F9	Pantoea sp. 1B4	main	Erwiniaceae	Pantoea	GCA_016925765.1	ほぼ完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001BFF1BC7	Pantoea sp. B270	main	Erwiniaceae	Pantoea	GCA_018726825.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C2F2F36	Pantoea sp. GbtcB22	main	Erwiniaceae	Pantoea	GCF_019091025.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C46435F	Enterobacter sp. ENT03	main	Enterobacteriaceae	Enterobacter	GCA_019218745.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C46B225	Pseudomonas sp. sia0905	main	Pseudomonadaceae	Pseudomonas	GCA_019219245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C94F2C7	Pantoea sp. DY-5	main	Erwiniaceae	Pantoea	GCA_019795955.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C96F209	Pantoea sp. DY-17	main	Erwiniaceae	Pantoea	GCA_019795975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001C97D936	Pantoea sp. DY-15	main	Erwiniaceae	Pantoea	GCA_019795935.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001CA4026B	Enterobacter sp. C2	main	Enterobacteriaceae	Enterobacter		判定不能	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+UPI001CBCC99A	Pantoea sp. OVA07A	main	Erwiniaceae	Pantoea	GCF_019969975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001CC0A2A2	Pseudomonas nanhaiensis	main	Pseudomonadaceae	Pseudomonas	GCF_020025155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001CEE01D0	Pseudomonas sp. MM211	main	Pseudomonadaceae	Pseudomonas	GCF_020386635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001E437D44	Leclercia sp. G3L	main	Enterobacteriaceae	Leclercia	GCF_021117075.1	crtX単独型	crtX単独型	0	2360111	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI001F2C1AAE	Pseudomonas sp. KNUC1026	main	Pseudomonadaceae	Pseudomonas	GCF_021650705.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00209C7363	Halomonas sp. 707D7	main	Halomonadaceae	Halomonas	GCA_024158715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0020A10DE2	Halomonas sp. 707D4	main	Halomonadaceae	Halomonas	GCA_024158685.1	判定不能	判定不能	0		1	アセンブリ断片化（N50<10kb）により座位構造を解像不能
+UPI002150150D	Pseudescherichia sp. L3	main	Enterobacteriaceae	Pseudescherichia	GCA_024656065.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002156F8ED	Pantoea sp. SOD02	main	Erwiniaceae	Pantoea	GCF_024707505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0021A85797	Pantoea sp. XY16	main	Erwiniaceae	Pantoea	GCA_025153065.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0021DAB178	Pseudomonas sp. RIT-PI-S	main	Pseudomonadaceae	Pseudomonas	GCF_025642975.1	完全クラスター型	完全クラスター型	4	67	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0021E36321	Halomonas sp. GD1P12	main	Halomonadaceae	Halomonas	GCF_025725645.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00221E5079	Pantoea sp. JV6	main	Erwiniaceae	Pantoea	GCA_025910055.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0022208E78	Pantoea sp. RG18	main	Erwiniaceae	Pantoea	GCA_025910075.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0022378591	Pantoea sp. JK	main	Erwiniaceae	Pantoea	GCA_026130245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0022AEE43B	Pantoea sp. LMR881	main	Erwiniaceae	Pantoea	GCA_027157825.1	ほぼ完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002363A220	Pseudomonas sp. CNPSo 3701	main	Pseudomonadaceae	Pseudomonas	GCA_028674975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0023B8C448	Mixta sp. Marseille-Q2659	main	Erwiniaceae	Mixta	GCF_940807255.1	ほぼ完全クラスター型	ほぼ完全クラスター型	3	5	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0023E1B4B2	Superficieibacter sp. HKU1	main	Enterobacteriaceae	Superficieibacter	GCF_029319185.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024135337	Pantoea sp. X85	main	Erwiniaceae	Pantoea	GCF_029623675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024499330	Kosakonia sp. HypNH10	main	Enterobacteriaceae	Kosakonia	GCA_029850615.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024530C5F	Pantoea sp. SS70	main	Erwiniaceae	Pantoea	GCF_029866845.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00249A0014	Pseudomonas sp. PS01301	main	Pseudomonadaceae	Pseudomonas	GCF_029960215.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024B567E0	Pantoea sp. EABMAA-21	main	Erwiniaceae	Pantoea	GCA_030053335.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024B60056	Pantoea sp. EA-12	main	Erwiniaceae	Pantoea	GCA_030053355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0024B9AB4A	Pantoea sp. Lij88	main	Erwiniaceae	Pantoea	GCF_030062155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002553C297	Pseudomonas sp. ME-P-057	main	Pseudomonadaceae	Pseudomonas		判定不能	検証不能				参照ゲノム（GCF）なし: 座標検証不能
+UPI00264D58C2	Erwinia wuhanensis	main	Erwiniaceae	Erwinia	GCA_030484085.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0026F13085	Pantoea sp. SIMBA_079	main	Erwiniaceae	Pantoea	GCF_046940275.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00280820F8	Pseudomonas sp. G34	main	Pseudomonadaceae	Pseudomonas	GCA_031119625.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002856F30A	Mixta sp. BE291	main	Erwiniaceae	Mixta	GCA_031457955.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0028988034	Halomonas sp. PAMB 3232	main	Halomonadaceae	Halomonas	GCF_031954225.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00289E4373	Halomonas sp. PAMB 3264	main	Halomonadaceae	Halomonas	GCF_031954245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI00299073AA	Erwinia sp. MMLR14_017	main	Erwiniaceae	Erwinia	GCA_033657285.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002ABEA093	Enterobacter sp. PGRG2	main	Enterobacteriaceae	Enterobacter	GCF_030291195.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002B21A57B	Pantoea sp. S18	main	Erwiniaceae	Pantoea	GCF_045689705.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002B2F9966	Leclercia adecarboxylata	main	Enterobacteriaceae	Leclercia	GCF_032598765.1	crtX単独型	crtX単独型	0	2311184	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002FC81E3A	Rouxiella sp. T17	main	Yersiniaceae	Rouxiella	GCF_036663475.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI002FFF3558	Pantoea sp. Haah2121	main	Erwiniaceae	Pantoea	GCF_036961635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003008B84D	Erwinia sp. CGal63	main	Erwiniaceae	Erwinia	GCF_037026505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0031833A0D	Pantoea sp. MBD-2R	main	Erwiniaceae	Pantoea	GCF_039134845.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003192E626	Erwinia magellanica	main	Erwiniaceae	Erwinia	GCA_039023495.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003195650A	Erwinia psychrophila	main	Erwiniaceae	Erwinia	GCA_039023475.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0031F5A63A	Pantoea sp. BRR-3P	main	Erwiniaceae	Pantoea	GCF_039621635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0032EC7F74	Pseudomonas sp. MGal98	main	Pseudomonadaceae	Pseudomonas	GCA_040225695.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003392E57E	Pseudomonas sp. PvP001	main	Pseudomonadaceae	Pseudomonas	GCA_040546375.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0035224895	Erwinia sp. STN24	main	Erwiniaceae	Erwinia	GCA_041320675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0035690E5A	Pantoea sp. WEP	main	Erwiniaceae	Pantoea	GCF_041678305.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0036D25F8B	Pantoea sp. sgz302252	main	Erwiniaceae	Pantoea	GCF_042610525.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0037457B04	Halomonas sp. HNIBRBA4712	main	Halomonadaceae	Halomonas	GCA_043558675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003793FA94	Halomonas sp. HMF6819	main	Halomonadaceae	Halomonas	GCA_044335525.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI0039BFED48	Superficieibacter sp. BNK-5	main	Enterobacteriaceae	Superficieibacter	GCF_047456055.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003AEE1D9C	Pantoea sp. R13S299	main	Erwiniaceae	Pantoea	GCA_048515925.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CE7431E	Pantoea sp. FN0307	main	Erwiniaceae	Pantoea	GCA_050113815.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CF16C4E	Pantoea sp. FN0305	main	Erwiniaceae	Pantoea	GCA_050113845.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CF3D081	Pantoea sp. EEL5	main	Erwiniaceae	Pantoea	GCA_049892805.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CF47F9F	Pseudomonas sp. DC3200b2	main	Pseudomonadaceae	Pseudomonas	GCF_049895785.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CF7D8CE	Pantoea sp. FN0302	main	Erwiniaceae	Pantoea	GCA_050113775.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003CFF70A5	Pantoea sp. NSTU24	main	Erwiniaceae	Pantoea	GCA_050157905.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003D16F193	Pantoea sp. FN060301	main	Erwiniaceae	Pantoea	GCF_050410775.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003D1FFB87	Kosakonia sp. 1610	main	Enterobacteriaceae	Kosakonia	GCA_050435845.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003DA046F7	Pantoea phyllosphaerae	main	Erwiniaceae	Pantoea	GCA_051025595.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003DA52A11	Billgrantia sp. C5P2	main	Halomonadaceae	Billgrantia	GCF_051062895.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003EB9BDC3	Pantoea sp. Lu_F5_004	main	Erwiniaceae	Pantoea	GCF_051136245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+UPI003EBBCF89	Candidatus Pantoea rara	main	Erwiniaceae	Pantoea	GCF_051136265.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+VVM79181.1	Pseudomonas fluorescens	main	Pseudomonadaceae	Pseudomonas	GCF_902497645.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+VXC12535.1	Pseudomonas sp. 9Ag	main	Pseudomonadaceae	Pseudomonas	GCF_902506445.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+VXC62996.1	Pantoea brenneri	main	Erwiniaceae	Pantoea	GCF_902506485.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+VYT80889.1	Phytobacter massiliensis	main	Enterobacteriaceae	Phytobacter	GCF_902652385.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_007253232.1	Pseudomonas cannabina	main	Pseudomonadaceae	Pseudomonas	GCF_016599635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_013900087.1	Ramlibacter tataouinensis TTB310	beta	Oxalobacteraceae	Ramlibacter	GCF_000215705.1	完全クラスター型	完全クラスター型	4	760	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_019923701.1	Duganella zoogloeoides	beta	Oxalobacteraceae	Duganella	GCF_034479515.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_020652233.1	Massilia niastensis DSM 21313	beta	Oxalobacteraceae	Massilia	GCF_000382345.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_037023996.1	Pseudomonas saudiphocaensis	main	Pseudomonadaceae	Pseudomonas	GCF_000756775.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_043529730.1	Litchfieldella xinjiangensis	main	Halomonadaceae	Litchfieldella	GCF_000759345.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_058776106.1	gamma proteobacterium	main	未分類	未分類	GCF_059730845.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_058787330.1	Pseudomonas rhizoryzae	main	Pseudomonadaceae	Pseudomonas	GCF_005250615.1	完全クラスター型	完全クラスター型	4	740	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_066332894.1	Azohydromonas lata	beta	Oxalobacteraceae	Azohydromonas	GCF_034427735.1	完全クラスター型	完全クラスター型	4	26	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_071432229.1	Rosenbergiella collisarenosi	main	Erwiniaceae	Rosenbergiella	GCF_018494085.1	完全クラスター型	完全クラスター型	4	618	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_082988658.1	Janthinobacterium psychrotolerans	beta	Oxalobacteraceae	Janthinobacterium	GCF_001677885.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_084303261.1	Pseudomonas flavescens	main	Pseudomonadaceae	Phytopseudomonas	GCF_002091575.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_092369422.1	Phytopseudomonas seleniipraecipitans	main	Pseudomonadaceae	Phytopseudomonas	GCF_900102335.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_096074187.1	Pantoea septica	main	Erwiniaceae	Pantoea	GCF_902386985.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_106476893.1	Phytohalomonas tamaricis	main	Halomonadaceae	Phytohalomonas	GCF_003012345.1	crtX単独型	crtX単独型	0		1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_107144231.1	Pseudoduganella armeniaca	beta	Oxalobacteraceae	Pseudoduganella	GCF_003028855.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_109344866.1	Massilia oculi	beta	Oxalobacteraceae	Massilia	GCF_003143515.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_109513608.1	Pseudomonas ovata	main	Pseudomonadaceae	Pseudomonas	GCF_003131185.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_110635334.1	Salinicola salarius	main	Halomonadaceae	Salinicola	GCF_003206135.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_110669151.1	Salinicola halophilus	main	Halomonadaceae	Salinicola	GCF_003206155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_110687723.1	Salinicola aestuarinus	main	Halomonadaceae	Salinicola	GCF_003206645.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_110951263.1	Pseudomonas bohemica	main	Pseudomonadaceae	Pseudomonas	GCF_002934685.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_111413571.1	Billgrantia lactosivorans	main	Halomonadaceae	Billgrantia	GCF_003254665.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_115758208.1	Pantoea pleuroti	main	Erwiniaceae	Pantoea	GCF_014156615.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_120994739.1	Stutzerimonas urumqiensis	main	Pseudomonadaceae	Stutzerimonas	GCF_003640395.1	完全クラスター型	完全クラスター型	4	532	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_122097853.1	Pseudomonas songnenensis	main	Pseudomonadaceae	Pseudomonas	GCF_003696315.1	完全クラスター型	完全クラスター型	4	8	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_122163577.1	Stutzerimonas zhaodongensis	main	Pseudomonadaceae	Stutzerimonas	GCF_003696365.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_129472336.1	Pseudoxanthomonas composti	main	Lysobacteraceae	Pseudoxanthomonas	GCF_004122095.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_133859454.1	Pseudomonas aestiva	main	Pseudomonadaceae	Pseudomonas	GCF_039908605.1	完全クラスター型	完全クラスター型	4	746	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_134386301.1	Pseudoduganella plicata	beta	Oxalobacteraceae	Pseudoduganella	GCF_004421005.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_135285595.1	Ramlibacter rhizophilus	beta	Oxalobacteraceae	Ramlibacter	GCF_004681965.1	完全クラスター型	完全クラスター型	4	10	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_136550273.1	Hydrocarboniclastica marina	main	Alteromonadaceae	Hydrocarboniclastica	GCF_004851605.1	完全クラスター型	完全クラスター型	4	19	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_138406892.1	Stutzerimonas nosocomialis	main	Pseudomonadaceae	Stutzerimonas	GCF_005876855.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_145143001.1	Pseudomonas duriflava	main	Pseudomonadaceae	Pseudomonas	GCF_007830155.1	完全クラスター型	完全クラスター型	4	2488	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_147182764.1	Pistricoccus aurantiacus	main	Halomonadaceae	Pistricoccus	GCF_007954585.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_147933797.1	Massilia arenae	beta	Oxalobacteraceae	Massilia	GCF_008014745.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_150338429.1	Pseudomonas oryzihabitans	main	Pseudomonadaceae	Pseudomonas	GCF_008693825.1	完全クラスター型	完全クラスター型	4	747	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_152389290.1	Azotobacter salinestris	main	Pseudomonadaceae	Azotobacter	GCF_009363155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_160418965.1	Vreelandella zhuhanensis	main	Halomonadaceae	Vreelandella	GCF_009793355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_161735409.1	Pantoea citricola	main	Erwiniaceae	Pantoea	GCF_056678915.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_169375018.1	Pseudomonas azadiae	main	Pseudomonadaceae	Pseudomonas	GCF_019145355.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_169434253.1	Massilia forsythiae	beta	Oxalobacteraceae	Massilia	GCF_012849555.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_181107112.1	Pseudomonas plecoglossicida	main	Pseudomonadaceae	Pseudomonas	GCF_013522855.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_181131912.1	Pseudomonas capeferrum	main	Pseudomonadaceae	Pseudomonas	GCF_013523055.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_183325278.1	Halomonas cerina	main	Halomonadaceae	Halomonas	GCF_014192215.1	完全クラスター型	完全クラスター型	4	3919	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_186553249.1	Pseudomonas urmiensis	main	Pseudomonadaceae	Pseudomonas	GCF_014268815.2	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_188636791.1	Halopseudomonas pertucinogena	main	Pseudomonadaceae	Halopseudomonas	GCF_014646575.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_188865775.1	Pseudomonas asuensis	main	Pseudomonadaceae	Pseudomonas	GCF_014646755.1	完全クラスター型	完全クラスター型	4	806	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_189446108.1	Salinicola rhizosphaerae	main	Halomonadaceae	Salinicola	GCF_014652715.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_191768544.1	Stenotrophomonas lacuserhaii	main	Lysobacteraceae	Stenotrophomonas	GCF_014836545.1	完全クラスター型	完全クラスター型	4	36	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_210272665.1	Chthonobacter rhizosphaerae	main	Pleomorphomonadaceae	Chthonobacter	GCF_013839525.1	完全クラスター型	完全クラスター型	4	29	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_215848554.1	Candidatus Pantoea bituminis	main	Erwiniaceae	Pantoea	GCF_018842675.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_216187592.1	Verticiella alkaliphila	beta	Oxalobacteraceae	Verticiella	GCF_018904615.1	完全クラスター型	完全クラスター型	4	4	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_222925828.1	Pantoea alfalfae	main	Erwiniaceae	Pantoea	GCF_019880205.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_231654335.1	Pseudomonas californiensis	main	Pseudomonadaceae	Pseudomonas	GCF_021147775.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_237253163.1	Pseudomonas petrae	main	Pseudomonadaceae	Pseudomonas	GCF_021728295.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_241646143.1	Rosenbergiella metrosideri	main	Erwiniaceae	Rosenbergiella	GCF_022602565.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_243247522.1	Pseudomonas maioricensis	main	Pseudomonadaceae	Pseudomonas	GCF_022790535.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_243604121.1	Stutzerimonas marianensis	main	Pseudomonadaceae	Stutzerimonas	GCF_022810315.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_246759543.1	Erwinia phyllosphaerae	main	Erwiniaceae	Erwinia	GCF_019132875.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_251979126.1	Salinicola avicenniae	main	Halomonadaceae	Salinicola	GCF_023736115.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_280307006.1	Pseudomonas flavocrustae	main	Pseudomonadaceae	Pseudomonas	GCF_029872515.1	完全クラスター型	完全クラスター型	4	746	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_301250882.1	Erwinia artemisiae	main	Erwiniaceae	Erwinia	GCF_051400835.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_304485336.1	Pseudomonas boreofloridensis	main	Pseudomonadaceae	Pseudomonas	GCF_030580795.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_306395950.1	Telluria beijingensis	beta	Oxalobacteraceae	Telluria	GCF_030770395.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_322463695.1	Pseudomonas gebzensis	main	Pseudomonadaceae	Pseudomonas	GCF_034427815.1	ほぼ完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_323143204.1	Massilia phyllosphaerae	beta	Oxalobacteraceae	Massilia	GCF_034659755.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_338546534.1	Pseudomonas benzopyrenica	main	Pseudomonadaceae	Pseudomonas	GCF_036884265.1	完全クラスター型	完全クラスター型	4	746	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_376948816.1	Azorhizophilus paspali	main	Pseudomonadaceae	Azorhizophilus	GCF_043587585.2	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_379679617.1	Massilia consociata	beta	Oxalobacteraceae	Massilia	GCF_042432755.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_379720467.1	Massilia jejuensis	beta	Oxalobacteraceae	Massilia	GCF_042656795.1	完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_386360964.1	Stutzerimonas tarimensis	main	Pseudomonadaceae	Stutzerimonas	GCF_042648805.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_397217452.1	Pantoea osteomyelitidis	main	Erwiniaceae	Pantoea	GCF_044342975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_413047528.1	Pseudomonas phoenicis	main	Pseudomonadaceae	Pseudomonas	GCF_047302395.1	ほぼ完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_420763614.1	Pseudomonas algeriensis	main	Pseudomonadaceae	Pseudomonas	GCF_048847255.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_427105442.1	Pantoea bangladeshensis	main	Erwiniaceae	Pantoea	GCF_062084274.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_445212332.1	Billgrantia hypersalina	main	Halomonadaceae	Billgrantia	GCF_052584175.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_447527792.1	Vreelandella mediterranea	main	Halomonadaceae	Vreelandella	GCF_970647075.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_447555309.1	Vreelandella xerophytica	main	Halomonadaceae	Vreelandella	GCF_968048975.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_447734321.1	Pseudomonas shirazensis	main	Pseudomonadaceae	Pseudomonas	GCF_976997645.1	ほぼ完全クラスター型	完全クラスター型	4	0	2	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_447957190.1	Vreelandella halophytica	main	Halomonadaceae	Vreelandella	GCF_968193635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_448258904.1	Stutzerimonas tianxiuensis	main	Pseudomonadaceae	Stutzerimonas	GCF_053470365.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_458984085.1	Pseudomonas cistanchae	main	Pseudomonadaceae	Pseudomonas	GCF_054483635.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_459866948.1	Halomonas shantousis	main	Halomonadaceae	Halomonas	GCF_054654615.1	完全クラスター型	完全クラスター型	4	1538	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_479403243.1	Pantoea folii	main	Erwiniaceae	Pantoea	GCF_056678875.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+WP_483831416.1	Pseudomonas artemisiae	main	Pseudomonadaceae	Pseudomonas	GCF_057128685.1	完全クラスター型	完全クラスター型	4	101	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH04511.1	Pantoea sp. SGAir0418	main	Erwiniaceae	Pantoea	GCF_043529865.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH30779.1	Pantoea ananatis	main	Erwiniaceae	Pantoea	GCF_043540155.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH51269.1	Pantoea sp. SGAir0215	main	Erwiniaceae	Pantoea	GCF_043543215.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH61799.1	Pantoea sp. SGAir0184	main	Erwiniaceae	Pantoea	GCF_043544755.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH66216.1	Pantoea sp. SGAir0183	main	Erwiniaceae	Pantoea	GCF_043545505.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH70789.1	Pantoea sp. SGAir0180	main	Erwiniaceae	Pantoea	GCF_043546245.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+XIH80563.1	Pantoea sp. SGAir0175	main	Erwiniaceae	Pantoea	GCF_043547855.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）
+YAF60419.1	Pseudomonas sp. E102	main	Pseudomonadaceae	Pseudomonas	GCF_052660185.1	完全クラスター型	完全クラスター型	4	0	1	RefSeq(GCF)座標: protein_matrix target + GCFプロテオームHMM全ヒット + tblastn包絡（DNAレベル遺伝子）

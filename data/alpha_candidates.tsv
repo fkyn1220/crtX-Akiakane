@@ -1,0 +1,171 @@
+species	family	genus	accession	length_aa	hmm_bits	identity_vs_akiakane	context	verdict_v1.0	note
+Aestuariivita boseongensis	Paracoccaceae	Aestuariivita	WP_050927904.1	442	251.0	29.5% / GCF_001262635.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Affinirhizobium gouqiense	Rhizobiaceae	Affinirhizobium	WP_252755489.1	415	439.2	41.4% / GCF_030435705.1	C40クラスター内	候補	
+Algimonas ampicilliniresistens	Robiginitomaculaceae	Algimonas	WP_284386519.1	458	228.6	29.6% / GCF_030159955.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Algimonas arctica	Robiginitomaculaceae	Algimonas	WP_189497790.1	454	230.4	32.2% / GCF_014652695.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Algimonas porphyrae	Robiginitomaculaceae	Algimonas	WP_284372250.1	455	223.0	30.4% / GCF_030159935.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Allobosea psychrotolerans	Alloboseaceae	Allobosea	WP_245928145.1	484	102.6	27.0% / GCF_002917105.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Alterirhizorhabdus solaris	Rhizorhabdaceae	Alterirhizorhabdus	WP_238995292.1	421	286.5	37.7% / GCF_007785815.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Amaricoccus solimangrovi	Paracoccaceae	Amaricoccus	WP_140456300.1	421	288.8	35.4% / GCF_006385685.1	C40クラスター内	要検討	
+Antarcticirhabdus aurantiaca	Aurantimonadaceae	Antarcticirhabdus	WP_158874402.1	427	377.5	40.7% / GCF_026723785.1	近傍にカロテノイド関連産物のみ	候補	
+Aquamicrobium zhengzhouense	Phyllobacteriaceae	Aquamicrobium	WP_198477916.1	423	395.1	39.7% / GCF_016124105.1	±6 CDS以内にcrt遺伝子なし	候補	
+Aurantimonas aggregata	Aurantimonadaceae	Aurantimonas	WP_163042791.1	422	432.8	42.0% / GCF_010500835.1	C40クラスター内	候補	
+Aurantimonas coralicida	Aurantimonadaceae	Aurantimonas	WP_024349221.1	425	432.4	43.1% / GCF_000421645.1	近傍にカロテノイド関連産物のみ	候補	
+Aurantimonas endophytica	Aurantimonadaceae	Aurantimonas	WP_183207452.1	421	418.9	40.2% / GCF_024105745.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas endophytica	Aurantimonadaceae	Aureimonas	WP_188907908.1	421	392.9	41.1% / GCF_014642635.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas flava	Aurantimonadaceae	Aureimonas	WP_210209682.1	420	372.1	41.3% / GCF_003583935.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas fodinaquatilis	Aurantimonadaceae	Aureimonas	WP_188052175.1	411	415.9	40.0% / GCF_008369445.1	±6 CDS以内にcrt遺伝子なし	候補	
+Aureimonas frigidaquae	Aurantimonadaceae	Aureimonas	WP_062229477.1	423	387.0	42.6% / GCF_001463905.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas glaciei	Aurantimonadaceae	Aureimonas	WP_188853888.1	408	466.6	44.9% / GCF_014643375.1	±6 CDS以内にcrt遺伝子なし	候補	
+Aureimonas mangrovi	Aurantimonadaceae	Aureimonas	WP_185984917.1	423	412.5	40.8% / GCF_014058705.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas phyllosphaerae	Aurantimonadaceae	Aureimonas	WP_416356931.1	421	369.3	41.4% / GCF_047943035.1	C40クラスター内	候補	
+Aureimonas populi	Aurantimonadaceae	Aureimonas	WP_209737019.1	410	419.6	41.8% / GCF_017815515.1	C40クラスター内	候補	
+Aureimonas psammosilenae	Aurantimonadaceae	Aureimonas	WP_193227563.1	421	378.7	38.9% / GCF_009176975.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas pseudogalii	Aurantimonadaceae	Aureimonas	WP_183197727.1	421	391.1	42.3% / GCF_014196835.1	近傍にカロテノイド関連産物のみ	候補	
+Aureimonas ureilytica	Aurantimonadaceae	Aureimonas	WP_019995936.1	419	398.3	41.2% / GCF_001463945.1	近傍にカロテノイド関連産物のみ	候補	
+Chthonobacter albigriseus	Pleomorphomonadaceae	Chthonobacter	WP_181702706.1	426	448.7	41.3% / GCF_013839445.1	C40クラスター内	候補	
+Devosia aurantiaca	Devosiaceae	Devosia	WP_164533412.1	411	375.8	40.2% / GCF_011058215.1	C40クラスター内	候補	
+Devosia rhizoryzae	Devosiaceae	Devosia	WP_325166913.1	333	363.8	41.5% / GCF_016698665.1	C40クラスター内	要検討	
+Devosia submarina	Devosiaceae	Devosia	WP_108396096.1	422	407.1	41.3% / GCF_003056345.1	±6 CDS以内にcrt遺伝子なし	候補	
+Enterovirga aerilata	Methylobacteriaceae	Enterovirga	WP_171218234.1	421	386.9	38.5% / GCF_013044135.1	近傍にカロテノイド関連産物のみ	候補	
+Falsirhodobacter algicola	Paracoccaceae	Falsirhodobacter	WP_211785504.1	397	335.5	37.3% / GCF_018279165.1	±6 CDS以内にcrt遺伝子なし	候補	
+Falsirhodobacter allii	Paracoccaceae	Falsirhodobacter	WP_271973267.1	395	335.5	36.3% / GCF_028307215.1	±6 CDS以内にcrt遺伝子なし	候補	
+Falsirhodobacter deserti	Paracoccaceae	Falsirhodobacter	WP_164876009.1	397	345.8	37.4% / GCF_004015795.1	±6 CDS以内にcrt遺伝子なし	候補	
+Falsirhodobacter halotolerans	Paracoccaceae	Falsirhodobacter	WP_244736769.1	393	343.9	39.6% / GCF_022899245.1	±6 CDS以内にcrt遺伝子なし	候補	
+Falsirhodobacter xinxiangensis	Paracoccaceae	Falsirhodobacter	WP_136684062.1	388	287.8	35.3% / GCF_004959935.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Fulvimarina endophytica	Aurantimonadaceae	Fulvimarina	WP_158555092.1	447	369.2	38.3% / GCF_003403015.1	±6 CDS以内にcrt遺伝子なし	候補	
+Fulvimarina fulva	Aurantimonadaceae	Fulvimarina	WP_346221460.1	446	399.3	38.2% / GCF_039652615.1	±6 CDS以内にcrt遺伝子なし	候補	
+Fulvimarina pelagi	Aurantimonadaceae	Fulvimarina	WP_341871890.1	343	343.4	42.2% / GCF_000153705.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Fulvimarina thalattae	Aurantimonadaceae	Fulvimarina	WP_349940201.1	446	406.1	40.6% / GCF_040239565.1	±6 CDS以内にcrt遺伝子なし	候補	
+Fulvimarina uroteuthidis	Aurantimonadaceae	Fulvimarina	WP_322185446.1	446	388.7	36.0% / GCF_034321785.1	±6 CDS以内にcrt遺伝子なし	候補	
+Halodurantibacterium daqingense	Paracoccaceae	Halodurantibacterium	WP_377402784.1	403	296.6	37.2% / GCF_042666235.1	近傍にカロテノイド関連産物のみ	要検討	
+Halodurantibacterium flavum	Paracoccaceae	Halodurantibacterium	WP_390260308.1	411	328.5	36.8% / GCF_042681825.1	C40クラスター内	候補	
+Halodurantibacterium rhizosphaerae	Paracoccaceae	Halodurantibacterium	WP_519059595.1	413	385.0	42.9% / GCF_008711135.1	C40クラスター内	候補	
+Jiella avicenniae	Aurantimonadaceae	Jiella	WP_233719103.1	430	417.8	39.2% / GCF_021390325.1	近傍にカロテノイド関連産物のみ	候補	
+Jiella endophytica	Aurantimonadaceae	Jiella	WP_134761897.1	427	423.9	38.4% / GCF_004519335.1	C40クラスター内	候補	
+Jiella flava	Aurantimonadaceae	Jiella	WP_207258548.1	415	411.6	39.5% / GCF_017349315.1	C40クラスター内	候補	
+Jiella mangrovi	Aurantimonadaceae	Jiella	WP_209593242.1	430	408.4	37.4% / GCF_017815135.1	C40クラスター内	候補	
+Jiella marina	Aurantimonadaceae	Jiella	WP_255337820.1	426	424.5	40.1% / GCF_024359545.1	C40クラスター内	候補	
+Jiella pacifica	Aurantimonadaceae	Jiella	WP_163461156.1	430	412.0	38.3% / GCF_010500815.1	C40クラスター内	候補	
+Jiella pelagia	Aurantimonadaceae	Jiella	WP_268880709.1	430	420.4	38.5% / GCF_026898155.1	近傍にカロテノイド関連産物のみ	候補	
+Jiella soli	Aurantimonadaceae	Jiella	WP_229153539.1	425	440.5	42.2% / GCF_020615385.1	近傍にカロテノイド関連産物のみ	候補	
+Jiella sonneratiae	Aurantimonadaceae	Jiella	WP_207352571.1	432	418.4	39.0% / GCF_017353515.1	近傍にカロテノイド関連産物のみ	候補	
+Lichenibacterium dinghuense	Lichenihabitantaceae	Lichenibacterium	WP_237481573.1	417	407.6	38.3% / GCF_021730615.1	±6 CDS以内にcrt遺伝子なし	候補	
+Lichenibacterium minor	Lichenihabitantaceae	Lichenibacterium	WP_129227190.1	417	412.3	38.6% / GCF_004137685.1	±6 CDS以内にcrt遺伝子なし	候補	
+Lichenibacterium ramalinae	Lichenihabitantaceae	Lichenibacterium	WP_129221574.1	414	423.1	40.1% / GCF_004137085.1	±6 CDS以内にcrt遺伝子なし	候補	
+Lichenifustis flavocetrariae	Lichenihabitantaceae	Lichenifustis	WP_282585042.1	434	448.7	43.4% / GCF_026130545.1	近傍にカロテノイド関連産物のみ	候補	
+Mangrovibrevibacter kandeliae	Aurantimonadaceae	Mangrovibrevibacter	WP_256801656.1	424	452.1	44.5% / GCF_024519155.1	C40クラスター内	候補	
+Mangrovicella endophytica	Aurantimonadaceae	Mangrovicella	WP_102959994.1	426	434.0	41.4% / GCF_002893625.1	C40クラスター内	候補	
+Mesocryomonas fontinalis	Aurantimonadaceae	Mesocryomonas	WP_472939730.1	417	435.6	45.1% / GCF_055730125.2	±6 CDS以内にcrt遺伝子なし	候補	
+Mesocryomonas lacus	Aurantimonadaceae	Mesocryomonas	WP_472951474.1	417	438.1	44.6% / GCF_055730105.2	±6 CDS以内にcrt遺伝子なし	候補	
+Mesorhizobium hungaricum	Phyllobacteriaceae	Mesorhizobium	WP_083237601.1	439	100.9	32.6% / GCF_001705425.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Mesorhizobium liriopis	Phyllobacteriaceae	Mesorhizobium	WP_252818147.1	341	391.4	48.1% / GCF_024053505.1	C40クラスター内	要検討	
+Methylobacterium brachythecii	Methylobacteriaceae	Methylobacterium	WP_183506685.1	423	115.9	29.7% / GCF_014196345.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Methylocapsa aurea	Beijerinckiaceae	Methylocapsa	WP_036261119.1	451	107.5	25.9% / GCF_000746085.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Methylocystis parvus	Methylocystaceae	Methylocystis	WP_016918859.1	444	113.6	28.8% / GCF_027571405.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Methylorubrum rhodinum	Methylobacteriaceae	Methylorubrum	WP_183571969.1	419	388.8	40.0% / GCF_014199935.1	±6 CDS以内にcrt遺伝子なし	候補	
+Methylorubrum subtropicum	Methylobacteriaceae	Methylorubrum	WP_342153961.1	419	383.4	40.9% / GCF_038442325.1	±6 CDS以内にcrt遺伝子なし	候補	
+Methylosinus trichosporium	Methylocystaceae	Methylosinus	WP_003611884.1	434	105.5	28.8% / GCF_000178815.2	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Mongoliimonas terrestris	Pleomorphomonadaceae	Mongoliimonas	WP_075215270.1	432	489.5	45.9% / GCF_001927285.1	C40クラスター内	候補	
+Neorhizobium turbinariae	Rhizobiaceae	Neorhizobium	WP_248682497.1	427	438.2	40.1% / GCF_023223505.1	±6 CDS以内にcrt遺伝子なし	候補	
+Neoroseomonas marina	Acetobacteraceae	Neoroseomonas	WP_170053223.1	427	108.4	26.5% / GCF_012927745.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Neoroseomonas oryzicola	Acetobacteraceae	Neoroseomonas	WP_168041657.1	427	119.6	27.0% / GCF_012163135.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Nitratireductor aestuarii	Phyllobacteriaceae	Nitratireductor	WP_188721156.1	387	377.1	39.6% / GCF_014641695.1	近傍にカロテノイド関連産物のみ	候補	
+Paracoccus acridae	Paracoccaceae	Paracoccus	WP_188714139.1	404	330.7	37.1% / GCF_014642735.1	C40クラスター内	候補	
+Paracoccus actinidiae	Paracoccaceae	Paracoccus	WP_306751246.1	404	326.6	37.6% / GCF_030863885.1	C40クラスター内	候補	
+Paracoccus aeridis	Paracoccaceae	Paracoccus	WP_136650309.1	405	280.6	37.2% / GCF_004923205.2	C40クラスター内	要検討	
+Paracoccus aerius	Paracoccaceae	Paracoccus	WP_191310158.1	449	326.0	37.7% / GCF_016757275.1	C40クラスター内	候補	
+Paracoccus albicereus	Paracoccaceae	Paracoccus	WP_255328310.1	405	266.1	34.7% / GCF_024359525.1	近傍にカロテノイド関連産物のみ	要検討	
+Paracoccus angustae	Paracoccaceae	Paracoccus	WP_377764515.1	404	316.9	36.4% / GCF_042648745.1	C40クラスター内	候補	
+Paracoccus aurantiacus	Paracoccaceae	Paracoccus	WP_186827348.1	368	239.0	36.2% / GCF_007993065.1	近傍にカロテノイド関連産物のみ	要検討	
+Paracoccus beibuensis	Paracoccaceae	Paracoccus	WP_265501890.1	402	330.8	38.7% / GCF_026162625.1	±6 CDS以内にcrt遺伝子なし	候補	
+Paracoccus benzoatiresistens	Paracoccaceae	Paracoccus	WP_268941226.1	411	321.8	37.5% / GCF_026913015.1	C40クラスター内	候補	
+Paracoccus bogoriensis	Paracoccaceae	Paracoccus	WP_219828975.1	406	269.2	39.5% / GCF_019431455.1	近傍にカロテノイド関連産物のみ	要検討	
+Paracoccus endophyticus	Paracoccaceae	Paracoccus	WP_112872820.1	402	293.0	36.1% / GCF_003286075.1	C40クラスター内	要検討	
+Paracoccus everestensis	Paracoccaceae	Paracoccus	WP_234855374.1	404	326.3	37.4% / GCF_021491915.1	C40クラスター内	候補	
+Paracoccus fontiphilus	Paracoccaceae	Paracoccus	WP_207467746.1	404	319.2	35.2% / GCF_017356265.1	C40クラスター内	候補	
+Paracoccus gahaiensis	Paracoccaceae	Paracoccus	WP_169308823.1	411	338.6	37.5% / GCF_005048225.1	±6 CDS以内にcrt遺伝子なし	候補	
+Paracoccus haematequi	Paracoccaceae	Paracoccus	WP_206437034.1	308	279.6	40.5% / GCF_900631945.1	C40クラスター内	要検討	
+Paracoccus haeundaensis	Paracoccaceae	Paracoccus	WP_176695052.1	415	298.6	35.3% / GCF_006239215.1	±6 CDS以内にcrt遺伝子なし	要検討	文献でCrtX機能の報告がある種だが(研究計画§3.2、原典確認はscreen12)、現プロファイルでは298.6 bitsで要検討。プロファイルのシード偏り(screen3死角4)の影響が疑われる
+Paracoccus hibiscisoli	Paracoccaceae	Paracoccus	WP_136856385.1	412	306.0	35.1% / GCF_005048265.1	±6 CDS以内にcrt遺伝子なし	候補	
+Paracoccus liaowanqingii	Paracoccaceae	Paracoccus	WP_139616296.1	414	338.5	38.7% / GCF_004683865.2	±6 CDS以内にcrt遺伝子なし	候補	
+Paracoccus lichenicola	Paracoccaceae	Paracoccus	WP_154762940.1	404	313.7	36.6% / GCF_009708075.1	C40クラスター内	候補	
+Paracoccus luteus	Paracoccaceae	Paracoccus	WP_134726322.1	402	285.1	35.7% / GCF_004522155.1	近傍にカロテノイド関連産物のみ	要検討	
+Paracoccus marcusii	Paracoccaceae	Paracoccus	WP_217846420.1	415	295.0	35.0% / GCF_019141545.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Paracoccus marinus	Paracoccaceae	Paracoccus	WP_143796686.1	407	277.5	35.7% / GCF_007018965.1	C40クラスター内	要検討	
+Paracoccus niistensis	Paracoccaceae	Paracoccus	WP_377698285.1	402	290.8	39.9% / GCF_042432925.1	C40クラスター内	要検討	
+Paracoccus rhizosphaerae	Paracoccaceae	Paracoccus	WP_265507891.1	431	334.4	39.7% / GCF_042649245.1	±6 CDS以内にcrt遺伝子なし	候補	
+Paracoccus salipaludis	Paracoccaceae	Paracoccus	WP_095640461.1	402	304.9	41.7% / GCF_002287065.1	C40クラスター内	候補	
+Paracoccus shandongensis	Paracoccaceae	Paracoccus	WP_207103108.1	353	295.0	37.9% / GCF_017315735.1	C40クラスター内	要検討	
+Paracoccus sphaerophysae	Paracoccaceae	Paracoccus	WP_052042205.1	399	248.6	35.4% / GCF_000763805.1	近傍にカロテノイド関連産物のみ	要検討	
+Paracoccus subflavus	Paracoccaceae	Paracoccus	WP_165455714.1	405	314.7	35.9% / GCF_004310345.1	C40クラスター内	候補	
+Paracoccus yeei	Paracoccaceae	Paracoccus	WP_028718803.1	400	300.7	36.6% / GCF_049391125.1	C40クラスター内	候補	
+Paracoccus yibinensis	Paracoccaceae	Paracoccus	WP_306604796.1	404	326.6	36.7% / GCF_030846195.1	C40クラスター内	候補	
+Plantimonas leprariae	Aurantimonadaceae	Plantimonas	WP_210248871.1	420	391.0	40.8% / GCF_008802405.1	C40クラスター内	候補	
+Pseudorhizobium halotolerans	Rhizobiaceae	Pseudorhizobium	WP_142589155.1	413	399.0	40.0% / GCF_902153235.2	C40クラスター内	候補	
+Pseudorhizobium tarimense	Rhizobiaceae	Pseudorhizobium	WP_354532490.1	189	231.8	48.6% / GCF_022968135.1	C40クラスター内	要検討	
+Rhizobium deserti	Rhizobiaceae	Rhizobium	WP_133316446.1	417	443.5	40.8% / GCF_004358025.1	C40クラスター内	候補	
+Rhizobium halophilum	Rhizobiaceae	Rhizobium	WP_394801974.1	318	359.2	44.3% / GCF_021648825.1	C40クラスター内	要検討	
+Rhizorhabdus phycosphaerae	Rhizorhabdaceae	Rhizorhabdus	WP_165324337.1	426	359.7	38.3% / GCF_011044255.1	±6 CDS以内にcrt遺伝子なし	候補	
+Rhodovastum atsumiense	Acetobacteraceae	Rhodovastum	WP_150042016.1	402	328.7	38.6% / GCF_937425535.1	C40クラスター内	候補	
+Roseixanthobacter finlandensis	Xanthobacteraceae	Roseixanthobacter	WP_394080930.1	417	431.4	41.3% / GCF_043195105.2	C40クラスター内	候補	
+Roseixanthobacter glucoisosaccharinicivorans	Xanthobacteraceae	Roseixanthobacter	WP_394066240.1	419	429.2	41.4% / GCF_043195095.2	C40クラスター内	候補	
+Roseixanthobacter liquoris	Xanthobacteraceae	Roseixanthobacter	WP_394041375.1	419	432.5	42.0% / GCF_043195135.2	C40クラスター内	候補	
+Roseixanthobacter pseudopolyaromaticivorans	Xanthobacteraceae	Roseixanthobacter	WP_394013195.1	419	433.4	41.4% / GCF_043195145.2	C40クラスター内	候補	
+Roseixanthobacter psychrophilus	Xanthobacteraceae	Roseixanthobacter	WP_429006417.1	419	430.5	41.1% / GCF_043195195.1	C40クラスター内	候補	
+Roseomonas alba	Roseomonadaceae	Roseomonas	WP_219764857.1	427	112.9	28.8% / GCF_019430885.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Sphingomonas abaci	Sphingomonadaceae	Sphingomonas	WP_343058866.1	433	306.1	39.6% / GCF_014199625.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas aerolata	Sphingomonadaceae	Sphingomonas	WP_235516409.1	435	326.2	36.2% / GCF_023935825.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas aerophila	Sphingomonadaceae	Sphingomonas	WP_184058230.1	427	318.9	32.8% / GCF_014199305.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas albertensis	Sphingomonadaceae	Sphingomonas	WP_328805522.1	395	294.4	37.2% / GCF_044501755.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas aliaeris	Sphingomonadaceae	Sphingomonas	WP_202094618.1	411	324.6	36.5% / GCF_016743815.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas arabinosi	Sphingomonadaceae	Sphingomonas	WP_332743190.1	448	303.6	37.8% / GCF_036663715.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas aracearum	Sphingomonadaceae	Sphingomonas	WP_114686439.1	421	289.8	37.0% / GCF_003345355.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas arenae	Sphingomonadaceae	Sphingomonas	WP_205480359.1	410	347.4	37.6% / GCF_016924655.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas arvum	Sphingomonadaceae	Sphingomonas	WP_264881195.1	417	371.6	40.1% / GCF_026013565.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas astaxanthinifaciens	Sphingomonadaceae	Sphingomonas	WP_156957026.1	406	318.2	36.9% / GCF_000711715.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas aurantiaca	Sphingomonadaceae	Sphingomonas	WP_244185396.1	435	312.0	38.0% / GCF_003050705.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas citricola	Sphingomonadaceae	Sphingomonas	WP_308461571.1	399	282.7	35.2% / GCF_019429535.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas cynarae	Sphingomonadaceae	Sphingomonas	WP_344693757.1	410	330.1	38.4% / GCF_039537815.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas endolithica	Sphingomonadaceae	Sphingomonas	WP_260599420.1	422	319.1	37.7% / GCF_025231525.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas faeni	Sphingomonadaceae	Sphingomonas	WP_244186804.1	435	323.6	37.2% / GCF_003053745.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas ginkgonis	Sphingomonadaceae	Sphingomonas	WP_239016939.1	414	316.1	36.5% / GCF_003970925.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas ginsengisoli	Sphingomonadaceae	Sphingomonas	WP_114228200.1	404	324.1	39.8% / GCF_009363895.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas glaciei	Sphingomonadaceae	Sphingomonas	WP_249504571.1	407	312.8	35.3% / GCF_023380025.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas hominis	Sphingomonadaceae	Sphingomonas	WP_343044480.1	410	328.4	36.5% / GCF_013328205.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas humi	Sphingomonadaceae	Sphingomonas	WP_344710270.1	393	291.8	36.5% / GCF_039536725.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas kaistensis	Sphingomonadaceae	Sphingomonas	WP_168069034.1	407	310.3	35.6% / GCF_011927725.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas larreae	Sphingomonadaceae	Sphingomonas	WP_436804919.1	420	307.5	36.8% / GCF_051400595.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas lenta	Sphingomonadaceae	Sphingomonas	WP_245841467.1	423	352.7	38.0% / GCF_002288825.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas longa	Sphingomonadaceae	Sphingomonas	WP_204196785.1	418	324.8	37.4% / GCF_016892685.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas mesophila	Sphingomonadaceae	Sphingomonas	WP_118858238.1	438	385.5	38.4% / GCF_003499275.1	C40クラスター内	候補	
+Sphingomonas metalli	Sphingomonadaceae	Sphingomonas	WP_229664484.1	411	309.1	37.9% / GCF_014641735.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas mucosissima	Sphingomonadaceae	Sphingomonas	WP_245833261.1	320	240.4	38.0% / GCF_002197665.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas piscis	Sphingomonadaceae	Sphingomonas	WP_166412042.1	437	391.0	40.5% / GCF_011300455.1	C40クラスター内	候補	
+Sphingomonas rosea	Sphingomonadaceae	Sphingomonas	WP_344697038.1	406	308.4	37.1% / GCF_039538065.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas sandaracina	Sphingomonadaceae	Sphingomonas	WP_332801303.1	451	320.0	37.8% / GCF_036663695.1	±6 CDS以内にcrt遺伝子なし	候補	
+Sphingomonas sorbitolis	Sphingomonadaceae	Sphingomonas	WP_332756723.1	395	287.7	37.6% / GCF_036663875.1	±6 CDS以内にcrt遺伝子なし	要検討	
+Sphingomonas swuensis	Sphingomonadaceae	Sphingomonas	WP_344706997.1	406	303.8	36.8% / GCF_039538045.1	±6 CDS以内にcrt遺伝子なし	候補	
+Terribium terrae	Phyllobacteriaceae	Terribium	WP_024926759.1	439	101.4	32.6% / GCF_008727715.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	
+Tianweitania aestuarii	Phyllobacteriaceae	Tianweitania	WP_213982778.1	425	450.6	44.3% / GCF_018457165.1	C40クラスター内	候補	
+Tianweitania populi	Phyllobacteriaceae	Tianweitania	WP_210312965.1	409	438.1	44.6% / GCF_014652875.1	C40クラスター内	候補	
+Tianweitania sediminis	Phyllobacteriaceae	Tianweitania	WP_209333603.1	426	451.1	42.5% / GCF_017813335.1	近傍にカロテノイド関連産物のみ	候補	
+Velazquezella soli	Rhizobiaceae	Velazquezella	WP_471891470.1	410	439.4	40.5% / GCF_977018685.1	近傍にカロテノイド関連産物のみ	候補	
+Xanthobacter agilis	Xanthobacteraceae	Xanthobacter	WP_237346321.1	421	388.3	40.0% / GCF_030814935.1	C40クラスター内	候補	
+Xanthobacter albus	Xanthobacteraceae	Xanthobacter	WP_394035306.1	414	395.0	40.0% / GCF_043194895.2	C40クラスター内	候補	
+Xanthobacter aminoxidans	Xanthobacteraceae	Xanthobacter	WP_394005953.1	421	398.4	41.2% / GCF_043193615.1	C40クラスター内	候補	
+Xanthobacter autotrophicus	Xanthobacteraceae	Xanthobacter	WP_138400019.1	418	398.9	39.8% / GCF_005871085.1	C40クラスター内	候補	
+Xanthobacter cornucopiae	Xanthobacteraceae	Xanthobacter	WP_393996382.1	419	389.1	41.0% / GCF_043195065.2	C40クラスター内	候補	
+Xanthobacter dioxanivorans	Xanthobacteraceae	Xanthobacter	WP_203192573.1	414	389.7	40.8% / GCF_016807805.1	C40クラスター内	候補	
+Xanthobacter flavus	Xanthobacteraceae	Xanthobacter	WP_281806548.1	421	396.9	40.5% / GCF_027925205.1	C40クラスター内	候補	
+Xanthobacter luteus	Xanthobacteraceae	Xanthobacter	WP_348832621.1	417	393.3	41.2% / GCF_040049235.1	C40クラスター内	候補	
+Xanthobacter lutulentifluminis	Xanthobacteraceae	Xanthobacter	WP_394115022.1	417	396.2	40.9% / GCF_043194675.2	C40クラスター内	候補	
+Xanthobacter nonsaccharivorans	Xanthobacteraceae	Xanthobacter	WP_393981389.1	415	393.8	41.2% / GCF_043194755.2	C40クラスター内	候補	
+Xanthobacter oligotrophicus	Xanthobacteraceae	Xanthobacter	WP_149577169.1	418	393.3	39.3% / GCF_008364685.1	C40クラスター内	候補	
+Xanthobacter pollutisoli	Xanthobacteraceae	Xanthobacter	WP_348839291.1	415	386.3	39.9% / GCF_040044995.1	C40クラスター内	候補	
+Xanthobacter pseudotagetidis	Xanthobacteraceae	Xanthobacter	WP_394019547.1	417	399.0	41.4% / GCF_043194795.2	C40クラスター内	候補	
+Xanthobacter sediminis	Xanthobacteraceae	Xanthobacter	WP_393990244.1	414	392.1	40.3% / GCF_043195015.1	C40クラスター内	候補	
+Xanthobacter tagetidis	Xanthobacteraceae	Xanthobacter	WP_147453011.1	416	398.2	41.2% / GCF_014206845.1	C40クラスター内	候補	
+Xanthobacter versatilis	Xanthobacteraceae	Xanthobacter	WP_394094094.1	418	398.3	39.9% / GCF_043193975.1	C40クラスター内	候補	
+Xanthobacter wiegelii	Xanthobacteraceae	Xanthobacter	WP_394102603.1	421	399.6	40.5% / GCF_043193855.2	C40クラスター内	候補	
+endosymbiont of	Holosporaceae		WP_038538409.1	408	101.9	22.0% / GCF_000730245.1	対象外（確実/偽陽性のため文脈確認は未実施）	偽陽性の疑い	

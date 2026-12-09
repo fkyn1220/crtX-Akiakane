@@ -1,0 +1,10 @@
+accession	species	subfamily	reason
+A0ABS5JEK7	Nissabacter archeti	SF1	medoid of SF1 (n=392)
+AAA21261.1	Pantoea agglomerans	SF1	functionally reported in literature: Pantoea agglomerans
+BBA66854.1	Pseudomonas sp.	SF1	Akiakane query strain (Fukaya et al. 2018)
+SPZ08513.1	Pseudomonas luteola	SF1	C30-context unresolved (P. luteola)
+STD15021.1	Cronobacter universalis	SF_unassigned	C30-context unresolved (C. universalis)
+WP_138400019.1	Xanthobacter autotrophicus	not_in_main_set	functionally reported in literature: Xanthobacter autotrophicus
+WP_176695052.1	Paracoccus haeundaensis	not_in_main_set	functionally reported in literature: Paracoccus haeundaensis
+WP_210272665.1	Chthonobacter rhizosphaerae	SF1	only alpha representative meeting strict criteria
+XIH30779.1	Pantoea ananatis	SF1	functionally reported in literature: Pantoea ananatis

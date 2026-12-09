@@ -1,0 +1,17 @@
+species	family	genus	taxon_group	crtx_protein_accession	assembly_accession	crtx_hmm_bits_screen5	crtx_hmm_bits_screen19	cluster_type_screen28	cluster_type_pre_screen28	pathway_class_screen19
+Ramlibacter tataouinensis TTB310	Oxalobacteraceae	Ramlibacter	Betaproteobacteria	WP_013900087.1	GCF_000215705.1	611.4	611.4	完全クラスター型		経路完備
+Massilia niastensis DSM 21313	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_020652233.1	GCF_000382345.1	620.6	620.6	完全クラスター型		経路完備
+Janthinobacterium psychrotolerans	Oxalobacteraceae	Janthinobacterium	Betaproteobacteria	WP_082988658.1	GCF_001677885.1	600.5	600.5	完全クラスター型		経路完備
+Pseudoduganella armeniaca	Oxalobacteraceae	Pseudoduganella	Betaproteobacteria	WP_107144231.1	GCF_003028855.1	638.5	638.5	完全クラスター型		経路完備
+Massilia oculi	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_109344866.1	GCF_003143515.1	588.7	588.7	完全クラスター型		経路完備
+Pseudoduganella plicata	Oxalobacteraceae	Pseudoduganella	Betaproteobacteria	WP_134386301.1	GCF_004421005.1	633.9	633.9	完全クラスター型		経路完備
+Ramlibacter rhizophilus	Oxalobacteraceae	Ramlibacter	Betaproteobacteria	WP_135285595.1	GCF_004681965.1	513.9	513.9	完全クラスター型		経路完備
+Massilia arenae	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_147933797.1	GCF_008014745.1	594.8	594.8	完全クラスター型		経路完備
+Massilia forsythiae	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_169434253.1	GCF_012849555.1	619.1	619.1	完全クラスター型		経路完備
+Verticiella alkaliphila	Oxalobacteraceae	Verticiella	Betaproteobacteria	WP_216187592.1	GCF_018904615.1	513.5	513.5	完全クラスター型		経路完備
+Telluria beijingensis	Oxalobacteraceae	Telluria	Betaproteobacteria	WP_306395950.1	GCF_030770395.1	597.8	597.8	完全クラスター型		経路完備
+Azohydromonas lata	Oxalobacteraceae	Azohydromonas	Betaproteobacteria	WP_066332894.1	GCF_034427735.1	549.1	549.1	完全クラスター型		経路完備
+Duganella zoogloeoides	Oxalobacteraceae	Duganella	Betaproteobacteria	WP_019923701.1	GCF_034479515.1	590.6	590.6	完全クラスター型		経路完備
+Massilia phyllosphaerae	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_323143204.1	GCF_034659755.1	609.1	609.1	完全クラスター型		経路完備
+Massilia consociata	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_379679617.1	GCF_042432755.1	653.2	653.2	完全クラスター型		経路完備
+Massilia jejuensis	Oxalobacteraceae	Massilia	Betaproteobacteria	WP_379720467.1	GCF_042656795.1	637.6	637.6	完全クラスター型		経路完備

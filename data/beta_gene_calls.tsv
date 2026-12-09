@@ -1,0 +1,113 @@
+set	species	crtx_accession	gene	call	hmm_bits	hmm_evalue	protein_accession	locus_tag	contig	start	end	strand	evidence_source
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtE	PD	353.8	1.4e-106	WP_013900088.1	RTA_RS03960	NC_015677.1	802941	803939	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtB	PD	446.2	1.3e-134	WP_013900084.1	RTA_RS03940	NC_015677.1	797806	798738	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtI	P	956.3	5.8e-289	WP_013900085.1	RTA_RS03945	NC_015677.1	798735	800222	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtY	P	571.6	1.8e-172	WP_013900086.1	RTA_RS03950	NC_015677.1	800219	801415	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtZ	P	219.7	4.1e-66	WP_013900082.1	RTA_RS03930	NC_015677.1	796531	797046	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtX	P	611.4		WP_013900087.1	RTA_RS03955	NC_015677.1	801417	802766	-	screen19 verification against representative genome
+beta	Ramlibacter tataouinensis TTB310	WP_013900087.1	crtW	P	239.0								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtE	PD	376.6	2.3e-113	WP_020652232.1	H162_RS0104370	NZ_KB908080.1	53850	54860	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtB	PD	499.8	9.1e-151	WP_020652236.1	H162_RS0104390	NZ_KB908080.1	58890	59834	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtI	P	982.7	8.9e-297	WP_026354211.1	H162_RS0104385	NZ_KB908080.1	57403	58893	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtY	P	609.4	8.9e-184	WP_020652234.1	H162_RS0104380	NZ_KB908080.1	56216	57406	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtZ	P	290.1	1.5e-87	WP_020652237.1	H162_RS0104395	NZ_KB908080.1	59731	60264	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtX	P	620.6		WP_020652233.1	H162_RS0104375	NZ_KB908080.1	54928	56223	+	screen19 verification against representative genome
+beta	Massilia niastensis DSM 21313	WP_020652233.1	crtW	A	33.9								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtE	PD	348.4	8.2e-105	WP_065306030.1	ASR47_RS01660	NZ_LOCQ01000033.1	22861	23841	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtB	P	510.1	5.9e-154	WP_065306027.1	ASR47_RS01640	NZ_LOCQ01000033.1	17911	18879	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtI	P	997.6	2.4e-301	WP_065306028.1	ASR47_RS01645	NZ_LOCQ01000033.1	18876	20366	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtY	P	623.7	3.4e-188	WP_065306029.1	ASR47_RS01650	NZ_LOCQ01000033.1	20363	21550	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtZ	P	311.6	3.4e-94	WP_065306026.1	ASR47_RS01635	NZ_LOCQ01000033.1	17481	18002	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtX	P	600.5		WP_082988658.1	ASR47_RS01655	NZ_LOCQ01000033.1	21543	22871	-	screen19 verification against representative genome
+beta	Janthinobacterium psychrotolerans	WP_082988658.1	crtW	A	40.0								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtE	PD	369.9	2.4e-111	WP_107144232.1	C9I28_RS27190	NZ_CP028324.1	6238314	6239285	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtB	P	515.8	1.2e-155	WP_107144229.1	C9I28_RS27170	NZ_CP028324.1	6233394	6234365	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtI	P	998.9	9.8e-302	WP_219909743.1	C9I28_RS27175	NZ_CP028324.1	6234362	6235849	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtY	P	628.3	1.4e-189	WP_107144230.1	C9I28_RS27180	NZ_CP028324.1	6235846	6237021	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtZ	P	303.7	9.2e-92	WP_219909742.1	C9I28_RS27165	NZ_CP028324.1	6232964	6233497	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtX	P	638.5		WP_107144231.1	C9I28_RS27185	NZ_CP028324.1	6237018	6238304	-	screen19 verification against representative genome
+beta	Pseudoduganella armeniaca	WP_107144231.1	crtW	A	45.4								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia oculi	WP_109344866.1	crtE	PD	368.2	7.3e-111	WP_109344865.1	DIR46_RS08600	NZ_CP029343.1	1856638	1857633	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia oculi	WP_109344866.1	crtB	P	508.3	2e-153	WP_109344869.1	DIR46_RS08620	NZ_CP029343.1	1861680	1862678	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia oculi	WP_109344866.1	crtI	P	992.8	6.4e-300	WP_109344868.1	DIR46_RS08615	NZ_CP029343.1	1860157	1861683	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia oculi	WP_109344866.1	crtY	P	618.0	1.8e-186	WP_109344867.1	DIR46_RS08610	NZ_CP029343.1	1858964	1860160	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia oculi	WP_109344866.1	crtZ	P	310.4	7.7e-94	WP_109344870.1	DIR46_RS08625	NZ_CP029343.1	1862569	1863108	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia oculi	WP_109344866.1	crtX	P	588.7		WP_109344866.1	DIR46_RS08605	NZ_CP029343.1	1857649	1858971	+	screen19 verification against representative genome
+beta	Massilia oculi	WP_109344866.1	crtW	A	30.8								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Pseudoduganella plicata	WP_134386301.1	crtE	PD	379.4	2.8e-114	WP_134386300.1	E1742_RS17795	NZ_CP038026.1	4064911	4065906	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella plicata	WP_134386301.1	crtB	P	520.6	3.6e-157	WP_134386303.1	E1742_RS17815	NZ_CP038026.1	4069867	4070817	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella plicata	WP_134386301.1	crtI	P	998.2	1.6e-301	WP_134386302.1	E1742_RS17810	NZ_CP038026.1	4068383	4069870	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella plicata	WP_134386301.1	crtY	P	557.1	5.7e-168	WP_229466851.1	E1742_RS17805	NZ_CP038026.1	4067324	4068376	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella plicata	WP_134386301.1	crtZ	P	301.6	3.8e-91	WP_134386304.1	E1742_RS17820	NZ_CP038026.1	4070738	4071247	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Pseudoduganella plicata	WP_134386301.1	crtX	P	633.9		WP_134386301.1	E1742_RS17800	NZ_CP038026.1	4065916	4067208	+	screen19 verification against representative genome
+beta	Pseudoduganella plicata	WP_134386301.1	crtW	A	28.5								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtE	PD	267.4	3.1e-80	WP_240787074.1	EZ242_RS12910	NZ_SMLL01000005.1	13851	14705	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtB	PD	423.5	1.2e-127	WP_240787076.1	EZ242_RS12930	NZ_SMLL01000005.1	18868	19920	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtI	PD	919.9	7e-278	WP_240787075.1	EZ242_RS12925	NZ_SMLL01000005.1	17381	18871	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtY	P	578.4	1.7e-174	WP_135285596.1	EZ242_RS12920	NZ_SMLL01000005.1	16185	17384	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtZ	P	234.8	1e-70	WP_135285597.1	EZ242_RS12935	NZ_SMLL01000005.1	19930	20430	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtX	P	513.9		WP_135285595.1	EZ242_RS12915	NZ_SMLL01000005.1	14858	16183	+	screen19 verification against representative genome
+beta	Ramlibacter rhizophilus	WP_135285595.1	crtW	A	33.9								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia arenae	WP_147933797.1	crtE	PD	367.3	1.4e-110	WP_147933798.1	FVD38_RS04955	NZ_VPFD01000004.1	186223	187221	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia arenae	WP_147933797.1	crtB	P	503.5	5.9e-152	WP_147933794.1	FVD38_RS04935	NZ_VPFD01000004.1	181194	182189	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia arenae	WP_147933797.1	crtI	P	994.9	1.6e-300	WP_147933795.1	FVD38_RS04940	NZ_VPFD01000004.1	182186	183712	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia arenae	WP_147933797.1	crtY	P	616.2	6.9e-186	WP_147933796.1	FVD38_RS04945	NZ_VPFD01000004.1	183709	184905	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia arenae	WP_147933797.1	crtZ	P	309.0	2.1e-93	WP_147933793.1	FVD38_RS04930	NZ_VPFD01000004.1	180764	181300	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia arenae	WP_147933797.1	crtX	P	594.8		WP_147933797.1	FVD38_RS04950	NZ_VPFD01000004.1	184898	186208	-	screen19 verification against representative genome
+beta	Massilia arenae	WP_147933797.1	crtW	A	29.6								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia forsythiae	WP_169434253.1	crtE	PD	375.7	3.8e-113	WP_169434252.1	HH212_RS04335	NZ_CP051685.1	1008638	1009630	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia forsythiae	WP_169434253.1	crtB	P	529.2	9.3e-160	WP_211172454.1	HH212_RS04355	NZ_CP051685.1	1013678	1014673	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia forsythiae	WP_169434253.1	crtI	P	1005.9	7e-304	WP_169434255.1	HH212_RS04350	NZ_CP051685.1	1012167	1013681	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia forsythiae	WP_169434253.1	crtY	P	620.1	4.5e-187	WP_169434254.1	HH212_RS04345	NZ_CP051685.1	1010992	1012170	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia forsythiae	WP_169434253.1	crtZ	D	9.6	0.18	WP_170205599.1	HH212_RS21360	NZ_CP051685.1	5097387	5098688	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia forsythiae	WP_169434253.1	crtX	P	619.1		WP_169434253.1	HH212_RS04340	NZ_CP051685.1	1009664	1010995	+	screen19 verification against representative genome
+beta	Massilia forsythiae	WP_169434253.1	crtW	A	34.3								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Verticiella alkaliphila	WP_216187592.1	crtE	PD	345.3	5.6e-104	WP_216187594.1	IMZ29_RS20400	NZ_JADCNH010000050.1	24350	25237	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Verticiella alkaliphila	WP_216187592.1	crtB	PD	419.5	1.9e-126	WP_216187586.1	IMZ29_RS20380	NZ_JADCNH010000050.1	19110	20069	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Verticiella alkaliphila	WP_216187592.1	crtI	PD	915.4	1.6e-276	WP_216187589.1	IMZ29_RS20385	NZ_JADCNH010000050.1	20066	21604	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Verticiella alkaliphila	WP_216187592.1	crtY	P	561.9	1.7e-169	WP_371820374.1	IMZ29_RS20390	NZ_JADCNH010000050.1	21626	22885	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Verticiella alkaliphila	WP_216187592.1	crtZ	P	262.1	4.2e-79	WP_216187584.1	IMZ29_RS20375	NZ_JADCNH010000050.1	18630	19106	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Verticiella alkaliphila	WP_216187592.1	crtX	P	513.5		WP_216187592.1	IMZ29_RS20395	NZ_JADCNH010000050.1	22882	24219	-	screen19 verification against representative genome
+beta	Verticiella alkaliphila	WP_216187592.1	crtW	A	28.5								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Telluria beijingensis	WP_306395950.1	crtE	PD	375.0	6.4e-113	WP_306395951.1	Q9246_RS05165	NZ_CP132480.1	1156840	1157835	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Telluria beijingensis	WP_306395950.1	crtB	P	503.3	6.9e-152	WP_306395946.1	Q9246_RS05145	NZ_CP132480.1	1151854	1152843	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Telluria beijingensis	WP_306395950.1	crtI	P	989.0	9.6e-299	WP_306395947.1	Q9246_RS05150	NZ_CP132480.1	1152840	1154354	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Telluria beijingensis	WP_306395950.1	crtY	P	617.0	3.8e-186	WP_306395948.1	Q9246_RS05155	NZ_CP132480.1	1154351	1155520	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Telluria beijingensis	WP_306395950.1	crtZ	P	310.7	6.3e-94	WP_306395945.1	Q9246_RS05140	NZ_CP132480.1	1151424	1151957	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Telluria beijingensis	WP_306395950.1	crtX	P	597.8		WP_306395950.1	Q9246_RS05160	NZ_CP132480.1	1155513	1156823	-	screen19 verification against representative genome
+beta	Telluria beijingensis	WP_306395950.1	crtW	A	30.4								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Azohydromonas lata	WP_066332894.1	crtE	PD	333.3	4.2e-100	WP_322466649.1	SM757_RS18700	NZ_JAXOJX010000032.1	37621	38598	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Azohydromonas lata	WP_066332894.1	crtB	PD	467.9	5.6e-141	WP_322466652.1	SM757_RS18720	NZ_JAXOJX010000032.1	42798	43826	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Azohydromonas lata	WP_066332894.1	crtI	PD	940.2	7.9e-284	WP_322466651.1	SM757_RS18715	NZ_JAXOJX010000032.1	41317	42801	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Azohydromonas lata	WP_066332894.1	crtY	P	600.3	6.1e-181	WP_322466650.1	SM757_RS18710	NZ_JAXOJX010000032.1	40115	41320	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Azohydromonas lata	WP_066332894.1	crtZ	P	261.7	9.1e-79	WP_322466653.1	SM757_RS18725	NZ_JAXOJX010000032.1	43852	44379	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Azohydromonas lata	WP_066332894.1	crtX	P	549.1		WP_066332894.1	SM757_RS18705	NZ_JAXOJX010000032.1	38839	40125	+	screen19 verification against representative genome
+beta	Azohydromonas lata	WP_066332894.1	crtW	P	239.0								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Duganella zoogloeoides	WP_019923701.1	crtE	PD	371.6	7.2e-112	WP_019923702.1	SR858_RS00810	NZ_CP140152.1	176663	177604	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Duganella zoogloeoides	WP_019923701.1	crtB	P	513.6	5.2e-155	WP_019923698.1	SR858_RS00790	NZ_CP140152.1	171504	172499	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Duganella zoogloeoides	WP_019923701.1	crtI	P	990.0	5.1e-299	WP_019923699.1	SR858_RS00795	NZ_CP140152.1	172496	173995	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Duganella zoogloeoides	WP_019923701.1	crtY	P	629.0	9.1e-190	WP_019923700.1	SR858_RS00800	NZ_CP140152.1	173992	175194	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Duganella zoogloeoides	WP_019923701.1	crtZ	D	16.6	0.0013	WP_019921371.1	SR858_RS22120	NZ_CP140152.1	5009609	5010892	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Duganella zoogloeoides	WP_019923701.1	crtX	P	590.6		WP_019923701.1	SR858_RS00805	NZ_CP140152.1	175191	176630	-	screen19 verification against representative genome
+beta	Duganella zoogloeoides	WP_019923701.1	crtW	A	30.4								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia phyllosphaerae	WP_323143204.1	crtE	PD	362.2	5.6e-109	WP_323143203.1	U1H99_RS18670	NZ_JAXSQX010000004.1	636537	637463	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia phyllosphaerae	WP_323143204.1	crtB	P	519.1	1.3e-156	WP_323143207.1	U1H99_RS18690	NZ_JAXSQX010000004.1	641455	642441	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia phyllosphaerae	WP_323143204.1	crtI	P	995.7	1e-300	WP_323143206.1	U1H99_RS18685	NZ_JAXSQX010000004.1	639968	641458	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia phyllosphaerae	WP_323143204.1	crtY	P	628.1	1.8e-189	WP_323143205.1	U1H99_RS18680	NZ_JAXSQX010000004.1	638796	639971	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia phyllosphaerae	WP_323143204.1	crtZ	P	296.1	2.1e-89	WP_323143208.1	U1H99_RS18695	NZ_JAXSQX010000004.1	642326	642871	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia phyllosphaerae	WP_323143204.1	crtX	P	609.1		WP_323143204.1	U1H99_RS18675	NZ_JAXSQX010000004.1	637480	638799	+	screen19 verification against representative genome
+beta	Massilia phyllosphaerae	WP_323143204.1	crtW	A	28.9								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia consociata	WP_379679617.1	crtE	PD	369.8	2.2e-111	WP_379679616.1	ACFFJK_RS12930	NZ_JBHLWP010000011.1	412098	413114	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia consociata	WP_379679617.1	crtB	P	521.9	1.3e-157	WP_379679620.1	ACFFJK_RS12950	NZ_JBHLWP010000011.1	417196	418188	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia consociata	WP_379679617.1	crtI	P	983.6	3.5e-297	WP_379679619.1	ACFFJK_RS12945	NZ_JBHLWP010000011.1	415658	417199	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia consociata	WP_379679617.1	crtY	P	620.7	2.6e-187	WP_379679618.1	ACFFJK_RS12940	NZ_JBHLWP010000011.1	414432	415661	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia consociata	WP_379679617.1	crtZ	P	307.0	7.3e-93	WP_379679621.1	ACFFJK_RS12955	NZ_JBHLWP010000011.1	418079	418618	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia consociata	WP_379679617.1	crtX	P	653.2		WP_379679617.1	ACFFJK_RS12935	NZ_JBHLWP010000011.1	413132	414439	+	screen19 verification against representative genome
+beta	Massilia consociata	WP_379679617.1	crtW	A	30.0								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
+beta	Massilia jejuensis	WP_379720467.1	crtE	PD	374.8	6.3e-113	WP_379720470.1	ACFPOU_RS10615	NZ_JBHSMS010000035.1	39622	40596	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia jejuensis	WP_379720467.1	crtB	P	517.3	3.3e-156	WP_379720458.1	ACFPOU_RS10595	NZ_JBHSMS010000035.1	34661	35641	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia jejuensis	WP_379720467.1	crtI	P	982.6	7.2e-297	WP_379720461.1	ACFPOU_RS10600	NZ_JBHSMS010000035.1	35638	37128	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia jejuensis	WP_379720467.1	crtY	P	611.9	1.2e-184	WP_379720464.1	ACFPOU_RS10605	NZ_JBHSMS010000035.1	37125	38309	-	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia jejuensis	WP_379720467.1	crtZ	P	293.9	7.8e-89	WP_379720455.1	ACFPOU_RS10590	NZ_JBHSMS010000035.1	34231	34746	+	screen19 (HMM profile search of representative genome + tblastn follow-up)
+beta	Massilia jejuensis	WP_379720467.1	crtX	P	637.6		WP_379720467.1	ACFPOU_RS10610	NZ_JBHSMS010000035.1	38302	39594	-	screen19 verification against representative genome
+beta	Massilia jejuensis	WP_379720467.1	crtW	P	248.0								screen19 (BLASTP vs screen16-calibrated 12-sequence panel + tblastn follow-up); per-hit protein accession/coordinates not retained in source files
