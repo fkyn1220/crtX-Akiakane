@@ -1,0 +1,555 @@
+accession	species	verdict	group	up_nearest_crt	up_nearest_strand	dist_same_bp	crt_down_same
+A0A1H1Z0C9	Halopseudomonas xinjiangensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+A0A1I1W3Y7	Phytopseudomonas straminea	確実	A_cluster_internal	idi(prod)	-	-4	True
+A0A1I3NLI5	Phytopseudomonas argentinensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+A0A1I3Z463	Candidatus Pantoea symbiotica	確実	A_cluster_internal	crtE(prod)	+	14	True
+A0A1M7J389	Phytopseudomonas punonensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+A0A286DPG1	Candidatus Pantoea floridensis	確実	A_cluster_internal	crtE(prod)	+	14	True
+A0A365TQ34	Vreelandella sulfidaeris	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0A3N4NKL1	Candidatus Pantoea deserta	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0A3S0W3N5	Vreelandella nanhaiensis	確実	A_cluster_internal	fni(prod)	+	-4	True
+A0A3S0YL35	Vreelandella populi	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0A506QH67	Pantoea deleyi	確実	B_cluster_head		+	9	True
+A0A506VF87	Mixta tenebrionis	確実	A_cluster_internal	fni(prod)	+	-4	True
+A0A518XIY2	Candidatus Pantoea soli	確実	B_cluster_head		+	8	True
+A0A7X1KRW7	Pseudomonas baltica	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0A7Y9XK56	Phytopseudomonas flavescens	確実	A_cluster_internal	idi(prod)	-	-4	True
+A0A8J7VUR7	Coralloluteibacterium stylophorae	確実	A_cluster_internal	fni	+	-4	True
+A0A917PRY0	Pseudomonas matsuisoli	確実	A_cluster_internal	fni	-	-4	True
+A0AA50DH37	Erwinia pyri	確実	A_cluster_internal	fni	+	-4	True
+A0AAJ5UC21	Pantoea piersonii	確実	A_cluster_internal	fni	+	-4	True
+A0AB34CMP4	Candidatus Pantoea gossypiicola	確実	B_cluster_head		+	9	True
+A0ABP2ZIV4	Enterobacter cloacae	確実	A_cluster_internal	fni	+	-4	True
+A0ABR7Z1D4	Pseudomonas typographi	確実	A_cluster_internal	fni(prod)	+	-4	True
+A0ABR9A4H9	Pseudomonas lutea	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ABR9BXK6	Pseudomonas coleopterorum	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ABR9FZ80	Halomonas colorata	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ABS1Z5G1	Pantoea eucrina	確実	B_cluster_head		+	12	True
+A0ABS4C3G0	Pseudomonas alliivorans	確実	A_cluster_internal	fni(prod)	+	-4	True
+A0ABS5JEK7	Nissabacter archeti	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ABS5SXS9	Rosenbergiella gaditana	確実	B_cluster_head		-	9	True
+A0ABS5T484	Rosenbergiella australiborealis	確実	B_cluster_head		-	9	True
+A0ABS6ZJ09	Billgrantia antri	確実	A_cluster_internal	fni	+	1	True
+A0ABS7RWB7	Leclercia barmai	確実	C_standalone		+	946	False
+A0ABS8DP62	Vreelandella malpeensis	確実	B_cluster_head		+	17	True
+A0ABT1VRD0	Pantoea trifolii	確実	B_cluster_head		-	14	True
+A0ABT2EH42	Halomonas dongshanensis	確実	A_cluster_internal	fni	+	-4	True
+A0ABT9T8V1	[Curtobacterium] plantarum	確実	A_cluster_internal	crtE(prod)	+	9	True
+A0ABU7ND11	Pseudomonas viridiflava	確実	A_cluster_internal	fni	-	-4	True
+A0ABU8Q1C3	Pantoea nemavictus	確実	B_cluster_head		-	14	True
+A0ABV1PK25	Franconibacter daqui	確実	A_cluster_internal	fni	-	-4	True
+A0ABV2DZD0	Pantoea leporis	確実	B_cluster_head		-	14	True
+A0ABV4ACG3	Pseudenterobacter timonensis	確実	A_cluster_internal	fni	-	-4	True
+A0ABV4E3D1	Erwinia aeris	確実	A_cluster_internal	fni	-	-4	True
+A0ABV7LZZ0	Modicisalibacter luteus	確実	A_cluster_internal	fni	-	-8	True
+A0ABW7CHT4	Erwinia plantamica	確実	A_cluster_internal	fni	+	-4	True
+A0ABX0QV54	Candidatus Pantoea formicae	確実	B_cluster_head		-	14	True
+A0ABX0RKE8	Candidatus Pantoea multigeneris	確実	B_cluster_head		-	-4	True
+A0ABX0RPD4	Candidatus Pantoea communis	確実	B_cluster_head		-	14	True
+A0ABX0YGH5	Pseudomonas quercus	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ABX8K0P2	Leclercia pneumoniae	確実	C_standalone		+	956	False
+A0ABY2ZJR7	Pantoea eucalypti	確実	B_cluster_head		+	9	True
+A0ABY7HSS9	Rouxiella chamberiensis	確実	A_cluster_internal	fni	-	-4	True
+A0ACC5VQR9	Vreelandella aquamarina	確実	A_cluster_internal	fni(prod)	-	-4	True
+A0ACH1WVK1	Halomonas kashgarensis	確実	A_cluster_internal	fni	+	1	True
+A0ACH3NDJ7	Pantoea phytostimulans	確実	B_cluster_head		-	9	True
+A0ACS9WJU8	Pantoea phosphatilytica	確実	B_cluster_head		-	9	True
+AAA21261.1	Pantoea agglomerans	確実	A_cluster_internal	crte	+	9	True
+AAZ73128.1	Enterobacteriaceae bacterium DC260	確実	A_cluster_internal	crte	+	14	True
+AAZ73140.1	Enterobacteriaceae bacterium DC416	確実	A_cluster_internal	crte	+	14	True
+AAZ73147.1	Enterobacteriaceae bacterium DC413	確実	A_cluster_internal	idi	+	-4	True
+ABE77351.1	Pantoea sp. C1B1Y	確実	A_cluster_internal	crte	+	9	True
+AHY41271.1	Stutzerimonas decontaminans	確実	A_cluster_internal	idi(prod)	+	20	True
+AIR90893.1	Pseudomonas cremoricolorata	確実	A_cluster_internal	idi(prod)	-	-4	True
+AIS18187.1	Pseudomonas rhizosphaerae	確実	A_cluster_internal	idi(prod)	+	-4	True
+AIX75037.1	Pantoea sp. PSNIH2	確実	A_cluster_internal	idi(prod)	-	-4	True
+AJA71152.1	Pantoea sp. PSNIH1	確実	A_cluster_internal	crtE(prod)	+	12	True
+ALB64063.1	Cronobacter condimenti	確実	A_cluster_internal	idi(prod)	+	-4	True
+ALB68152.1	Cronobacter dublinensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+ALB69421.1	Cronobacter muytjensii	確実	A_cluster_internal	idi(prod)	-	-4	True
+ALX77279.1	Cronobacter malonaticus	確実	A_cluster_internal	fni(prod)	-	-4	True
+AMA45862.1	Pseudomonas alabamensis	確実	A_cluster_internal	fni(prod)	-	-4	True
+AQW68451.1	Pseudomonas parafulva	確実	A_cluster_internal	fni(prod)	-	-4	True
+ARF52664.1	Pantoea stewartii	確実	A_cluster_internal	crtE(prod)	-	9	True
+ARJ41356.1	Pantoea alhagi	確実	A_cluster_internal	fni(prod)	-	-4	True
+ASL27116.1	Azotobacter chroococcum	確実	A_cluster_internal	idi(prod)	+	16	True
+ASR43375.1	Xanthomonas citri	確実	A_cluster_internal	fni(prod)	-	-4	True
+AST69143.1	Kosakonia cowanii	確実	A_cluster_internal	fni(prod)	-	-4	True
+ATD67888.1	Luteimonas chenhongjianii	確実	A_cluster_internal	fni(prod)	-	-4	True
+AUF96234.1	Pseudomonas sp. 02C 26	確実	A_cluster_internal	fni(prod)	-	-4	True
+AUU86779.1	Leclercia sp. LSNIH1	確実	C_standalone		-	943	False
+AUX92180.1	Mixta gaviniae	確実	A_cluster_internal	fni(prod)	+	-4	True
+AUY40247.1	Leclercia sp. LSNIH3	確実	C_standalone		+	954	False
+AVF57799.1	Pseudomonas fulva	確実	A_cluster_internal	fni(prod)	+	-4	True
+AWM60240.1	Stutzerimonas stutzeri	確実	A_cluster_internal	fni(prod)	+	19	True
+AWP34749.1	Pantoea vagans	確実	A_cluster_internal	crtE(prod)	+	9	True
+AWT12574.1	Stutzerimonas frequens	確実	A_cluster_internal	fni(prod)	+	19	True
+AZZ46951.1	Pseudomonadaceae bacterium SI-3	確実	A_cluster_internal	fni(prod)	-	46	True
+BBA66854.1	Pseudomonas sp.	確実	A_cluster_internal	idi	+	-4	True
+CAH0176538.1	Pseudomonas sp. Bi70	確実	A_cluster_internal	fni	+	-4	True
+CAH9018497.1	Candidatus Nitrosacidicoccus urinae	候補	C_standalone		+	4182	False
+CAI3788810.1	Pseudomonas sp. MM227	確実	A_cluster_internal	fni	+	-4	True
+CAK6500851.1	Pantoea sp. Nvir	確実	A_cluster_internal	fni	+	-4	True
+CAO1659581.1	Salinicola sp. NYA28a	確実	A_cluster_internal	fni(prod)	-	-4	True
+CAZ90574.1	Franconibacter helveticus	確実	A_cluster_internal	fni	-	-76	True
+CBA33697.1	Cronobacter turicensis	確実	A_cluster_internal	fni	+	-4	True
+CEG54859.1	Stutzerimonas xanthomarina	確実	A_cluster_internal	fni	+	19	True
+CRN08096.1	Pseudomonas sp. URMO17WK12:I11	確実	A_cluster_internal	fni	-	-4	True
+ESQ99408.1	Stutzerimonas chloritidismutans	確実	A_cluster_internal	idi(prod)	-	19	True
+GCA54299.1	Pseudomonas sp. SCT	確実	A_cluster_internal	fni	+	20	True
+KAF0858414.1	Mixta calida	確実	A_cluster_internal	idi(prod)	+	-4	True
+KFE56476.1	Pseudomonas syringae	確実	B_cluster_head	crtE(prod)	-	2169	True
+KGT86042.1	Enterobacter cancerogenus	確実	B_cluster_head				True
+KIP87005.1	Stenotrophomonas maltophilia	確実	A_cluster_internal	idi(prod)	-	-4	True
+KJJ64712.1	Pseudomonas sp. 10B238	確実	A_cluster_internal	idi(prod)	+	46	True
+KJS80883.1	[Pseudomonas] sp. BICA1-14	確実	A_cluster_internal	idi(prod)	-	19	True
+KJV28201.1	Pantoea sp. SM3	確実	A_cluster_internal	crtE(prod)	+	14	True
+KJV45524.1	Pantoea sp. BL1	確実	A_cluster_internal	crtE(prod)	-	14	True
+KKB03162.1	Pantoea anthophila	確実	A_cluster_internal	crtE(prod)	-	9	True
+KMV34607.1	Franconibacter pulveris	確実	A_cluster_internal	idi(prod)	+	-4	True
+KNC05528.1	Pantoea sp. RIT-PI-b	確実	A_cluster_internal	crtE(prod)	+	14	True
+KNC08449.1	Klebsiella sp. RIT-PI-d	確実	A_cluster_internal	idi(prod)	+	-1	True
+KNC15972.1	Pseudomonas sp. RIT-PI-a	確実	A_cluster_internal	idi(prod)	-	-4	True
+KOA70011.1	Pantoea sp. CFSAN033090	確実	A_cluster_internal	crtE(prod)	+	9	True
+KPB71265.1	Pseudomonas syringae group genomosp. 3	確実	A_cluster_internal	idi(prod)	+	-4	True
+KQQ60042.1	Pseudomonas sp. Leaf127	確実	A_cluster_internal	idi(prod)	+	-4	True
+KQQ62835.1	Pseudomonas sp. Leaf129	確実	A_cluster_internal	idi(prod)	-	-4	True
+KRW66554.1	Pseudomonas sp. TTU2014-105ASC	確実	A_cluster_internal	idi(prod)	+	19	True
+KTC12227.1	Pseudomonas marginalis	確実	A_cluster_internal	idi(prod)	+	-4	True
+KTR98259.1	Pantoea dispersa	確実	A_cluster_internal	crtE(prod)	-	14	True
+KUM44765.1	Pseudomonas sp. EpS/L25	確実	A_cluster_internal	idi(prod)	-	26	True
+KYP94099.1	bacteria symbiont BFo2 of Frankliniella occidentalis	確実	A_cluster_internal	crtE(prod)	+	9	True
+OAE03913.1	Pantoea sp. OXWO6B1	確実	A_cluster_internal	crtE(prod)	-	9	True
+OCX24847.1	Pseudomonas graminis	確実	A_cluster_internal	fni(prod)	+	-4	True
+OCX98829.1	Pseudomonas sp. K35	確実	A_cluster_internal	fni(prod)	-	19	True
+OHC13167.1	Pseudomonadales bacterium GWC1_66_9	要検討	B_cluster_head		+	8	True
+OHC16758.1	Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	確実	A_cluster_internal	fni(prod)	+	19	True
+OHZ03211.1	Salinicola sp. MIT1003	確実	A_cluster_internal	fni(prod)	-	-4	True
+OIX98283.1	Pantoea sp. Ae16	確実	A_cluster_internal	crtE(prod)	+	12	True
+OLR19596.1	Enterobacter kobei	確実	A_cluster_internal	fni(prod)	+	-4	True
+OLU16918.1	Pseudomonas sp. PA1(2017)	確実	A_cluster_internal	fni(prod)	-	-4	True
+OLU29410.1	Pseudomonas sp. PA15(2017)	確実	A_cluster_internal	fni(prod)	+	-4	True
+OLU33828.1	Pseudomonas sp. PA27(2017)	確実	A_cluster_internal	fni(prod)	-	-4	True
+ONH52343.1	Pseudomonas cedrina	確実	A_cluster_internal	fni(prod)	+	-4	True
+OQP30621.1	Pantoea latae	確実	A_cluster_internal	fni(prod)	+	-4	True
+ORC62104.1	Pseudomonas floridensis	確実	A_cluster_internal	fni(prod)	-	-4	True
+ORM55917.1	Pantoea conspicua	確実	A_cluster_internal	crtE(prod)	-	9	True
+ORM70154.1	Pantoea rwandensis	確実	A_cluster_internal	crtE(prod)	+	14	True
+ORM73339.1	Pantoea wallisii	確実	A_cluster_internal	crtE(prod)	-	8	True
+OWS74288.1	Pantoea sp. VS1	確実	A_cluster_internal	crtE(prod)	+	14	True
+OWY75477.1	Pantoea sp. AMG 501	確実	A_cluster_internal	crtE(prod)	-	9	True
+OXM20242.1	Pantoea sp. AV62	確実	A_cluster_internal	crtE(prod)	-	9	True
+OYT83639.1	Pseudomonas sp. PGPPP4	確実	A_cluster_internal	fni(prod)	-	-1	True
+PBJ81573.1	Lysobacteraceae bacterium NML93-0399	確実	A_cluster_internal	fni(prod)	-	-4	True
+PHX38921.1	Pseudomonas sp. NZIPFR-PS5	要検討	B_cluster_head				True
+PIJ45581.1	Tatumella sp. OPLPL6	確実	A_cluster_internal	crtE(prod)	-	9	True
+PJZ07563.1	Pantoea rodasii	確実	A_cluster_internal	crtE(prod)	+	14	True
+PKG94812.1	Pseudomonas sp. Choline-3u-10	確実	A_cluster_internal	fni(prod)	+	46	True
+PKH69701.1	Stenotrophomonas sp. Betaine-02u-23	確実	A_cluster_internal	fni(prod)	-	-4	True
+PKH74193.1	Stenotrophomonas sp. Betaine-02u-21	確実	A_cluster_internal	fni(prod)	+	-4	True
+PKH94606.1	Stenotrophomonas sp. Bg11-02	確実	A_cluster_internal	fni(prod)	+	-4	True
+PKL95656.1	Gammaproteobacteria bacterium HGW-Gammaproteobacteria-9	要検討	A_cluster_internal	fni(prod)	-	20	False
+PLR25773.1	Pantoea endophytica	確実	A_cluster_internal	crtE(prod)	+	14	True
+PLR38752.1	Chimaeribacter californicus	確実	A_cluster_internal	fni(prod)	-	-4	True
+PLR39353.1	Chimaeribacter coloradensis	確実	A_cluster_internal	fni(prod)	-	-4	True
+PLR54309.1	Chimaeribacter arupi	確実	A_cluster_internal	fni(prod)	+	-4	True
+PNK70296.1	Pantoea sp. FDAARGOS_194	確実	A_cluster_internal	fni(prod)	-	-4	True
+POF89159.1	Pseudomonas putida	確実	A_cluster_internal	fni(prod)	-	-4	True
+POP49411.1	Superficieibacter electus	確実	A_cluster_internal	fni(prod)	+	-1	True
+POU04019.1	Escherichia sp. ESNIH1	確実	A_cluster_internal	fni(prod)	-	-4	True
+POU41207.1	Pantoea sp. PSNIH5	確実	A_cluster_internal	fni(prod)	-	-4	True
+POU70319.1	Pantoea sp. PSNIH4	確実	A_cluster_internal	fni(prod)	-	-4	True
+POU76243.1	Leclercia sp. LSNIH7	確実	C_standalone		-	943	False
+POU78194.1	Leclercia sp. LSNIH6	確実	C_standalone		-	943	False
+POV33550.1	Leclercia sp. LSNIH5	確実	C_standalone		+	943	False
+POW52939.1	Leclercia sp. LSNIH8	確実	C_standalone		-	943	False
+POW55325.1	Candidatus Pantoea alvi	確実	A_cluster_internal	fni(prod)	-	-4	True
+POW65811.1	Leclercia sp. LSNIH2	確実	C_standalone		+	943	False
+POW71511.1	Leclercia sp. LSNIH4	確実	C_standalone		-	954	False
+POY65699.1	Pantoea sp. PSNIH3	確実	A_cluster_internal	fni(prod)	+	-4	True
+PPC62160.1	Pantoea sp. ICBG 1758	確実	A_cluster_internal	crtE(prod)	-	12	True
+PPC69419.1	Pantoea sp. ICBG 828	確実	A_cluster_internal	crtE(prod)	+	14	True
+PPC71745.1	Pantoea sp. ICBG 985	確実	A_cluster_internal	crtE(prod)	+	14	True
+PQX74685.1	Cronobacter sakazakii	確実	A_cluster_internal	fni(prod)	+	-4	False
+PRY66827.1	Vreelandella songnenensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+PSN09739.1	Siccibacter turicensis	候補	C_standalone		+	145	False
+PWW14062.1	Pantoea sp. AG702	確実	A_cluster_internal	crtE(prod)	+	9	True
+PXV74150.1	Pantoea sp. PNA 03-3	確実	A_cluster_internal	crtE(prod)	-	9	True
+PXW15555.1	Pantoea sp. JKS000250	確実	A_cluster_internal	crtE(prod)	+	9	True
+PZL89959.1	Pantoea sp. ARC270	確実	A_cluster_internal	crtE(prod)	+	9	True
+PZL95682.1	Pantoea graminicola	確実	A_cluster_internal	crtE(prod)	-	9	True
+PZP23004.1	Pseudomonas kuykendallii	確実	A_cluster_internal	fni(prod)	+	16	True
+QCR35664.1	Nissabacter sp. SGAir0207	確実	A_cluster_internal	fni(prod)	+	-4	True
+QHM73849.1	Mixta intestinalis	確実	A_cluster_internal	fni	+	-4	True
+QHM76864.1	Mixta theicola	確実	A_cluster_internal	fni	-	-4	True
+RKT90593.1	Pantoea allii	確実	A_cluster_internal	crtE(prod)	+	9	True
+SEO52842.1	Pseudomonas sp. Snoq117.2	確実	A_cluster_internal	idi(prod)	+	26	True
+SEQ33285.1	Rosenbergiella nectarea	確実	A_cluster_internal	crtE(prod)	+	9	True
+SFJ42247.1	Stutzerimonas kunmingensis	確実	A_cluster_internal	idi(prod)	+	19	True
+SFO06972.1	Candidatus Pantoea varia	確実	A_cluster_internal	crtE(prod)	+	9	True
+SFR11360.1	Enterobacter sp. kpr-6	確実	A_cluster_internal	idi(prod)	+	-4	True
+SFU77846.1	Halomonas korlensis	確実	B_cluster_head	crtE(prod)	-	1089	True
+SPZ08513.1	Pseudomonas luteola	確実	A_cluster_internal	fni	+	0	True
+STD15021.1	Cronobacter universalis	確実	A_cluster_internal	fni	+	-4	True
+STQ61412.1	Pseudescherichia vulneris	確実	A_cluster_internal	fni	-	-4	True
+SYX90666.1	Pseudomonas reidholzensis	確実	A_cluster_internal	fni	+	-4	True
+TDS67796.1	Pantoea sp. PNA 14-12	確実	A_cluster_internal	crtE(prod)	-	9	True
+TDX31689.1	Modicisalibacter xianhensis	確実	A_cluster_internal	idi(prod)	-	-8	True
+TWD38332.1	Pantoea sp. SJZ147	確実	A_cluster_internal	crtE(prod)	-	9	True
+UCB32635.1	Duffyella gerundensis	確実	A_cluster_internal	fni	+	-4	True
+UPI0002711E06	Pantoea sp. GM01	確実	A_cluster_internal	crtE(prod)	+	14	True
+UPI00035E2162	Vreelandella zhanjiangensis	確実	A_cluster_internal	fni	+	-4	True
+UPI0004ED7C47	Pseudomonas saudimassiliensis	確実	A_cluster_internal	idi(prod)	-	-4	True
+UPI00055618D3	Erwinia oleae	確実	A_cluster_internal	fni	+	-4	True
+UPI0005916C79	Pseudomonas massiliensis	確実	A_cluster_internal	fni	-	-4	True
+UPI0006647A84	Rosenbergiella epipactidis	確実	A_cluster_internal	crtE(prod)	-	9	True
+UPI00073E4759	Type-D symbiont	確実	B_cluster_head		+	14	True
+UPI00090EE798	Pseudomonas asturiensis	確実	A_cluster_internal	idi(prod)	+	-4	True
+UPI000BC57199	Pantoea sp. GL120224-02	確実	A_cluster_internal	crtE(prod)	-	14	True
+UPI000D360B98	Pantoea sp. RIT413	確実	B_cluster_head		-	12	True
+UPI000DF25D04	Leclercia sp. W6	確実	C_standalone		+	944	False
+UPI000F60AB2E	Kosakonia sp. CCTCC M2018092	確実	A_cluster_internal	fni(prod)	-	-4	True
+UPI001030D0A2	[Erwinia] mediterraneensis	確実	B_cluster_head		+	1	True
+UPI0010A7A19E	Pantoea sp. R102	確実	B_cluster_head		+	14	True
+UPI001106D3EF	Enterobacter sp. MF024	確実	C_standalone		+	946	False
+UPI00117D0A5A	Pantoea sp. paga	確実	B_cluster_head		+	9	True
+UPI0011AD80E1	Pseudomonas sp. AG1028	確実	A_cluster_internal	idi(prod)	-	-4	True
+UPI0012327098	Pantoea sp. M_9	確実	B_cluster_head		-	12	True
+UPI0012392E1C	Pseudomonas profundi	確実	A_cluster_internal	fni	+	-4	True
+UPI00123C0106	Pseudomonas saliphila	確実	A_cluster_internal	fni	-	-4	True
+UPI0012E1DA79	Leclercia sp. 119287	確実	C_standalone		-	1843	False
+UPI001322DC64	Pantoea sp. Seng	確実	B_cluster_head		+	14	True
+UPI001354268B	Pantoea sp. Taur	確実	B_cluster_head		-	14	True
+UPI0013A76C38	Pseudomonas sp. OIL-1	確実	A_cluster_internal	fni(prod)	-	-4	True
+UPI0014198431	Pantoea sp. Cy-640	確実	B_cluster_head		-	14	True
+UPI001419F053	Pantoea sp. Ap-870	確実	B_cluster_head		+	14	True
+UPI00141A4B4B	Pantoea sp. Acro-807	確実	B_cluster_head		+	12	True
+UPI00142D7992	Pantoea sp. EKM10T	確実	B_cluster_head		-	9	True
+UPI0015CED8FE	Enterobacter sp. Sphag1F	確実	A_cluster_internal	crtE(prod)	-	14	True
+UPI0015E3F3E2	Pseudomonas japonica	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI00177D3271	Pantoea sp. PNT01	確実	B_cluster_head		-	9	True
+UPI00177E8734	Pseudomonas sp. CFBP 13719	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI00177FDAF9	Pseudomonas sp. CFBP 13602	確実	A_cluster_internal	fni(prod)	-	-4	True
+UPI001780608E	Pseudomonas sp. CFBP 8758	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI0017817426	Pantoea sp. PNT03	確実	B_cluster_head		-	14	True
+UPI00178452C0	Pseudomonas sp. PDM12	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI00178610C2	Pseudomonas sp. CFBP 13727	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI0017864471	Pseudomonas sp. CFBP 13710	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI0017866B6D	Pseudomonas sp. CFBP 8771	確実	A_cluster_internal	fni(prod)	+	-4	True
+UPI0017877B04	Pseudomonas sp. PDM11	確実	A_cluster_internal	fni(prod)	-	-4	True
+UPI001909CAAA	Pantoea sp. S61	確実	B_cluster_head		-	14	True
+UPI00190ABBED	Erwinia sp. S63	確実	B_cluster_head		-	14	True
+UPI00190DBD75	Erwinia sp. S59	確実	B_cluster_head		-	14	True
+UPI001913F821	Pseudomonas sp. S36	確実	A_cluster_internal	fni(prod)	-	-4	True
+UPI001AA818F9	Pantoea sp. 1B4	確実	B_cluster_head		-	9	True
+UPI001BFF1BC7	Pantoea sp. B270	確実	B_cluster_head		-	14	True
+UPI001C46435F	Enterobacter sp. ENT03	確実	A_cluster_internal	fni	+	-4	True
+UPI001C46B225	Pseudomonas sp. sia0905	確実	A_cluster_internal	fni	+	-4	True
+UPI001C94F2C7	Pantoea sp. DY-5	確実	B_cluster_head		+	14	True
+UPI001C96F209	Pantoea sp. DY-17	確実	B_cluster_head		-	14	True
+UPI001C97D936	Pantoea sp. DY-15	確実	B_cluster_head		+	14	True
+UPI001CC0A2A2	Pseudomonas nanhaiensis	確実	A_cluster_internal	fni	+	-4	True
+UPI00209C7363	Halomonas sp. 707D7	確実	B_cluster_head		-	17	True
+UPI0020A10DE2	Halomonas sp. 707D4	確実	C_standalone				False
+UPI002150150D	Pseudescherichia sp. L3	確実	A_cluster_internal	fni	-	-4	True
+UPI002156F8ED	Pantoea sp. SOD02	確実	B_cluster_head		+	14	True
+UPI0021A85797	Pantoea sp. XY16	確実	B_cluster_head		-	9	True
+UPI0021E36321	Halomonas sp. GD1P12	確実	B_cluster_head		-	22	True
+UPI00221E5079	Pantoea sp. JV6	確実	B_cluster_head		+	9	True
+UPI0022208E78	Pantoea sp. RG18	確実	B_cluster_head		-	9	True
+UPI0022378591	Pantoea sp. JK	確実	B_cluster_head		-	14	True
+UPI0022AEE43B	Pantoea sp. LMR881	確実	B_cluster_head		+	9	True
+UPI002363A220	Pseudomonas sp. CNPSo 3701	確実	A_cluster_internal	fni	+	-4	True
+UPI0023E1B4B2	Superficieibacter sp. HKU1	確実	A_cluster_internal	fni	+	-1	True
+UPI0024135337	Pantoea sp. X85	確実	B_cluster_head		+	14	True
+UPI0024499330	Kosakonia sp. HypNH10	確実	A_cluster_internal	fni	-	-4	True
+UPI0024530C5F	Pantoea sp. SS70	確実	B_cluster_head		+	14	True
+UPI0024B567E0	Pantoea sp. EABMAA-21	確実	B_cluster_head		+	14	True
+UPI0024B60056	Pantoea sp. EA-12	確実	B_cluster_head		-	14	True
+UPI0024B9AB4A	Pantoea sp. Lij88	確実	B_cluster_head		-	9	True
+UPI00264D58C2	Erwinia wuhanensis	確実	A_cluster_internal	fni	-	-4	True
+UPI0026F13085	Pantoea sp. SIMBA_079	確実	A_cluster_internal	crtE(prod)	+	12	True
+UPI00280820F8	Pseudomonas sp. G34	確実	A_cluster_internal	fni	-	-4	True
+UPI002856F30A	Mixta sp. BE291	確実	A_cluster_internal	idi(prod)	-	-4	True
+UPI0028988034	Halomonas sp. PAMB 3232	確実	B_cluster_head		+	22	True
+UPI00289E4373	Halomonas sp. PAMB 3264	確実	B_cluster_head		+	22	True
+UPI00299073AA	Erwinia sp. MMLR14_017	確実	A_cluster_internal	fni	-	-4	True
+UPI002ABEA093	Enterobacter sp. PGRG2	確実	A_cluster_internal	fni	+	-4	True
+UPI002B21A57B	Pantoea sp. S18	確実	B_cluster_head		+	14	True
+UPI002B2F9966	Leclercia adecarboxylata	確実	C_standalone		+	943	False
+UPI002FC81E3A	Rouxiella sp. T17	確実	A_cluster_internal	fni	-	9	True
+UPI002FFF3558	Pantoea sp. Haah2121	確実	B_cluster_head		-	9	True
+UPI003008B84D	Erwinia sp. CGal63	確実	A_cluster_internal	fni	-	-4	True
+UPI0031833A0D	Pantoea sp. MBD-2R	確実	A_cluster_internal	fni	+	-4	True
+UPI003192E626	Erwinia magellanica	確実	A_cluster_internal	fni	-	-4	True
+UPI003195650A	Erwinia psychrophila	確実	A_cluster_internal	fni	-	-4	True
+UPI0031F5A63A	Pantoea sp. BRR-3P	確実	X_other		-	-729090	False
+UPI0032EC7F74	Pseudomonas sp. MGal98	確実	A_cluster_internal	fni	-	-4	True
+UPI003392E57E	Pseudomonas sp. PvP001	確実	A_cluster_internal	idi(prod)	-	-4	True
+UPI0035224895	Erwinia sp. STN24	確実	A_cluster_internal	fni	+	-4	True
+UPI0037457B04	Halomonas sp. HNIBRBA4712	確実	B_cluster_head		-	22	True
+UPI003793FA94	Halomonas sp. HMF6819	確実	B_cluster_head		-	22	True
+UPI0039BFED48	Superficieibacter sp. BNK-5	確実	A_cluster_internal	fni	+	-1	True
+UPI003AEE1D9C	Pantoea sp. R13S299	確実	B_cluster_head		+	9	True
+UPI003CE7431E	Pantoea sp. FN0307	確実	A_cluster_internal	fni	-	-4	True
+UPI003CF16C4E	Pantoea sp. FN0305	確実	A_cluster_internal	fni	+	-4	True
+UPI003CF3D081	Pantoea sp. EEL5	確実	B_cluster_head		-	9	True
+UPI003CF7D8CE	Pantoea sp. FN0302	確実	A_cluster_internal	fni	+	-4	True
+UPI003CFF70A5	Pantoea sp. NSTU24	確実	B_cluster_head		-	9	True
+UPI003D16F193	Pantoea sp. FN060301	確実	A_cluster_internal	fni	-	-4	True
+UPI003D1FFB87	Kosakonia sp. 1610	確実	A_cluster_internal	idi(prod)	-	-4	True
+UPI003DA046F7	Pantoea phyllosphaerae	確実	A_cluster_internal	fni	+	-4	True
+UPI003DA52A11	Billgrantia sp. C5P2	確実	A_cluster_internal	fni	-	1	True
+UPI003EBBCF89	Candidatus Pantoea rara	確実	B_cluster_head		+	9	True
+VDZ73934.1	Atlantibacter hermannii	候補	A_cluster_internal	fni	+	-4	True
+VVM79181.1	Pseudomonas fluorescens	確実	A_cluster_internal	fni	+	-4	True
+VXC12535.1	Pseudomonas sp. 9Ag	確実	A_cluster_internal	fni	+	46	True
+VXC62996.1	Pantoea brenneri	確実	A_cluster_internal	crte	+	9	True
+VYT80889.1	Phytobacter massiliensis	確実	A_cluster_internal	fni	-	-4	True
+WP_007253232.1	Pseudomonas cannabina	確実	A_cluster_internal	fni	-	-4	True
+WP_013033665.1	Nitrosococcus halophilus	候補	X_other		+	207	False
+WP_019995936.1	Aureimonas ureilytica	候補	B_cluster_head		-	852	True
+WP_024349221.1	Aurantimonas coralicida	候補	B_cluster_head		-	206	True
+WP_028718803.1	Paracoccus yeei	候補	B_cluster_head		+	6757	True
+WP_037023996.1	Pseudomonas saudiphocaensis	確実	A_cluster_internal	fni	-	16	True
+WP_043529730.1	Litchfieldella xinjiangensis	確実	A_cluster_internal	fni	-	-1	True
+WP_049772941.1	Nitrosococcus watsonii	候補	C_standalone		-	357	False
+WP_050927904.1	Aestuariivita boseongensis	要検討	C_standalone		-	323	False
+WP_052042205.1	Paracoccus sphaerophysae	要検討	B_cluster_head		+	-1	True
+WP_058776106.1	gamma proteobacterium	確実	B_cluster_head		+	14	True
+WP_058787330.1	Pseudomonas rhizoryzae	確実	A_cluster_internal	fni	-	26	True
+WP_062229477.1	Aureimonas frigidaquae	候補	B_cluster_head		+	79	True
+WP_071432229.1	Rosenbergiella collisarenosi	確実	B_cluster_head		-	9	True
+WP_075215270.1	Mongoliimonas terrestris	候補	B_cluster_head		-	197	True
+WP_084303261.1	Pseudomonas flavescens	確実	A_cluster_internal	fni	+	-4	True
+WP_092369422.1	Phytopseudomonas seleniipraecipitans	確実	A_cluster_internal	fni	+	-4	True
+WP_095640461.1	Paracoccus salipaludis	候補	B_cluster_head		-	6	True
+WP_096074187.1	Pantoea septica	確実	A_cluster_internal	fni	-	-4	True
+WP_102959994.1	Mangrovicella endophytica	候補	B_cluster_head		+	732	True
+WP_106476893.1	Phytohalomonas tamaricis	確実	C_standalone		-	2615	False
+WP_108396096.1	Devosia submarina	候補	C_standalone		+	92	False
+WP_109513608.1	Pseudomonas ovata	確実	A_cluster_internal	fni	-	-4	True
+WP_110635334.1	Salinicola salarius	確実	A_cluster_internal	fni	+	-4	True
+WP_110669151.1	Salinicola halophilus	確実	A_cluster_internal	fni	+	-4	True
+WP_110687723.1	Salinicola aestuarinus	確実	A_cluster_internal	fni	-	-4	True
+WP_110951263.1	Pseudomonas bohemica	確実	A_cluster_internal	fni	+	-4	True
+WP_111413571.1	Billgrantia lactosivorans	確実	A_cluster_internal	fni	-	1	True
+WP_112872820.1	Paracoccus endophyticus	要検討	B_cluster_head		-	7	True
+WP_114228200.1	Sphingomonas ginsengisoli	候補	C_standalone		-	5	False
+WP_114686439.1	Sphingomonas aracearum	要検討	C_standalone		+	1184	False
+WP_115758208.1	Pantoea pleuroti	確実	B_cluster_head		+	9	True
+WP_118858238.1	Sphingomonas mesophila	候補	A_cluster_internal	crtB(prod)	+	-1	False
+WP_120994739.1	Stutzerimonas urumqiensis	確実	A_cluster_internal	fni	-	35	True
+WP_121171460.1	Kushneria sinocarnis	候補	C_standalone		-	702	False
+WP_122097853.1	Pseudomonas songnenensis	確実	A_cluster_internal	fni	+	19	True
+WP_122163577.1	Stutzerimonas zhaodongensis	確実	A_cluster_internal	fni	+	46	True
+WP_129221574.1	Lichenibacterium ramalinae	候補	C_standalone		-	123	False
+WP_129227190.1	Lichenibacterium minor	候補	C_standalone		-	151	False
+WP_129472336.1	Pseudoxanthomonas composti	確実	A_cluster_internal	fni	-	-4	True
+WP_133316446.1	Rhizobium deserti	候補	B_cluster_head		-	80	True
+WP_133859454.1	Pseudomonas aestiva	確実	A_cluster_internal	fni	-	-1	True
+WP_134726322.1	Paracoccus luteus	要検討	B_cluster_head		+	7	True
+WP_134761897.1	Jiella endophytica	候補	B_cluster_head		+	717	True
+WP_136550273.1	Hydrocarboniclastica marina	確実	A_cluster_internal	fni	-	-4	True
+WP_136650309.1	Paracoccus aeridis	要検討	B_cluster_head		-	9	True
+WP_136684062.1	Falsirhodobacter xinxiangensis	要検討	C_standalone		-	11	False
+WP_136856385.1	Paracoccus hibiscisoli	候補	C_standalone		-	244	False
+WP_138400019.1	Xanthobacter autotrophicus	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_138406892.1	Stutzerimonas nosocomialis	確実	A_cluster_internal	fni	-	-4	True
+WP_139616296.1	Paracoccus liaowanqingii	候補	C_standalone		-	2024	False
+WP_140456300.1	Amaricoccus solimangrovi	要検討	B_cluster_head		-	4	True
+WP_142589155.1	Pseudorhizobium halotolerans	候補	B_cluster_head		-	117	True
+WP_143796686.1	Paracoccus marinus	要検討	B_cluster_head		-	9	True
+WP_145143001.1	Pseudomonas duriflava	確実	A_cluster_internal	fni	-	2	True
+WP_147182764.1	Pistricoccus aurantiacus	確実	A_cluster_internal	fni	+	-8	True
+WP_147453011.1	Xanthobacter tagetidis	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_149054374.1	Kushneria phosphatilytica	候補	C_standalone		+	717	False
+WP_149577169.1	Xanthobacter oligotrophicus	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_150042016.1	Rhodovastum atsumiense	候補	X_other		-	68	False
+WP_150338429.1	Pseudomonas oryzihabitans	確実	A_cluster_internal	fni	-	-1	True
+WP_152389290.1	Azotobacter salinestris	確実	A_cluster_internal	fni	-	16	True
+WP_154762940.1	Paracoccus lichenicola	候補	B_cluster_head		-	8329	True
+WP_156957026.1	Sphingomonas astaxanthinifaciens	候補	C_standalone		-	3	False
+WP_158555092.1	Fulvimarina endophytica	候補	C_standalone		-	1558	False
+WP_158874402.1	Antarcticirhabdus aurantiaca	候補	B_cluster_head		-	1550	True
+WP_160418965.1	Vreelandella zhuhanensis	確実	A_cluster_internal	fni	-	-8	True
+WP_161735409.1	Pantoea citricola	確実	B_cluster_head		+	9	True
+WP_163042791.1	Aurantimonas aggregata	候補	B_cluster_head		-	263	True
+WP_163461156.1	Jiella pacifica	候補	B_cluster_head		+	812	True
+WP_164533412.1	Devosia aurantiaca	候補	X_other	crty	-	3811	False
+WP_164876009.1	Falsirhodobacter deserti	候補	C_standalone		+	51	False
+WP_165324337.1	Rhizorhabdus phycosphaerae	候補	C_standalone		+	21	False
+WP_165455714.1	Paracoccus subflavus	候補	B_cluster_head		-	8351	True
+WP_166412042.1	Sphingomonas piscis	候補	A_cluster_internal	crtB(prod)	+	-1	False
+WP_168069034.1	Sphingomonas kaistensis	候補	C_standalone		-	8	False
+WP_169308823.1	Paracoccus gahaiensis	候補	C_standalone		-		False
+WP_169375018.1	Pseudomonas azadiae	確実	A_cluster_internal	fni	-	-4	True
+WP_171218234.1	Enterovirga aerilata	候補	B_cluster_head		+	746	True
+WP_176695052.1	Paracoccus haeundaensis	要検討	C_standalone		-	606	False
+WP_181702706.1	Chthonobacter albigriseus	候補	B_cluster_head		-	163	True
+WP_183197727.1	Aureimonas pseudogalii	候補	B_cluster_head		+	799	True
+WP_183207452.1	Aurantimonas endophytica	候補	B_cluster_head		-	824	True
+WP_183325278.1	Halomonas cerina	確実	A_cluster_internal	fni	+	-8	True
+WP_183571969.1	Methylorubrum rhodinum	候補	C_standalone		-	2976	False
+WP_184058230.1	Sphingomonas aerophila	候補	C_standalone		+	91	False
+WP_185984917.1	Aureimonas mangrovi	候補	B_cluster_head		-	749	True
+WP_186553249.1	Pseudomonas urmiensis	確実	A_cluster_internal	fni	-	-4	True
+WP_186827348.1	Paracoccus aurantiacus	要検討	B_cluster_head		+	92	True
+WP_188052175.1	Aureimonas fodinaquatilis	候補	X_other		+	601	False
+WP_188636791.1	Halopseudomonas pertucinogena	確実	A_cluster_internal	fni	+	-4	True
+WP_188714139.1	Paracoccus acridae	候補	B_cluster_head		+	8341	True
+WP_188721156.1	Nitratireductor aestuarii	候補	X_other		+	4625	False
+WP_188853888.1	Aureimonas glaciei	候補	C_standalone		-	149	False
+WP_188865775.1	Pseudomonas asuensis	確実	A_cluster_internal	fni	-	0	True
+WP_188907908.1	Aureimonas endophytica	候補	B_cluster_head		-	899	True
+WP_189446108.1	Salinicola rhizosphaerae	確実	A_cluster_internal	fni	+	-4	True
+WP_189497790.1	Algimonas arctica	要検討	C_standalone		+	108	False
+WP_191310158.1	Paracoccus aerius	候補	B_cluster_head		+	8224	True
+WP_191768544.1	Stenotrophomonas lacuserhaii	確実	A_cluster_internal	fni	+	-4	True
+WP_193227563.1	Aureimonas psammosilenae	候補	B_cluster_head		-	700	True
+WP_197743692.1	Candidatus Nitrosacidicoccus tergens	候補	C_standalone		+	4196	False
+WP_198477916.1	Aquamicrobium zhengzhouense	候補	X_other		+	580	False
+WP_202050955.1	Candidatus Methylomicrobium oryzae	要検討	C_standalone		+	138	False
+WP_202094618.1	Sphingomonas aliaeris	候補	C_standalone		+	1544	False
+WP_203192573.1	Xanthobacter dioxanivorans	候補	A_cluster_internal	crtB(prod)	-	-4	False
+WP_204196785.1	Sphingomonas longa	候補	C_standalone		+	146	False
+WP_205480359.1	Sphingomonas arenae	候補	C_standalone		+	-1	False
+WP_206437034.1	Paracoccus haematequi	要検討	B_cluster_head		-	14	True
+WP_207103108.1	Paracoccus shandongensis	要検討	B_cluster_head				True
+WP_207258548.1	Jiella flava	候補	B_cluster_head		-	34	True
+WP_207352571.1	Jiella sonneratiae	候補	B_cluster_head		+	86	True
+WP_207467746.1	Paracoccus fontiphilus	候補	B_cluster_head		-	8333	True
+WP_209333603.1	Tianweitania sediminis	候補	B_cluster_head		+	6474	True
+WP_209593242.1	Jiella mangrovi	候補	B_cluster_head		-	73	True
+WP_209737019.1	Aureimonas populi	候補	B_cluster_head		+	4973	True
+WP_210209682.1	Aureimonas flava	候補	B_cluster_head		-	761	True
+WP_210248871.1	Plantimonas leprariae	候補	B_cluster_head		+	695	True
+WP_210272665.1	Chthonobacter rhizosphaerae	確実	B_cluster_head		-	128	True
+WP_210312965.1	Tianweitania populi	候補	B_cluster_head		-	1555	True
+WP_211785504.1	Falsirhodobacter algicola	候補	C_standalone		+	76	False
+WP_213982778.1	Tianweitania aestuarii	候補	B_cluster_head		+	1026	True
+WP_215848554.1	Candidatus Pantoea bituminis	確実	B_cluster_head		-	-4	True
+WP_217846420.1	Paracoccus marcusii	要検討	C_standalone		+	606	False
+WP_219828975.1	Paracoccus bogoriensis	要検討	B_cluster_head		+	4	True
+WP_222925828.1	Pantoea alfalfae	確実	B_cluster_head		+	9	True
+WP_229153539.1	Jiella soli	候補	B_cluster_head		-	851	True
+WP_229664484.1	Sphingomonas metalli	候補	C_standalone		-	125	False
+WP_231654335.1	Pseudomonas californiensis	確実	A_cluster_internal	fni	-	-4	True
+WP_233719103.1	Jiella avicenniae	候補	B_cluster_head		-	786	True
+WP_234855374.1	Paracoccus everestensis	候補	B_cluster_head		+	7526	True
+WP_235516409.1	Sphingomonas aerolata	候補	C_standalone		+	4959	False
+WP_237253163.1	Pseudomonas petrae	確実	A_cluster_internal	fni	+	-4	True
+WP_237346321.1	Xanthobacter agilis	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_237481573.1	Lichenibacterium dinghuense	候補	C_standalone		-	468	False
+WP_238995292.1	Alterirhizorhabdus solaris	要検討	C_standalone		-	1453	False
+WP_239016939.1	Sphingomonas ginkgonis	候補	C_standalone		-	243	False
+WP_241646143.1	Rosenbergiella metrosideri	確実	B_cluster_head		-	9	True
+WP_243247522.1	Pseudomonas maioricensis	確実	A_cluster_internal	fni	-	-4	True
+WP_243604121.1	Stutzerimonas marianensis	確実	A_cluster_internal	fni	-	46	True
+WP_244185396.1	Sphingomonas aurantiaca	候補	C_standalone		-	166	False
+WP_244186804.1	Sphingomonas faeni	候補	C_standalone		+	262	False
+WP_244736769.1	Falsirhodobacter halotolerans	候補	C_standalone		-	2978	False
+WP_245833261.1	Sphingomonas mucosissima	要検討	C_standalone		-	476	False
+WP_245841467.1	Sphingomonas lenta	候補	C_standalone		+	177	False
+WP_246759543.1	Erwinia phyllosphaerae	確実	A_cluster_internal	fni	-	-4	True
+WP_248682497.1	Neorhizobium turbinariae	候補	B_cluster_head		+	79	True
+WP_249504571.1	Sphingomonas glaciei	候補	C_standalone		+	9	False
+WP_251594861.1	Larsenimonas suaedae	候補	C_standalone		-	1845	False
+WP_251928327.1	Larsenimonas salina	候補	C_standalone		-	1845	False
+WP_251979126.1	Salinicola avicenniae	確実	A_cluster_internal	fni	-	-4	True
+WP_252755489.1	Affinirhizobium gouqiense	候補	B_cluster_head		-	82	True
+WP_252818147.1	Mesorhizobium liriopis	要検討	B_cluster_head		+	2740	True
+WP_254488361.1	Atlantibacter subterraneus	候補	A_cluster_internal	fni	-	2	True
+WP_255328310.1	Paracoccus albicereus	要検討	B_cluster_head		+	9	True
+WP_255337820.1	Jiella marina	候補	B_cluster_head		+	781	True
+WP_256801656.1	Mangrovibrevibacter kandeliae	候補	B_cluster_head		+	1062	True
+WP_260599420.1	Sphingomonas endolithica	候補	C_standalone		+	2396	False
+WP_264385833.1	Siccibacter colletis	候補	C_standalone		+	142	False
+WP_264881195.1	Sphingomonas arvum	候補	C_standalone		+	636	False
+WP_265501890.1	Paracoccus beibuensis	候補	C_standalone		-	4066	False
+WP_265507891.1	Paracoccus rhizosphaerae	候補	C_standalone		+	3985	False
+WP_265896787.1	Larsenimonas rhizosphaerae	候補	C_standalone		+	3073	False
+WP_268880709.1	Jiella pelagia	候補	B_cluster_head		-	805	True
+WP_268941226.1	Paracoccus benzoatiresistens	候補	B_cluster_head		+	8333	True
+WP_271973267.1	Falsirhodobacter allii	候補	C_standalone		+	883	False
+WP_280307006.1	Pseudomonas flavocrustae	確実	A_cluster_internal	fni	-	-1	True
+WP_281806548.1	Xanthobacter flavus	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_282585042.1	Lichenifustis flavocetrariae	候補	B_cluster_head		-	580	True
+WP_284372250.1	Algimonas porphyrae	要検討	C_standalone		+	521	False
+WP_284386519.1	Algimonas ampicilliniresistens	要検討	C_standalone		+	81	False
+WP_301250882.1	Erwinia artemisiae	確実	A_cluster_internal	fni	-	-4	True
+WP_304485336.1	Pseudomonas boreofloridensis	確実	A_cluster_internal	fni	+	-4	True
+WP_306604796.1	Paracoccus yibinensis	候補	B_cluster_head		-	8337	True
+WP_306751246.1	Paracoccus actinidiae	候補	B_cluster_head		-	7526	True
+WP_308461571.1	Sphingomonas citricola	要検討	C_standalone		+	146	False
+WP_322185446.1	Fulvimarina uroteuthidis	候補	C_standalone		+	1461	False
+WP_322463695.1	Pseudomonas gebzensis	確実	A_cluster_internal	fni	-	-4	True
+WP_325166913.1	Devosia rhizoryzae	要検討	X_other		+	4004	False
+WP_328805522.1	Sphingomonas albertensis	要検討	C_standalone		-	279	False
+WP_332743190.1	Sphingomonas arabinosi	候補	C_standalone		+	42	False
+WP_332756723.1	Sphingomonas sorbitolis	要検討	C_standalone		-	14568	False
+WP_332801303.1	Sphingomonas sandaracina	候補	C_standalone		+	257	False
+WP_338546534.1	Pseudomonas benzopyrenica	確実	A_cluster_internal	fni	-	26	True
+WP_341871890.1	Fulvimarina pelagi	要検討	C_standalone		+	1955	False
+WP_342153961.1	Methylorubrum subtropicum	候補	C_standalone		+		False
+WP_343044480.1	Sphingomonas hominis	候補	C_standalone		+	103	False
+WP_343058866.1	Sphingomonas abaci	候補	C_standalone		-	75	False
+WP_344693757.1	Sphingomonas cynarae	候補	C_standalone		-	229	False
+WP_344697038.1	Sphingomonas rosea	候補	C_standalone		-	9	False
+WP_344706997.1	Sphingomonas swuensis	候補	C_standalone		+	14	False
+WP_344710270.1	Sphingomonas humi	要検討	C_standalone		-	49	False
+WP_346221460.1	Fulvimarina fulva	候補	C_standalone		-	1619	False
+WP_347332188.1	Marinimicrobium locisalis	要検討	C_standalone		+	65	False
+WP_348832621.1	Xanthobacter luteus	候補	A_cluster_internal	crtB(prod)	+	-4	True
+WP_348839291.1	Xanthobacter pollutisoli	候補	A_cluster_internal	crtB(prod)	-	-4	False
+WP_349940201.1	Fulvimarina thalattae	候補	C_standalone		+	1453	False
+WP_354532490.1	Pseudorhizobium tarimense	要検討	B_cluster_head		-	759	True
+WP_376948816.1	Azorhizophilus paspali	確実	B_cluster_head		+	16	True
+WP_377402784.1	Halodurantibacterium daqingense	要検討	B_cluster_head		+	5	True
+WP_377698285.1	Paracoccus niistensis	要検討	B_cluster_head		-	8	True
+WP_377764515.1	Paracoccus angustae	候補	B_cluster_head		-		True
+WP_386360964.1	Stutzerimonas tarimensis	確実	A_cluster_internal	fni	-	4	True
+WP_390260308.1	Halodurantibacterium flavum	候補	B_cluster_head		+	4767	True
+WP_393981389.1	Xanthobacter nonsaccharivorans	候補	A_cluster_internal	crtB(prod)	+	-4	True
+WP_393990244.1	Xanthobacter sediminis	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_393996382.1	Xanthobacter cornucopiae	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_394005953.1	Xanthobacter aminoxidans	候補	A_cluster_internal	crtB(prod)	-	-4	False
+WP_394013195.1	Roseixanthobacter pseudopolyaromaticivorans	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_394019547.1	Xanthobacter pseudotagetidis	候補	A_cluster_internal	crtB(prod)	+	-4	True
+WP_394035306.1	Xanthobacter albus	候補	X_other		+	-4	False
+WP_394041375.1	Roseixanthobacter liquoris	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_394066240.1	Roseixanthobacter glucoisosaccharinicivorans	候補	A_cluster_internal	crtB(prod)	+	-4	True
+WP_394080930.1	Roseixanthobacter finlandensis	候補	A_cluster_internal	crtB(prod)	-	-4	True
+WP_394094094.1	Xanthobacter versatilis	候補	A_cluster_internal	crtB(prod)	-	-4	False
+WP_394102603.1	Xanthobacter wiegelii	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_394115022.1	Xanthobacter lutulentifluminis	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_394801974.1	Rhizobium halophilum	要検討	B_cluster_head		+	450	True
+WP_397217452.1	Pantoea osteomyelitidis	確実	B_cluster_head		-	53	True
+WP_413047528.1	Pseudomonas phoenicis	確実	A_cluster_internal	fni	-	-4	True
+WP_416356931.1	Aureimonas phyllosphaerae	候補	B_cluster_head		+	724	True
+WP_420763614.1	Pseudomonas algeriensis	確実	A_cluster_internal	fni	+	-4	True
+WP_427105442.1	Pantoea bangladeshensis	確実	B_cluster_head		+	9	True
+WP_429006417.1	Roseixanthobacter psychrophilus	候補	A_cluster_internal	crtB(prod)	+	-4	False
+WP_436804919.1	Sphingomonas larreae	候補	C_standalone		-	3274	False
+WP_445212332.1	Billgrantia hypersalina	確実	A_cluster_internal	fni	-	1	True
+WP_447527792.1	Vreelandella mediterranea	確実	B_cluster_head		-	21	True
+WP_447555309.1	Vreelandella xerophytica	確実	B_cluster_head		-	26	True
+WP_447734321.1	Pseudomonas shirazensis	確実	A_cluster_internal	fni	+	-4	True
+WP_447957190.1	Vreelandella halophytica	確実	B_cluster_head		-	21	True
+WP_448258904.1	Stutzerimonas tianxiuensis	確実	A_cluster_internal	fni	+	46	True
+WP_458984085.1	Pseudomonas cistanchae	確実	A_cluster_internal	fni	+	-4	True
+WP_459866948.1	Halomonas shantousis	確実	A_cluster_internal	fni	-	-8	True
+WP_471891470.1	Velazquezella soli	候補	X_other		+	68	False
+WP_472939730.1	Mesocryomonas fontinalis	候補	C_standalone		+	261	False
+WP_472951474.1	Mesocryomonas lacus	候補	C_standalone		+	438	False
+WP_479403243.1	Pantoea folii	確実	B_cluster_head		-	14	True
+WP_483831416.1	Pseudomonas artemisiae	確実	A_cluster_internal	fni	+	-4	True
+WP_519059595.1	Halodurantibacterium rhizosphaerae	候補	B_cluster_head		+	2742	True
+XIH04511.1	Pantoea sp. SGAir0418	確実	A_cluster_internal	crtE(prod)	-	14	True
+XIH30779.1	Pantoea ananatis	確実	A_cluster_internal	crtE(prod)	-	9	True
+XIH51269.1	Pantoea sp. SGAir0215	確実	B_cluster_head		+	9	True
+XIH61799.1	Pantoea sp. SGAir0184	確実	B_cluster_head		-	14	True
+XIH66216.1	Pantoea sp. SGAir0183	確実	A_cluster_internal	crtE(prod)	+	9	True
+XIH70789.1	Pantoea sp. SGAir0180	確実	A_cluster_internal	crtE(prod)	-	9	True
+XIH80563.1	Pantoea sp. SGAir0175	確実	B_cluster_head		-	14	True
+YAF60419.1	Pseudomonas sp. E102	確実	A_cluster_internal	idi(prod)	+	-4	True

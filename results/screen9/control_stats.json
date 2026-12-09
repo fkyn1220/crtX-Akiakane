@@ -1,0 +1,76 @@
+{
+ "pair_rates_mm_le3": {
+  "A_cluster_internal": {
+   "with_pair": 15,
+   "n": 304
+  },
+  "B_cluster_head": {
+   "with_pair": 9,
+   "n": 150
+  },
+  "C_standalone": {
+   "with_pair": 21,
+   "n": 90
+  },
+  "X_other": {
+   "with_pair": 0,
+   "n": 10
+  },
+  "POS_control": {
+   "with_pair": 64,
+   "n": 453
+  },
+  "NEG_control": {
+   "with_pair": 378,
+   "n": 1077
+  }
+ },
+ "strong_box10_rates_mm_le1": {
+  "A_cluster_internal": {
+   "with_box": 41,
+   "n": 304
+  },
+  "B_cluster_head": {
+   "with_box": 39,
+   "n": 150
+  },
+  "C_standalone": {
+   "with_box": 30,
+   "n": 90
+  },
+  "X_other": {
+   "with_box": 4,
+   "n": 10
+  },
+  "POS_control": {
+   "with_box": 114,
+   "n": 453
+  },
+  "NEG_control": {
+   "with_box": 519,
+   "n": 1077
+  }
+ },
+ "fisher_vs_C": {
+  "A_cluster_internal_vs_C": {
+   "odds_ratio": 0.171,
+   "p": 1.3439919159591439e-06
+  },
+  "B_cluster_head_vs_C": {
+   "odds_ratio": 0.21,
+   "p": 0.000177907670107544
+  },
+  "X_other_vs_C": {
+   "odds_ratio": 0.0,
+   "p": 0.11499933264390053
+  },
+  "POS_control_vs_C": {
+   "odds_ratio": 0.541,
+   "p": 0.037930016191870045
+  },
+  "NEG_control_vs_C": {
+   "odds_ratio": 1.777,
+   "p": 0.027483038386787915
+  }
+ }
+}

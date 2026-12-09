@@ -1,0 +1,214 @@
+{
+ "trait_source": "screen35 coordinate-based classification (new_types35.json / crtz_trait35.tsv)",
+ "excluded": {
+  "検証不能_no_assembly": 7,
+  "判定不能_fragmented": 1,
+  "Akiakane_query_strain": 1
+ },
+ "frameA": {
+  "frame": "A_all_screen35_tips",
+  "n_tips": 390,
+  "n_linked": 371,
+  "n_nonlinked": 19,
+  "parsimony": {
+   "total_steps": 5.0,
+   "separations_only_root_linked": 5.0,
+   "captures_only_root_unlinked": 45.0,
+   "asymmetry_ratio_captures_per_separation": 9.0,
+   "gains_range_among_MPR": [
+    0,
+    0
+   ],
+   "losses_range_among_MPR": [
+    5,
+    5
+   ]
+  }
+ },
+ "frameB": {
+  "frame": "B_screen24b_tips_new_trait",
+  "n_tips": 348,
+  "n_linked": 330,
+  "n_nonlinked": 18,
+  "parsimony": {
+   "total_steps": 5.0,
+   "separations_only_root_linked": 5.0,
+   "captures_only_root_unlinked": 44.0,
+   "asymmetry_ratio_captures_per_separation": 8.8,
+   "gains_range_among_MPR": [
+    0,
+    0
+   ],
+   "losses_range_among_MPR": [
+    5,
+    5
+   ]
+  }
+ },
+ "nonlinked_clades_frameA": {
+  "n_maximal_zero_clades": 5,
+  "clades": [
+   {
+    "clade": 1,
+    "n_tips": 1,
+    "types": {
+     "部分クラスター型": 1
+    },
+    "genera": {
+     "Cronobacter": 1
+    },
+    "members": [
+     {
+      "accession": "PQX74685.1",
+      "species": "Cronobacter sakazakii",
+      "type": "部分クラスター型"
+     }
+    ]
+   },
+   {
+    "clade": 2,
+    "n_tips": 1,
+    "types": {
+     "部分クラスター型": 1
+    },
+    "genera": {
+     "Enterobacter": 1
+    },
+    "members": [
+     {
+      "accession": "KGT86042.1",
+      "species": "Enterobacter cancerogenus",
+      "type": "部分クラスター型"
+     }
+    ]
+   },
+   {
+    "clade": 3,
+    "n_tips": 1,
+    "types": {
+     "部分クラスター型": 1
+    },
+    "genera": {
+     "Pantoea": 1
+    },
+    "members": [
+     {
+      "accession": "PWW14062.1",
+      "species": "Pantoea sp. AG702",
+      "type": "部分クラスター型"
+     }
+    ]
+   },
+   {
+    "clade": 4,
+    "n_tips": 1,
+    "types": {
+     "crtX単独型": 1
+    },
+    "genera": {
+     "Phytohalomonas": 1
+    },
+    "members": [
+     {
+      "accession": "WP_106476893.1",
+      "species": "Phytohalomonas tamaricis",
+      "type": "crtX単独型"
+     }
+    ]
+   },
+   {
+    "clade": 5,
+    "n_tips": 15,
+    "types": {
+     "crtX単独型": 15
+    },
+    "genera": {
+     "Leclercia": 14,
+     "Enterobacter": 1
+    },
+    "members": [
+     {
+      "accession": "UPI000DF25D04",
+      "species": "Leclercia sp. W6",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POU76243.1",
+      "species": "Leclercia sp. LSNIH7",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POW52939.1",
+      "species": "Leclercia sp. LSNIH8",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POU78194.1",
+      "species": "Leclercia sp. LSNIH6",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POW65811.1",
+      "species": "Leclercia sp. LSNIH2",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POV33550.1",
+      "species": "Leclercia sp. LSNIH5",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "AUU86779.1",
+      "species": "Leclercia sp. LSNIH1",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "POW71511.1",
+      "species": "Leclercia sp. LSNIH4",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "AUY40247.1",
+      "species": "Leclercia sp. LSNIH3",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "A0ABX8K0P2",
+      "species": "Leclercia pneumoniae",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "UPI001E437D44",
+      "species": "Leclercia sp. G3L",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "UPI0012E1DA79",
+      "species": "Leclercia sp. 119287",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "UPI001106D3EF",
+      "species": "Enterobacter sp. MF024",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "A0ABS7RWB7",
+      "species": "Leclercia barmai",
+      "type": "crtX単独型"
+     },
+     {
+      "accession": "UPI002B2F9966",
+      "species": "Leclercia adecarboxylata",
+      "type": "crtX単独型"
+     }
+    ]
+   }
+  ]
+ },
+ "strict_separation": {
+  "definition": "core cluster (core_in>=3) present at crtX locus but crtZ not linked",
+  "n_species": 0,
+  "n_events": 0
+ }
+}

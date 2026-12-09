@@ -1,0 +1,16 @@
+{
+ "mixture_chi2_p": {
+  "H0_vs_ARD_primary": 0.15737260839517977,
+  "H0_vs_ARD_extended": 0.06827699219213736,
+  "H0_vs_ARDroot1_primary": 0.26420954057922386,
+  "H0_vs_ARDroot1_extended": 0.07785007513555385
+ },
+ "bootstrap_predictive_check": {
+  "note": "positive-tip counts in datasets simulated under fitted H0 (20 reps, seed 0): primary mean 38.9, range 0-147; extended mean 17.6, range 0-138; observed = 164 in both frames. The fitted homogeneous-rate null never regenerates the observed count -> bootstrap LRT distribution is not a valid reference for these data (anti-conservative).",
+  "primary_sim_pos_mean": 38.9,
+  "primary_sim_pos_max": 147,
+  "extended_sim_pos_mean": 17.6,
+  "extended_sim_pos_max": 138,
+  "observed_pos": 164
+ }
+}

@@ -1,0 +1,9 @@
+sequence	length_aa	crtX_bits	seed_member	pass_150	pass_500	note
+P21686_Pantoea_ananatis_20D3	431	730.4	True	True	True	機能確認済み・シード構成員（自己回収）
+BBA66854_Pseudomonas_sp_Akiakane	425	649.9	True	True	True	クエリ株。crtX 自体は機能未確認（対照）
+Q01330_Pseudescherichia_vulneris_Eho10	413	546.0	False	True	True	機能確認済み・シード非構成員
+E6Y470_Paracoccus_haeundaensis	415	298.6	False	True	False	機能確認済み・シード非構成員（α）
+AAZ73128_DC260	425	651.0	False	True	True	環境分離株・クラスター単位の機能証拠
+AAZ73140_DC416	425	654.6	False	True	True	環境分離株・クラスター単位の機能証拠
+AAZ73147_DC413	429	701.3	True	True	True	環境分離株・シード構成員
+PQX74685_Cronobacter_sakazakii	384	676.4	False	True	True	種レベルの代表（機能確認株 BAA-894 そのものではない）

@@ -1,0 +1,356 @@
+{
+ "primary": {
+  "frame": "primary",
+  "n_tips": 191,
+  "n_pos": 164,
+  "models": {
+   "ER": {
+    "kind": "ER",
+    "q01": 4.551261282128566,
+    "q10": 4.551261282128566,
+    "loglik": -45.02326138948536,
+    "k": 1,
+    "AIC": 92.04652277897073,
+    "root_treatment": "stationary"
+   },
+   "ER_flat": {
+    "q01": 4.551261508956086,
+    "q10": 4.551261508956086,
+    "loglik": -45.023261389485334,
+    "k": 1,
+    "AIC": 92.04652277897067,
+    "root_treatment": "flat"
+   },
+   "ER_root1": {
+    "q01": 4.870040165547636,
+    "q10": 4.870040165547636,
+    "loglik": -45.3918205925246,
+    "k": 1,
+    "AIC": 92.7836411850492,
+    "root_treatment": "fixed_1"
+   },
+   "ER_root0": {
+    "q01": 4.383852010101344,
+    "q10": 4.383852010101344,
+    "loglik": -44.73771954978042,
+    "k": 1,
+    "AIC": 91.47543909956084,
+    "root_treatment": "fixed_0"
+   },
+   "ARD": {
+    "kind": "ARD",
+    "q01": 4.007661890931393,
+    "q10": 4.571892970095244,
+    "loglik": -45.004048074181334,
+    "k": 2,
+    "AIC": 94.00809614836267,
+    "root_treatment": "stationary"
+   },
+   "ARD_flat": {
+    "q01": 4.274561668624515,
+    "q10": 4.569297466082214,
+    "loglik": -45.018789391030516,
+    "k": 2,
+    "AIC": 94.03757878206103,
+    "root_treatment": "flat"
+   },
+   "ARD_root1": {
+    "kind": "ARD_root1",
+    "q01": 2.9321741983868397,
+    "q10": 4.717043477930842,
+    "loglik": -45.31066174340082,
+    "k": 2,
+    "AIC": 94.62132348680164,
+    "root_treatment": "fixed_1"
+   },
+   "ARD_root0": {
+    "kind": "ARD_root0",
+    "q01": 4.467941255193457,
+    "q10": 4.373430145889367,
+    "loglik": -44.73713637174484,
+    "k": 2,
+    "AIC": 93.47427274348968,
+    "root_treatment": "fixed_0"
+   },
+   "H0": {
+    "kind": "H0",
+    "q01": 0.0,
+    "q10": 4.179818116978788,
+    "loglik": -45.50937715227199,
+    "k": 1,
+    "AIC": 93.01875430454398,
+    "root_treatment": "fixed_1_q01=0"
+   },
+   "GAINONLY": {
+    "kind": "GAINONLY",
+    "q01": 17.667420296990766,
+    "q10": 0.0,
+    "loglik": -93.25692857900547,
+    "k": 1,
+    "AIC": 188.51385715801095,
+    "root_treatment": "fixed_0_q10=0"
+   }
+  },
+  "comparisons": {
+   "within_root1_H0_vs_ARDroot1": {
+    "dAIC_H0_minus_ARDroot1": -1.6025691822576675,
+    "LRT_2dlnL": 0.39743081774233247
+   },
+   "within_root0_GAINONLY_vs_ARDroot0": {
+    "dAIC_GAINONLY_minus_ARDroot0": 95.03958441452127,
+    "LRT_2dlnL": 97.03958441452127
+   },
+   "H0_vs_ARD_stationary": {
+    "dAIC_H0_minus_ARD": -0.9893418438186927,
+    "LRT_2dlnL": 1.0106581561813073
+   },
+   "best_AIC_model": "ER_root0",
+   "best_AIC": 91.47543909956084
+  },
+  "marginals_ARD_by_prior": {
+   "stationary": {
+    "root": 0.3263281845234212,
+    "MRCA_family_Enterobacteriaceae": 0.5289302433854467,
+    "MRCA_family_Halomonadaceae": 0.9914065621248772,
+    "MRCA_family_Pseudomonadaceae": 0.9881873156497083,
+    "MRCA_family_Xanthomonadaceae": 0.9567421313787541,
+    "MRCA_all_positive": 0.3329763082103262,
+    "MRCA_Salinicola": 0.9999536582427647
+   },
+   "flat": {
+    "root": 0.35591926503505594,
+    "MRCA_family_Enterobacteriaceae": 0.5318728379624342,
+    "MRCA_family_Halomonadaceae": 0.9914916040503549,
+    "MRCA_family_Pseudomonadaceae": 0.9883126759690318,
+    "MRCA_family_Xanthomonadaceae": 0.957276837707744,
+    "MRCA_all_positive": 0.3576629001802315,
+    "MRCA_Salinicola": 0.9999536661438588
+   },
+   "w_present_0.75": {
+    "root": 0.6237491307439116,
+    "MRCA_family_Enterobacteriaceae": 0.5585063605227301,
+    "MRCA_family_Halomonadaceae": 0.9922613213802546,
+    "MRCA_family_Pseudomonadaceae": 0.9894473164386968,
+    "MRCA_family_Xanthomonadaceae": 0.9621164826889648,
+    "MRCA_all_positive": 0.581102075019062,
+    "MRCA_Salinicola": 0.9999537376569286
+   },
+   "w_absent_0.75": {
+    "root": 0.155548141908867,
+    "MRCA_family_Enterobacteriaceae": 0.5119475439176905,
+    "MRCA_family_Halomonadaceae": 0.9909157566724922,
+    "MRCA_family_Pseudomonadaceae": 0.9874638192343675,
+    "MRCA_family_Xanthomonadaceae": 0.9536561619557972,
+    "MRCA_all_positive": 0.19050171263173996,
+    "MRCA_Salinicola": 0.9999536126429021
+   },
+   "fixed_present": {
+    "root": 1.0,
+    "MRCA_family_Enterobacteriaceae": 0.5959214784676279,
+    "MRCA_family_Halomonadaceae": 0.9933426302689768,
+    "MRCA_family_Pseudomonadaceae": 0.9910412740874254,
+    "MRCA_family_Xanthomonadaceae": 0.9689152787315786,
+    "MRCA_all_positive": 0.8949923259679998,
+    "MRCA_Salinicola": 0.9999538381194165
+   },
+   "fixed_absent": {
+    "root": 0.0,
+    "MRCA_family_Enterobacteriaceae": 0.49647953426993396,
+    "MRCA_family_Halomonadaceae": 0.9904687262409007,
+    "MRCA_family_Pseudomonadaceae": 0.9868048515859169,
+    "MRCA_family_Xanthomonadaceae": 0.9508454306643669,
+    "MRCA_all_positive": 0.06073445018009262,
+    "MRCA_Salinicola": 0.9999535711100987
+   }
+  }
+ },
+ "extended": {
+  "frame": "extended",
+  "n_tips": 250,
+  "n_pos": 164,
+  "models": {
+   "ER": {
+    "kind": "ER",
+    "q01": 2.3340536236952194,
+    "q10": 2.3340536236952194,
+    "loglik": -52.316492414609215,
+    "k": 1,
+    "AIC": 106.63298482921843,
+    "root_treatment": "stationary"
+   },
+   "ER_flat": {
+    "q01": 2.3340526951108096,
+    "q10": 2.3340526951108096,
+    "loglik": -52.31649241460911,
+    "k": 1,
+    "AIC": 106.63298482921822,
+    "root_treatment": "flat"
+   },
+   "ER_root1": {
+    "q01": 2.4257488282714847,
+    "q10": 2.4257488282714847,
+    "loglik": -52.490657022936574,
+    "k": 1,
+    "AIC": 106.98131404587315,
+    "root_treatment": "fixed_1"
+   },
+   "ER_root0": {
+    "q01": 2.265310701472887,
+    "q10": 2.265310701472887,
+    "loglik": -52.159073751473834,
+    "k": 1,
+    "AIC": 106.31814750294767,
+    "root_treatment": "fixed_0"
+   },
+   "ARD": {
+    "kind": "ARD",
+    "q01": 0.9037399463576677,
+    "q10": 4.06381346123675,
+    "loglik": -49.21139712361278,
+    "k": 2,
+    "AIC": 102.42279424722555,
+    "root_treatment": "stationary"
+   },
+   "ARD_flat": {
+    "q01": 0.9045860245085778,
+    "q10": 4.117809225183876,
+    "loglik": -49.2510925814085,
+    "k": 2,
+    "AIC": 102.502185162817,
+    "root_treatment": "flat"
+   },
+   "ARD_root1": {
+    "kind": "ARD_root1",
+    "q01": 0.8897452218265035,
+    "q10": 4.218886982725801,
+    "loglik": -49.31183191995447,
+    "k": 2,
+    "AIC": 102.62366383990894,
+    "root_treatment": "fixed_1"
+   },
+   "ARD_root0": {
+    "kind": "ARD_root0",
+    "q01": 0.9137345250568782,
+    "q10": 4.023758358880108,
+    "loglik": -49.188319291392524,
+    "k": 2,
+    "AIC": 102.37663858278505,
+    "root_treatment": "fixed_0"
+   },
+   "H0": {
+    "kind": "H0",
+    "q01": 0.0,
+    "q10": 4.488519809072721,
+    "loglik": -50.31958104647751,
+    "k": 1,
+    "AIC": 102.63916209295502,
+    "root_treatment": "fixed_1_q01=0"
+   },
+   "GAINONLY": {
+    "kind": "GAINONLY",
+    "q01": 6.970287433158919,
+    "q10": 0.0,
+    "loglik": -122.47220971466456,
+    "k": 1,
+    "AIC": 246.94441942932912,
+    "root_treatment": "fixed_0_q10=0"
+   }
+  },
+  "comparisons": {
+   "within_root1_H0_vs_ARDroot1": {
+    "dAIC_H0_minus_ARDroot1": 0.01549825304607566,
+    "LRT_2dlnL": 2.0154982530460757
+   },
+   "within_root0_GAINONLY_vs_ARDroot0": {
+    "dAIC_GAINONLY_minus_ARDroot0": 144.56778084654405,
+    "LRT_2dlnL": 146.56778084654405
+   },
+   "H0_vs_ARD_stationary": {
+    "dAIC_H0_minus_ARD": 0.2163678457294651,
+    "LRT_2dlnL": 2.216367845729465
+   },
+   "best_AIC_model": "ARD_root0",
+   "best_AIC": 102.37663858278505
+  },
+  "marginals_ARD_by_prior": {
+   "stationary": {
+    "root": 0.1633568417881796,
+    "MRCA_family_Chromatiaceae": 0.0005694390313932751,
+    "MRCA_family_Ectothiorhodospiraceae": 0.00440616070001785,
+    "MRCA_family_Enterobacteriaceae": 0.5724154890457795,
+    "MRCA_family_Halieaceae": 0.005597680103073423,
+    "MRCA_family_Halomonadaceae": 0.9995173472708387,
+    "MRCA_family_Halorhodospiraceae": 0.0005476531033064597,
+    "MRCA_family_Pseudomonadaceae": 0.9993395695136162,
+    "MRCA_family_Xanthomonadaceae": 0.9891493136755091,
+    "MRCA_all_positive": 0.06267523606019325,
+    "MRCA_Salinicola": 0.9999980269922697
+   },
+   "flat": {
+    "root": 0.46751452933365745,
+    "MRCA_family_Chromatiaceae": 0.0006416271258590302,
+    "MRCA_family_Ectothiorhodospiraceae": 0.005169225532441272,
+    "MRCA_family_Enterobacteriaceae": 0.5767604837023745,
+    "MRCA_family_Halieaceae": 0.005650730479124009,
+    "MRCA_family_Halomonadaceae": 0.9995206560051749,
+    "MRCA_family_Halorhodospiraceae": 0.000590121988651007,
+    "MRCA_family_Pseudomonadaceae": 0.999344446736019,
+    "MRCA_family_Xanthomonadaceae": 0.9893136320185797,
+    "MRCA_all_positive": 0.08016403813222489,
+    "MRCA_Salinicola": 0.9999980270065134
+   },
+   "w_present_0.75": {
+    "root": 0.7248178427702405,
+    "MRCA_family_Chromatiaceae": 0.0007026949096346245,
+    "MRCA_family_Ectothiorhodospiraceae": 0.005814743031387012,
+    "MRCA_family_Enterobacteriaceae": 0.5804361478982335,
+    "MRCA_family_Halieaceae": 0.005695608639682854,
+    "MRCA_family_Halomonadaceae": 0.9995234550411449,
+    "MRCA_family_Halorhodospiraceae": 0.0006260486982643442,
+    "MRCA_family_Pseudomonadaceae": 0.9993485726402325,
+    "MRCA_family_Xanthomonadaceae": 0.9894526377247043,
+    "MRCA_all_positive": 0.0949587545093919,
+    "MRCA_Salinicola": 0.9999980270185629
+   },
+   "w_absent_0.75": {
+    "root": 0.226402473747129,
+    "MRCA_family_Chromatiaceae": 0.0005844021384323676,
+    "MRCA_family_Ectothiorhodospiraceae": 0.004564328343170355,
+    "MRCA_family_Enterobacteriaceae": 0.5733161170594716,
+    "MRCA_family_Halieaceae": 0.00560867635475708,
+    "MRCA_family_Halomonadaceae": 0.9995180331034045,
+    "MRCA_family_Halorhodospiraceae": 0.0005564560296330836,
+    "MRCA_family_Pseudomonadaceae": 0.9993405804614934,
+    "MRCA_family_Xanthomonadaceae": 0.9891833734879205,
+    "MRCA_all_positive": 0.06630030497669516,
+    "MRCA_Salinicola": 0.9999980269952222
+   },
+   "fixed_present": {
+    "root": 1.0,
+    "MRCA_family_Chromatiaceae": 0.0007680060175724173,
+    "MRCA_family_Ectothiorhodospiraceae": 0.006505114622475091,
+    "MRCA_family_Enterobacteriaceae": 0.5843672173786811,
+    "MRCA_family_Halieaceae": 0.005743605180691759,
+    "MRCA_family_Halomonadaceae": 0.9995264485694679,
+    "MRCA_family_Halorhodospiraceae": 0.0006644717924776331,
+    "MRCA_family_Pseudomonadaceae": 0.9993529852348738,
+    "MRCA_family_Xanthomonadaceae": 0.9896013023088005,
+    "MRCA_all_positive": 0.1107814888298137,
+    "MRCA_Salinicola": 0.9999980270314496
+   },
+   "fixed_absent": {
+    "root": 0.0,
+    "MRCA_family_Chromatiaceae": 0.0005306682897368789,
+    "MRCA_family_Ectothiorhodospiraceae": 0.003996334263900964,
+    "MRCA_family_Enterobacteriaceae": 0.5700818817303906,
+    "MRCA_family_Halieaceae": 0.005569187836587463,
+    "MRCA_family_Halomonadaceae": 0.9995155702176405,
+    "MRCA_family_Halorhodospiraceae": 0.0005248439379681273,
+    "MRCA_family_Pseudomonadaceae": 0.9993369500577186,
+    "MRCA_family_Xanthomonadaceae": 0.9890610616711343,
+    "MRCA_all_positive": 0.053282359962927094,
+    "MRCA_Salinicola": 0.9999980269846198
+   }
+  }
+ }
+}

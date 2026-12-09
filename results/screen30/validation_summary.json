@@ -1,0 +1,5095 @@
+{
+ "crtx_validated": [
+  {
+   "label": "P21686_Pantoea_ananatis_20D3",
+   "length": 431,
+   "bits": 730.4,
+   "evalue": 2.5e-223,
+   "seed_member": true,
+   "note": "機能確認済み・シード構成員（自己回収）",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "BBA66854_Pseudomonas_sp_Akiakane",
+   "length": 425,
+   "bits": 649.9,
+   "evalue": 6.4e-199,
+   "seed_member": true,
+   "note": "クエリ株。crtX 自体は機能未確認（対照）",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "Q01330_Pseudescherichia_vulneris_Eho10",
+   "length": 413,
+   "bits": 546.0,
+   "evalue": 2.2e-167,
+   "seed_member": false,
+   "note": "機能確認済み・シード非構成員",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "E6Y470_Paracoccus_haeundaensis",
+   "length": 415,
+   "bits": 298.6,
+   "evalue": 2.9e-92,
+   "seed_member": false,
+   "note": "機能確認済み・シード非構成員（α）",
+   "pass_150": true,
+   "pass_500": false
+  },
+  {
+   "label": "AAZ73128_DC260",
+   "length": 425,
+   "bits": 651.0,
+   "evalue": 3e-199,
+   "seed_member": false,
+   "note": "環境分離株・クラスター単位の機能証拠",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "AAZ73140_DC416",
+   "length": 425,
+   "bits": 654.6,
+   "evalue": 2.4e-200,
+   "seed_member": false,
+   "note": "環境分離株・クラスター単位の機能証拠",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "AAZ73147_DC413",
+   "length": 429,
+   "bits": 701.3,
+   "evalue": 1.6e-214,
+   "seed_member": true,
+   "note": "環境分離株・シード構成員",
+   "pass_150": true,
+   "pass_500": true
+  },
+  {
+   "label": "PQX74685_Cronobacter_sakazakii",
+   "length": 384,
+   "bits": 676.4,
+   "evalue": 5.8e-207,
+   "seed_member": false,
+   "note": "種レベルの代表（機能確認株 BAA-894 そのものではない）",
+   "pass_150": true,
+   "pass_500": true
+  }
+ ],
+ "cluster_panel": [
+  {
+   "label": "Pantoea_ananatis|crtZ|XIH30775.1",
+   "intended_gene": "crtZ",
+   "strain": "Pantoea_ananatis",
+   "length": 175,
+   "bits": 331.8,
+   "evalue": 1.1e-102,
+   "pass_threshold": true
+  },
+  {
+   "label": "Pantoea_ananatis|crtB|XIH30776.1",
+   "intended_gene": "crtB",
+   "strain": "Pantoea_ananatis",
+   "length": 309,
+   "bits": 560.5,
+   "evalue": 1.4e-171,
+   "pass_threshold": true
+  },
+  {
+   "label": "Pantoea_ananatis|crtI|XIH30777.1",
+   "intended_gene": "crtI",
+   "strain": "Pantoea_ananatis",
+   "length": 492,
+   "bits": 1020.4,
+   "evalue": 0.0,
+   "pass_threshold": true
+  },
+  {
+   "label": "Pantoea_ananatis|crtY|XIH30778.1",
+   "intended_gene": "crtY",
+   "strain": "Pantoea_ananatis",
+   "length": 382,
+   "bits": 660.3,
+   "evalue": 1.5e-201,
+   "pass_threshold": true
+  },
+  {
+   "label": "Pantoea_ananatis|crtE|XIH30780.1",
+   "intended_gene": "crtE",
+   "strain": "Pantoea_ananatis",
+   "length": 302,
+   "bits": 486.5,
+   "evalue": 3.7e-149,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC260|crtE|AAZ73127.1",
+   "intended_gene": "crtE",
+   "strain": "DC260",
+   "length": 301,
+   "bits": 475.6,
+   "evalue": 8e-146,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC260|crtY|AAZ73129.1",
+   "intended_gene": "crtY",
+   "strain": "DC260",
+   "length": 388,
+   "bits": 669.1,
+   "evalue": 3e-204,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC260|crtI|AAZ73130.1",
+   "intended_gene": "crtI",
+   "strain": "DC260",
+   "length": 493,
+   "bits": 1017.1,
+   "evalue": 0.0,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC260|crtB|AAZ73131.1",
+   "intended_gene": "crtB",
+   "strain": "DC260",
+   "length": 309,
+   "bits": 555.3,
+   "evalue": 5.6e-170,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC260|crtZ|AAZ73132.1",
+   "intended_gene": "crtZ",
+   "strain": "DC260",
+   "length": 177,
+   "bits": 341.2,
+   "evalue": 1.4e-105,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC416|crtE|AAZ73139.1",
+   "intended_gene": "crtE",
+   "strain": "DC416",
+   "length": 301,
+   "bits": 478.1,
+   "evalue": 1.4e-146,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC416|crtY|AAZ73141.1",
+   "intended_gene": "crtY",
+   "strain": "DC416",
+   "length": 388,
+   "bits": 673.3,
+   "evalue": 1.6e-205,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC416|crtI|AAZ73142.1",
+   "intended_gene": "crtI",
+   "strain": "DC416",
+   "length": 493,
+   "bits": 1020.8,
+   "evalue": 0.0,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC416|crtB|AAZ73143.1",
+   "intended_gene": "crtB",
+   "strain": "DC416",
+   "length": 309,
+   "bits": 550.7,
+   "evalue": 1.4e-168,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC416|crtZ|AAZ73144.1",
+   "intended_gene": "crtZ",
+   "strain": "DC416",
+   "length": 178,
+   "bits": 338.2,
+   "evalue": 1.2e-104,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC413|crtE|AAZ73145.1",
+   "intended_gene": "crtE",
+   "strain": "DC413",
+   "length": 302,
+   "bits": 474.1,
+   "evalue": 2.3e-145,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC413|crtY|AAZ73148.1",
+   "intended_gene": "crtY",
+   "strain": "DC413",
+   "length": 387,
+   "bits": 642.9,
+   "evalue": 2.9e-196,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC413|crtI|AAZ73149.1",
+   "intended_gene": "crtI",
+   "strain": "DC413",
+   "length": 493,
+   "bits": 1020.3,
+   "evalue": 0.0,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC413|crtB|AAZ73150.1",
+   "intended_gene": "crtB",
+   "strain": "DC413",
+   "length": 309,
+   "bits": 559.8,
+   "evalue": 2.4e-171,
+   "pass_threshold": true
+  },
+  {
+   "label": "DC413|crtZ|AAZ73151.1",
+   "intended_gene": "crtZ",
+   "strain": "DC413",
+   "length": 177,
+   "bits": 342.5,
+   "evalue": 6e-106,
+   "pass_threshold": true
+  },
+  {
+   "label": "Akiakane|crtE|BBA66852.1",
+   "intended_gene": "crtE",
+   "strain": "Akiakane",
+   "length": 334,
+   "bits": 403.3,
+   "evalue": 8.3e-124,
+   "pass_threshold": true
+  },
+  {
+   "label": "Akiakane|crtY|BBA66855.1",
+   "intended_gene": "crtY",
+   "strain": "Akiakane",
+   "length": 388,
+   "bits": 638.2,
+   "evalue": 7.7e-195,
+   "pass_threshold": true
+  },
+  {
+   "label": "Akiakane|crtI|BBA66856.1",
+   "intended_gene": "crtI",
+   "strain": "Akiakane",
+   "length": 496,
+   "bits": 989.0,
+   "evalue": 5e-301,
+   "pass_threshold": true
+  },
+  {
+   "label": "Akiakane|crtB|BBA66857.1",
+   "intended_gene": "crtB",
+   "strain": "Akiakane",
+   "length": 329,
+   "bits": 507.2,
+   "evalue": 2.4e-155,
+   "pass_threshold": true
+  },
+  {
+   "label": "Eho10|crtY|Q01331",
+   "intended_gene": "crtY",
+   "strain": "Eho10",
+   "length": 386,
+   "bits": 632.7,
+   "evalue": 3.6e-193,
+   "pass_threshold": true
+  },
+  {
+   "label": "Eho10|crtZ|Q01332",
+   "intended_gene": "crtZ",
+   "strain": "Eho10",
+   "length": 176,
+   "bits": 307.9,
+   "evalue": 2.4e-95,
+   "pass_threshold": true
+  },
+  {
+   "label": "Eho10|crtB|STQ61409.1",
+   "intended_gene": "crtB",
+   "strain": "Eho10",
+   "length": 309,
+   "bits": 528.1,
+   "evalue": 1.1e-161,
+   "pass_threshold": true
+  },
+  {
+   "label": "Eho10|crtI|STQ61410.1",
+   "intended_gene": "crtI",
+   "strain": "Eho10",
+   "length": 492,
+   "bits": 973.6,
+   "evalue": 2.3e-296,
+   "pass_threshold": true
+  }
+ ],
+ "swiss_cross": {
+  "crtX": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  },
+  "crtE": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 6,
+    "min": 142.5,
+    "median": 210.0,
+    "max": 485.8
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  },
+  "crtB": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 15,
+    "min": 40.1,
+    "median": 133.3,
+    "max": 561.3
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 1,
+    "min": 104.6,
+    "median": 104.6,
+    "max": 104.6
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 11,
+    "min": 92.8,
+    "median": 93.0,
+    "max": 106.0
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  },
+  "crtI": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 1,
+    "min": 298.6,
+    "median": 298.6,
+    "max": 298.6
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 6,
+    "min": 298.6,
+    "median": 669.25,
+    "max": 1021.3
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 12,
+    "min": 305.9,
+    "median": 309.6,
+    "max": 338.9
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  },
+  "crtY": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 3,
+    "min": 436.7,
+    "median": 632.7,
+    "max": 660.5
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   }
+  },
+  "crtZ": {
+   "crtB": {
+    "n": 15,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtE": {
+    "n": 7,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtI": {
+    "n": 8,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtM": {
+    "n": 13,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtN": {
+    "n": 12,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtY": {
+    "n": 5,
+    "n_scored": 0,
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "crtZ": {
+    "n": 6,
+    "n_scored": 6,
+    "min": 101.2,
+    "median": 239.15,
+    "max": 331.7
+   }
+  }
+ },
+ "swiss_detail": [
+  {
+   "seq": "SP_crtB__D5KXJ0",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 532.1,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P21683",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 561.3,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__Q9ACU1",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 40.1,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__O07333",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 133.3,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P37269",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 134.3,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P37294",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 126.9,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P54975",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 376.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P17056",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 217.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P22872",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 528.6,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P37270",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 114.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P54905",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 227.2,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P54977",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 104.6,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P65861",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 94.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P9WHP2",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 94.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtB__P9WHP3",
+   "true_family": "crtB",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 94.4,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__P21941",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__P51942",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q2FV59",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__A9JQL9",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 94.1,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__O07854",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q2FDU5",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q2YWE7",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 92.8,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q4L976",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 106.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q5HCY8",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q6G6B2",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q7A3E1",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.2,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q8NUQ5",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.0,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtM__Q99R75",
+   "true_family": "crtM",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 93.2,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P17054",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 506.8,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P21685",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 1021.3,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P22871",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 981.9,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P54980",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 487.9,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P21134",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P54977",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": 104.6,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P54978",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 831.7,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtI__P54981",
+   "true_family": "crtI",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 298.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__O07855",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q2FV60",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q4VKV1",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 335.5,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q2FDU6",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q2YWE8",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 307.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q4L975",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 338.9,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q5HCY9",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 305.9,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q6G6B3",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.7,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q6GDN7",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 308.0,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q7A3E2",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q8NUQ6",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.7,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtN__Q99R76",
+   "true_family": "crtN",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 309.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__B1XJV9",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 227.8,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P22873",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 434.4,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P17060",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 142.5,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P21684",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 485.8,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P48368",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 192.2,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P54976",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": 144.9,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtE__P54981",
+   "true_family": "crtE",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": 298.6,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtY__B0R753",
+   "true_family": "crtY",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtY__P21687",
+   "true_family": "crtY",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": 660.5,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtY__P54974",
+   "true_family": "crtY",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": 436.7,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtY__Q01331",
+   "true_family": "crtY",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": 632.7,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtY__Q9HNE5",
+   "true_family": "crtY",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": null
+  },
+  {
+   "seq": "SP_crtZ__O49815",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 110.2
+  },
+  {
+   "seq": "SP_crtZ__Q01332",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 307.9
+  },
+  {
+   "seq": "SP_crtZ__Q9SPK6",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 101.2
+  },
+  {
+   "seq": "SP_crtZ__P21688",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 331.7
+  },
+  {
+   "seq": "SP_crtZ__P54973",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 236.3
+  },
+  {
+   "seq": "SP_crtZ__Q44262",
+   "true_family": "crtZ",
+   "crtX_bits": null,
+   "crtE_bits": null,
+   "crtB_bits": null,
+   "crtI_bits": null,
+   "crtY_bits": null,
+   "crtZ_bits": 242.0
+  }
+ ],
+ "negative_genomes": {
+  "Escherichia_coli_MG1655": {
+   "crtX": {
+    "n_proteins": 4300,
+    "n_hits_E100": 0,
+    "max": null,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtE": {
+    "n_proteins": 4300,
+    "n_hits_E100": 2,
+    "max": 182.6,
+    "n_ge_20": 2,
+    "n_ge_150": 1,
+    "n_ge_threshold": 0
+   },
+   "crtB": {
+    "n_proteins": 4300,
+    "n_hits_E100": 0,
+    "max": null,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtI": {
+    "n_proteins": 4300,
+    "n_hits_E100": 8,
+    "max": 16.3,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtY": {
+    "n_proteins": 4300,
+    "n_hits_E100": 7,
+    "max": 16.4,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtZ": {
+    "n_proteins": 4300,
+    "n_hits_E100": 0,
+    "max": null,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   }
+  },
+  "Pseudomonas_aeruginosa_PAO1": {
+   "crtX": {
+    "n_proteins": 5572,
+    "n_hits_E100": 1,
+    "max": 30.7,
+    "n_ge_20": 1,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtE": {
+    "n_proteins": 5572,
+    "n_hits_E100": 2,
+    "max": 181.3,
+    "n_ge_20": 2,
+    "n_ge_150": 1,
+    "n_ge_threshold": 0
+   },
+   "crtB": {
+    "n_proteins": 5572,
+    "n_hits_E100": 0,
+    "max": null,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtI": {
+    "n_proteins": 5572,
+    "n_hits_E100": 13,
+    "max": 22.4,
+    "n_ge_20": 1,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtY": {
+    "n_proteins": 5572,
+    "n_hits_E100": 8,
+    "max": 18.5,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   },
+   "crtZ": {
+    "n_proteins": 5572,
+    "n_hits_E100": 0,
+    "max": null,
+    "n_ge_20": 0,
+    "n_ge_150": 0,
+    "n_ge_threshold": 0
+   }
+  }
+ },
+ "negative_top": {
+  "Escherichia_coli_MG1655": {
+   "crtX": [],
+   "crtE": [
+    {
+     "id": "NP_414955.1",
+     "bits": 182.6,
+     "header": "NP_414955.1 geranyl diphosphate/farnesyl diphosphate synthase [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417654.1",
+     "bits": 102.9,
+     "header": "NP_417654.1 all-trans-octaprenyl-diphosphate synthase [Escherichia coli str. K-12 substr. MG1655]"
+    }
+   ],
+   "crtB": [],
+   "crtI": [
+    {
+     "id": "NP_414838.2",
+     "bits": 16.3,
+     "header": "NP_414838.2 cupric reductase RclA [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417246.4",
+     "bits": 16.1,
+     "header": "NP_417246.4 putative oxidoreductase with FAD/NAD(P)-binding domain [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417146.2",
+     "bits": 14.9,
+     "header": "NP_417146.2 L-2-hydroxyglutarate dehydrogenase [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417382.1",
+     "bits": 12.3,
+     "header": "NP_417382.1 2-octaprenylphenol 6-hydroxylase [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_416540.1",
+     "bits": 11.2,
+     "header": "NP_416540.1 UDP-galactopyranose mutase [Escherichia coli str. K-12 substr. MG1655]"
+    }
+   ],
+   "crtY": [
+    {
+     "id": "NP_417037.1",
+     "bits": 16.4,
+     "header": "NP_417037.1 putative 3-phenylpropionate/cinnamate dioxygenase ferredoxin reductase subunit [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_414585.1",
+     "bits": 15.7,
+     "header": "NP_414585.1 putative oxidoreductase FixC [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417383.1",
+     "bits": 12.7,
+     "header": "NP_417383.1 2-octaprenyl-6-methoxyphenol 4-hydroxylase [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_417246.4",
+     "bits": 12.2,
+     "header": "NP_417246.4 putative oxidoreductase with FAD/NAD(P)-binding domain [Escherichia coli str. K-12 substr. MG1655]"
+    },
+    {
+     "id": "NP_415936.1",
+     "bits": 11.7,
+     "header": "NP_415936.1 protein YdcA [Escherichia coli str. K-12 substr. MG1655]"
+    }
+   ],
+   "crtZ": []
+  },
+  "Pseudomonas_aeruginosa_PAO1": {
+   "crtX": [
+    {
+     "id": "NP_252168.1",
+     "bits": 30.7,
+     "header": "NP_252168.1 rhamnosyltransferase subunit B [Pseudomonas aeruginosa PAO1]"
+    }
+   ],
+   "crtE": [
+    {
+     "id": "NP_252732.1",
+     "bits": 181.3,
+     "header": "NP_252732.1 geranyltranstransferase [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_253259.1",
+     "bits": 96.6,
+     "header": "NP_253259.1 octaprenyl-diphosphate synthase [Pseudomonas aeruginosa PAO1]"
+    }
+   ],
+   "crtB": [],
+   "crtI": [
+    {
+     "id": "NP_249112.1",
+     "bits": 22.4,
+     "header": "NP_249112.1 hypothetical protein PA0421 [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_250787.1",
+     "bits": 19.7,
+     "header": "NP_250787.1 flavin-binding monooxygenase [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_249131.1",
+     "bits": 14.7,
+     "header": "NP_249131.1 oxidoreductase [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_253771.1",
+     "bits": 14.0,
+     "header": "NP_253771.1 oxidoreductase [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_250229.1",
+     "bits": 13.6,
+     "header": "NP_250229.1 flavin-containing monooxygenase [Pseudomonas aeruginosa PAO1]"
+    }
+   ],
+   "crtY": [
+    {
+     "id": "NP_252402.1",
+     "bits": 18.5,
+     "header": "NP_252402.1 spermidine dehydrogenase SpdH [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_253330.1",
+     "bits": 14.9,
+     "header": "NP_253330.1 malate:quinone oxidoreductase [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_250608.1",
+     "bits": 14.4,
+     "header": "NP_250608.1 hypothetical protein PA1918 [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_251381.1",
+     "bits": 12.8,
+     "header": "NP_251381.1 hypothetical protein PA2691 [Pseudomonas aeruginosa PAO1]"
+    },
+    {
+     "id": "NP_250988.1",
+     "bits": 12.7,
+     "header": "NP_250988.1 oxidoreductase [Pseudomonas aeruginosa PAO1]"
+    }
+   ],
+   "crtZ": []
+  }
+ },
+ "curated_nontarget": {
+  "crtX": [
+   {
+    "genome": "Escherichia_coli_MG1655",
+    "n_selected": 13,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   },
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 9,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   }
+  ],
+  "crtE": [
+   {
+    "genome": "Escherichia_coli_MG1655",
+    "n_selected": 20,
+    "n_scored": 2,
+    "max": 182.6,
+    "median": 142.75,
+    "top": [
+     {
+      "id": "NP_414955.1",
+      "bits": 182.6,
+      "header": "NP_414955.1 geranyl diphosphate/farnesyl diphosphate synthase [Escherichia coli str. K-12 substr. MG1655]"
+     },
+     {
+      "id": "NP_417654.1",
+      "bits": 102.9,
+      "header": "NP_417654.1 all-trans-octaprenyl-diphosphate synthase [Escherichia coli str. K-12 substr. MG1655]"
+     }
+    ]
+   },
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 13,
+    "n_scored": 1,
+    "max": 96.6,
+    "median": 96.6,
+    "top": [
+     {
+      "id": "NP_253259.1",
+      "bits": 96.6,
+      "header": "NP_253259.1 octaprenyl-diphosphate synthase [Pseudomonas aeruginosa PAO1]"
+     }
+    ]
+   }
+  ],
+  "crtB": [
+   {
+    "genome": "Escherichia_coli_MG1655",
+    "n_selected": 137,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   },
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 120,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   }
+  ],
+  "crtI": [
+   {
+    "genome": "Escherichia_coli_MG1655",
+    "n_selected": 122,
+    "n_scored": 2,
+    "max": 14.9,
+    "median": 12.5,
+    "top": [
+     {
+      "id": "NP_417146.2",
+      "bits": 14.9,
+      "header": "NP_417146.2 L-2-hydroxyglutarate dehydrogenase [Escherichia coli str. K-12 substr. MG1655]"
+     },
+     {
+      "id": "NP_415707.1",
+      "bits": 10.1,
+      "header": "NP_415707.1 D-amino acid dehydrogenase [Escherichia coli str. K-12 substr. MG1655]"
+     }
+    ]
+   },
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 202,
+    "n_scored": 2,
+    "max": 12.0,
+    "median": 10.05,
+    "top": [
+     {
+      "id": "NP_253516.1",
+      "bits": 12.0,
+      "header": "NP_253516.1 dihydrolipoamide dehydrogenase [Pseudomonas aeruginosa PAO1]"
+     },
+     {
+      "id": "NP_250278.1",
+      "bits": 8.1,
+      "header": "NP_250278.1 2-oxoglutarate dehydrogenase complex dihydrolipoyl dehydrogenase [Pseudomonas aeruginosa PAO1]"
+     }
+    ]
+   }
+  ],
+  "crtY": [
+   {
+    "genome": "Escherichia_coli_MG1655",
+    "n_selected": 17,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   },
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 4,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   }
+  ],
+  "crtZ": [
+   {
+    "genome": "Pseudomonas_aeruginosa_PAO1",
+    "n_selected": 2,
+    "n_scored": 0,
+    "max": null,
+    "median": null,
+    "top": []
+   }
+  ]
+ },
+ "paracoccus_proteome_best": {
+  "crtX": [
+   {
+    "id": "WP_176695052.1",
+    "bits": 298.6
+   }
+  ],
+  "crtE": [
+   {
+    "id": "WP_139597670.1",
+    "bits": 217.5
+   },
+   {
+    "id": "WP_046000670.1",
+    "bits": 157.3
+   },
+   {
+    "id": "WP_139599534.1",
+    "bits": 86.2
+   }
+  ],
+  "crtB": [
+   {
+    "id": "WP_139597669.1",
+    "bits": 380.8
+   }
+  ],
+  "crtI": [
+   {
+    "id": "WP_139597668.1",
+    "bits": 837.3
+   },
+   {
+    "id": "WP_139598728.1",
+    "bits": 19.4
+   },
+   {
+    "id": "WP_139598121.1",
+    "bits": 18.1
+   }
+  ],
+  "crtY": [
+   {
+    "id": "WP_139597667.1",
+    "bits": 432.7
+   },
+   {
+    "id": "WP_046000776.1",
+    "bits": 18.4
+   },
+   {
+    "id": "WP_139598428.1",
+    "bits": 14.5
+   }
+  ],
+  "crtZ": [
+   {
+    "id": "WP_045982218.1",
+    "bits": 237.1
+   }
+  ]
+ },
+ "crtx_near_threshold": {
+  "150": [],
+  "500": [
+   {
+    "species": "Atlantibacter hermannii",
+    "accession": "VDZ73934.1",
+    "bits": 492.7,
+    "verdict": "候補",
+    "family": "Enterobacteriaceae",
+    "genus": "Atlantibacter"
+   },
+   {
+    "species": "Enterobacter sp. kpr-6",
+    "accession": "SFR11360.1",
+    "bits": 543.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Enterobacter"
+   },
+   {
+    "species": "Escherichia sp. ESNIH1",
+    "accession": "POU04019.1",
+    "bits": 550.7,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Escherichia"
+   },
+   {
+    "species": "Leclercia adecarboxylata",
+    "accession": "UPI002B2F9966",
+    "bits": 586.1,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia barmai",
+    "accession": "A0ABS7RWB7",
+    "bits": 579.8,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia pneumoniae",
+    "accession": "A0ABX8K0P2",
+    "bits": 580.8,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH1",
+    "accession": "AUU86779.1",
+    "bits": 583.4,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH2",
+    "accession": "POW65811.1",
+    "bits": 583.4,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH3",
+    "accession": "AUY40247.1",
+    "bits": 584.2,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH4",
+    "accession": "POW71511.1",
+    "bits": 584.2,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH5",
+    "accession": "POV33550.1",
+    "bits": 583.4,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH6",
+    "accession": "POU78194.1",
+    "bits": 587.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH7",
+    "accession": "POU76243.1",
+    "bits": 587.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. LSNIH8",
+    "accession": "POW52939.1",
+    "bits": 587.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Pseudescherichia vulneris",
+    "accession": "STQ61412.1",
+    "bits": 544.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Pseudescherichia"
+   },
+   {
+    "species": "Siccibacter turicensis",
+    "accession": "PSN09739.1",
+    "bits": 491.5,
+    "verdict": "候補",
+    "family": "Enterobacteriaceae",
+    "genus": "Siccibacter"
+   },
+   {
+    "species": "Pseudomonas oryzihabitans",
+    "accession": "WP_150338429.1",
+    "bits": 509.0,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. 10B238",
+    "accession": "KJJ64712.1",
+    "bits": 590.6,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. 9Ag",
+    "accession": "VXC12535.1",
+    "bits": 596.3,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. Choline-3u-10",
+    "accession": "PKG94812.1",
+    "bits": 595.9,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. EpS/L25",
+    "accession": "KUM44765.1",
+    "bits": 506.7,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. K35",
+    "accession": "OCX98829.1",
+    "bits": 595.9,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. NZIPFR-PS5",
+    "accession": "PHX38921.1",
+    "bits": 536.7,
+    "verdict": "要検討",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. PGPPP4",
+    "accession": "OYT83639.1",
+    "bits": 510.8,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas sp. Snoq117.2",
+    "accession": "SEO52842.1",
+    "bits": 508.9,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Stutzerimonas chloritidismutans",
+    "accession": "ESQ99408.1",
+    "bits": 598.2,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Stutzerimonas"
+   },
+   {
+    "species": "Pseudomonadaceae bacterium SI-3",
+    "accession": "AZZ46951.1",
+    "bits": 594.5,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "未分類"
+   },
+   {
+    "species": "Pseudomonadales bacterium GWC1_66_9",
+    "accession": "OHC13167.1",
+    "bits": 480.3,
+    "verdict": "要検討",
+    "family": "未分類",
+    "genus": "未分類"
+   },
+   {
+    "species": "Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12",
+    "accession": "OHC16758.1",
+    "bits": 598.4,
+    "verdict": "確実",
+    "family": "未分類",
+    "genus": "未分類"
+   },
+   {
+    "species": "Stenotrophomonas maltophilia",
+    "accession": "KIP87005.1",
+    "bits": 587.4,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Stenotrophomonas"
+   },
+   {
+    "species": "Stenotrophomonas sp. Betaine-02u-21",
+    "accession": "PKH74193.1",
+    "bits": 591.6,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Stenotrophomonas"
+   },
+   {
+    "species": "Stenotrophomonas sp. Betaine-02u-23",
+    "accession": "PKH69701.1",
+    "bits": 591.6,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Stenotrophomonas"
+   },
+   {
+    "species": "Stenotrophomonas sp. Bg11-02",
+    "accession": "PKH94606.1",
+    "bits": 591.6,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Stenotrophomonas"
+   },
+   {
+    "species": "Gammaproteobacteria bacterium HGW-Gammaproteobacteria-9",
+    "accession": "PKL95656.1",
+    "bits": 469.6,
+    "verdict": "要検討",
+    "family": "未分類",
+    "genus": "未分類"
+   },
+   {
+    "species": "Atlantibacter subterraneus",
+    "accession": "WP_254488361.1",
+    "bits": 483.2,
+    "verdict": "候補",
+    "family": "Enterobacteriaceae",
+    "genus": "Atlantibacter"
+   },
+   {
+    "species": "Enterobacter sp. C2",
+    "accession": "UPI001CA4026B",
+    "bits": 547.1,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Enterobacter"
+   },
+   {
+    "species": "Enterobacter sp. MF024",
+    "accession": "UPI001106D3EF",
+    "bits": 578.6,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Enterobacter"
+   },
+   {
+    "species": "Leclercia sp. 119287",
+    "accession": "UPI0012E1DA79",
+    "bits": 578.5,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. G3L",
+    "accession": "UPI001E437D44",
+    "bits": 585.2,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Leclercia sp. W6",
+    "accession": "UPI000DF25D04",
+    "bits": 587.3,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Leclercia"
+   },
+   {
+    "species": "Pseudescherichia sp. L3",
+    "accession": "UPI002150150D",
+    "bits": 546.9,
+    "verdict": "確実",
+    "family": "Enterobacteriaceae",
+    "genus": "Pseudescherichia"
+   },
+   {
+    "species": "Siccibacter colletis",
+    "accession": "WP_264385833.1",
+    "bits": 495.4,
+    "verdict": "候補",
+    "family": "Enterobacteriaceae",
+    "genus": "Siccibacter"
+   },
+   {
+    "species": "Pseudoxanthomonas composti",
+    "accession": "WP_129472336.1",
+    "bits": 567.3,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Pseudoxanthomonas"
+   },
+   {
+    "species": "Stenotrophomonas lacuserhaii",
+    "accession": "WP_191768544.1",
+    "bits": 591.1,
+    "verdict": "確実",
+    "family": "Lysobacteraceae",
+    "genus": "Stenotrophomonas"
+   },
+   {
+    "species": "Kushneria phosphatilytica",
+    "accession": "WP_149054374.1",
+    "bits": 414.5,
+    "verdict": "候補",
+    "family": "Halomonadaceae",
+    "genus": "Kushneria"
+   },
+   {
+    "species": "Kushneria sinocarnis",
+    "accession": "WP_121171460.1",
+    "bits": 405.8,
+    "verdict": "候補",
+    "family": "Halomonadaceae",
+    "genus": "Kushneria"
+   },
+   {
+    "species": "Larsenimonas salina",
+    "accession": "WP_251928327.1",
+    "bits": 431.7,
+    "verdict": "候補",
+    "family": "Halomonadaceae",
+    "genus": "Larsenimonas"
+   },
+   {
+    "species": "Larsenimonas suaedae",
+    "accession": "WP_251594861.1",
+    "bits": 434.5,
+    "verdict": "候補",
+    "family": "Halomonadaceae",
+    "genus": "Larsenimonas"
+   },
+   {
+    "species": "Phytohalomonas tamaricis",
+    "accession": "WP_106476893.1",
+    "bits": 584.9,
+    "verdict": "確実",
+    "family": "Halomonadaceae",
+    "genus": "Phytohalomonas"
+   },
+   {
+    "species": "Salinicola avicenniae",
+    "accession": "WP_251979126.1",
+    "bits": 593.3,
+    "verdict": "確実",
+    "family": "Halomonadaceae",
+    "genus": "Salinicola"
+   },
+   {
+    "species": "Pseudomonas aestiva",
+    "accession": "WP_133859454.1",
+    "bits": 506.5,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas benzopyrenica",
+    "accession": "WP_338546534.1",
+    "bits": 510.3,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas boreofloridensis",
+    "accession": "WP_304485336.1",
+    "bits": 579.4,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas duriflava",
+    "accession": "WP_145143001.1",
+    "bits": 575.1,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas flavocrustae",
+    "accession": "WP_280307006.1",
+    "bits": 506.7,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas rhizoryzae",
+    "accession": "WP_058787330.1",
+    "bits": 512.6,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Pseudomonas saudiphocaensis",
+    "accession": "WP_037023996.1",
+    "bits": 583.9,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Pseudomonas"
+   },
+   {
+    "species": "Stutzerimonas marianensis",
+    "accession": "WP_243604121.1",
+    "bits": 586.5,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Stutzerimonas"
+   },
+   {
+    "species": "Stutzerimonas tianxiuensis",
+    "accession": "WP_448258904.1",
+    "bits": 592.6,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Stutzerimonas"
+   },
+   {
+    "species": "Stutzerimonas urumqiensis",
+    "accession": "WP_120994739.1",
+    "bits": 589.7,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Stutzerimonas"
+   },
+   {
+    "species": "Stutzerimonas zhaodongensis",
+    "accession": "WP_122163577.1",
+    "bits": 580.5,
+    "verdict": "確実",
+    "family": "Pseudomonadaceae",
+    "genus": "Stutzerimonas"
+   },
+   {
+    "species": "Affinirhizobium gouqiense",
+    "accession": "WP_252755489.1",
+    "bits": 439.2,
+    "verdict": "候補",
+    "family": "Rhizobiaceae",
+    "genus": "Affinirhizobium"
+   },
+   {
+    "species": "Aurantimonas aggregata",
+    "accession": "WP_163042791.1",
+    "bits": 432.8,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aurantimonas"
+   },
+   {
+    "species": "Aurantimonas coralicida",
+    "accession": "WP_024349221.1",
+    "bits": 432.4,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aurantimonas"
+   },
+   {
+    "species": "Aurantimonas endophytica",
+    "accession": "WP_183207452.1",
+    "bits": 418.9,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aurantimonas"
+   },
+   {
+    "species": "Aureimonas fodinaquatilis",
+    "accession": "WP_188052175.1",
+    "bits": 415.9,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aureimonas"
+   },
+   {
+    "species": "Aureimonas glaciei",
+    "accession": "WP_188853888.1",
+    "bits": 466.6,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aureimonas"
+   },
+   {
+    "species": "Aureimonas mangrovi",
+    "accession": "WP_185984917.1",
+    "bits": 412.5,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aureimonas"
+   },
+   {
+    "species": "Aureimonas populi",
+    "accession": "WP_209737019.1",
+    "bits": 419.6,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Aureimonas"
+   },
+   {
+    "species": "Chthonobacter albigriseus",
+    "accession": "WP_181702706.1",
+    "bits": 448.7,
+    "verdict": "候補",
+    "family": "Pleomorphomonadaceae",
+    "genus": "Chthonobacter"
+   },
+   {
+    "species": "Chthonobacter rhizosphaerae",
+    "accession": "WP_210272665.1",
+    "bits": 501.5,
+    "verdict": "確実",
+    "family": "Pleomorphomonadaceae",
+    "genus": "Chthonobacter"
+   },
+   {
+    "species": "Devosia submarina",
+    "accession": "WP_108396096.1",
+    "bits": 407.1,
+    "verdict": "候補",
+    "family": "Devosiaceae",
+    "genus": "Devosia"
+   },
+   {
+    "species": "Fulvimarina thalattae",
+    "accession": "WP_349940201.1",
+    "bits": 406.1,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Fulvimarina"
+   },
+   {
+    "species": "Jiella avicenniae",
+    "accession": "WP_233719103.1",
+    "bits": 417.8,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella endophytica",
+    "accession": "WP_134761897.1",
+    "bits": 423.9,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella flava",
+    "accession": "WP_207258548.1",
+    "bits": 411.6,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella mangrovi",
+    "accession": "WP_209593242.1",
+    "bits": 408.4,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella marina",
+    "accession": "WP_255337820.1",
+    "bits": 424.5,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella pacifica",
+    "accession": "WP_163461156.1",
+    "bits": 412.0,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella pelagia",
+    "accession": "WP_268880709.1",
+    "bits": 420.4,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella soli",
+    "accession": "WP_229153539.1",
+    "bits": 440.5,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Jiella sonneratiae",
+    "accession": "WP_207352571.1",
+    "bits": 418.4,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Jiella"
+   },
+   {
+    "species": "Lichenibacterium dinghuense",
+    "accession": "WP_237481573.1",
+    "bits": 407.6,
+    "verdict": "候補",
+    "family": "Lichenihabitantaceae",
+    "genus": "Lichenibacterium"
+   },
+   {
+    "species": "Lichenibacterium minor",
+    "accession": "WP_129227190.1",
+    "bits": 412.3,
+    "verdict": "候補",
+    "family": "Lichenihabitantaceae",
+    "genus": "Lichenibacterium"
+   },
+   {
+    "species": "Lichenibacterium ramalinae",
+    "accession": "WP_129221574.1",
+    "bits": 423.1,
+    "verdict": "候補",
+    "family": "Lichenihabitantaceae",
+    "genus": "Lichenibacterium"
+   },
+   {
+    "species": "Lichenifustis flavocetrariae",
+    "accession": "WP_282585042.1",
+    "bits": 448.7,
+    "verdict": "候補",
+    "family": "Lichenihabitantaceae",
+    "genus": "Lichenifustis"
+   },
+   {
+    "species": "Mangrovibrevibacter kandeliae",
+    "accession": "WP_256801656.1",
+    "bits": 452.1,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Mangrovibrevibacter"
+   },
+   {
+    "species": "Mangrovicella endophytica",
+    "accession": "WP_102959994.1",
+    "bits": 434.0,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Mangrovicella"
+   },
+   {
+    "species": "Mesocryomonas fontinalis",
+    "accession": "WP_472939730.1",
+    "bits": 435.6,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Mesocryomonas"
+   },
+   {
+    "species": "Mesocryomonas lacus",
+    "accession": "WP_472951474.1",
+    "bits": 438.1,
+    "verdict": "候補",
+    "family": "Aurantimonadaceae",
+    "genus": "Mesocryomonas"
+   },
+   {
+    "species": "Mongoliimonas terrestris",
+    "accession": "WP_075215270.1",
+    "bits": 489.5,
+    "verdict": "候補",
+    "family": "Pleomorphomonadaceae",
+    "genus": "Mongoliimonas"
+   },
+   {
+    "species": "Neorhizobium turbinariae",
+    "accession": "WP_248682497.1",
+    "bits": 438.2,
+    "verdict": "候補",
+    "family": "Rhizobiaceae",
+    "genus": "Neorhizobium"
+   },
+   {
+    "species": "Rhizobium deserti",
+    "accession": "WP_133316446.1",
+    "bits": 443.5,
+    "verdict": "候補",
+    "family": "Rhizobiaceae",
+    "genus": "Rhizobium"
+   },
+   {
+    "species": "Roseixanthobacter finlandensis",
+    "accession": "WP_394080930.1",
+    "bits": 431.4,
+    "verdict": "候補",
+    "family": "Xanthobacteraceae",
+    "genus": "Roseixanthobacter"
+   },
+   {
+    "species": "Roseixanthobacter glucoisosaccharinicivorans",
+    "accession": "WP_394066240.1",
+    "bits": 429.2,
+    "verdict": "候補",
+    "family": "Xanthobacteraceae",
+    "genus": "Roseixanthobacter"
+   },
+   {
+    "species": "Roseixanthobacter liquoris",
+    "accession": "WP_394041375.1",
+    "bits": 432.5,
+    "verdict": "候補",
+    "family": "Xanthobacteraceae",
+    "genus": "Roseixanthobacter"
+   },
+   {
+    "species": "Roseixanthobacter pseudopolyaromaticivorans",
+    "accession": "WP_394013195.1",
+    "bits": 433.4,
+    "verdict": "候補",
+    "family": "Xanthobacteraceae",
+    "genus": "Roseixanthobacter"
+   },
+   {
+    "species": "Roseixanthobacter psychrophilus",
+    "accession": "WP_429006417.1",
+    "bits": 430.5,
+    "verdict": "候補",
+    "family": "Xanthobacteraceae",
+    "genus": "Roseixanthobacter"
+   },
+   {
+    "species": "Tianweitania aestuarii",
+    "accession": "WP_213982778.1",
+    "bits": 450.6,
+    "verdict": "候補",
+    "family": "Phyllobacteriaceae",
+    "genus": "Tianweitania"
+   },
+   {
+    "species": "Tianweitania populi",
+    "accession": "WP_210312965.1",
+    "bits": 438.1,
+    "verdict": "候補",
+    "family": "Phyllobacteriaceae",
+    "genus": "Tianweitania"
+   },
+   {
+    "species": "Tianweitania sediminis",
+    "accession": "WP_209333603.1",
+    "bits": 451.1,
+    "verdict": "候補",
+    "family": "Phyllobacteriaceae",
+    "genus": "Tianweitania"
+   },
+   {
+    "species": "Velazquezella soli",
+    "accession": "WP_471891470.1",
+    "bits": 439.4,
+    "verdict": "候補",
+    "family": "Rhizobiaceae",
+    "genus": "Velazquezella"
+   }
+  ]
+ },
+ "gene_near_threshold": {
+  "crtE": {
+   "n_in_band": 339,
+   "status_counts": {
+    "PD": 57,
+    "P": 282
+   },
+   "rows": [
+    {
+     "species": "Azorhizophilus paspali",
+     "bits": 375.6,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Azotobacter chroococcum",
+     "bits": 378.2,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Azotobacter salinestris",
+     "bits": 378.0,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Billgrantia antri",
+     "bits": 389.4,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Billgrantia hypersalina",
+     "bits": 386.2,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Billgrantia lactosivorans",
+     "bits": 386.3,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Billgrantia sp. C5P2",
+     "bits": 386.5,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Candidatus Pantoea alvi",
+     "bits": 470.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea communis",
+     "bits": 477.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea deserta",
+     "bits": 476.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea floridensis",
+     "bits": 471.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea formicae",
+     "bits": 470.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea multigeneris",
+     "bits": 451.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea soli",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Candidatus Pantoea symbiotica",
+     "bits": 475.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Chimaeribacter californicus",
+     "bits": 483.4,
+     "status": "P",
+     "family": "Yersiniaceae"
+    },
+    {
+     "species": "Chthonobacter rhizosphaerae",
+     "bits": 339.1,
+     "status": "PD",
+     "family": "Pleomorphomonadaceae"
+    },
+    {
+     "species": "Coralloluteibacterium stylophorae",
+     "bits": 411.9,
+     "status": "P",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Cronobacter malonaticus",
+     "bits": 481.9,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Cronobacter sakazakii",
+     "bits": 482.3,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Cronobacter turicensis",
+     "bits": 478.8,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Cronobacter universalis",
+     "bits": 482.7,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Duffyella gerundensis",
+     "bits": 482.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Enterobacter cancerogenus",
+     "bits": 459.4,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter cloacae",
+     "bits": 469.7,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter kobei",
+     "bits": 480.1,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter sp. ENT03",
+     "bits": 479.9,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter sp. MF024",
+     "bits": 430.4,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter sp. PGRG2",
+     "bits": 481.4,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter sp. Sphag1F",
+     "bits": 476.2,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Enterobacter sp. kpr-6",
+     "bits": 427.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Erwinia aeris",
+     "bits": 472.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia artemisiae",
+     "bits": 472.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia magellanica",
+     "bits": 439.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia oleae",
+     "bits": 466.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia phyllosphaerae",
+     "bits": 476.9,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia plantamica",
+     "bits": 472.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia psychrophila",
+     "bits": 476.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia pyri",
+     "bits": 441.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. 9145",
+     "bits": 466.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. CGal63",
+     "bits": 470.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. MMLR14_017",
+     "bits": 436.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. S59",
+     "bits": 474.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. S63",
+     "bits": 475.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia sp. STN24",
+     "bits": 472.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Erwinia wuhanensis",
+     "bits": 472.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Escherichia sp. ESNIH1",
+     "bits": 428.1,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Franconibacter daqui",
+     "bits": 466.2,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Franconibacter helveticus",
+     "bits": 465.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Franconibacter pulveris",
+     "bits": 474.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Halomonas cerina",
+     "bits": 387.5,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas dongshanensis",
+     "bits": 428.8,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas kashgarensis",
+     "bits": 385.5,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas korlensis",
+     "bits": 403.0,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas shantousis",
+     "bits": 408.5,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. 707D4",
+     "bits": 398.3,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. 707D7",
+     "bits": 441.9,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. GD1P12",
+     "bits": 435.7,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. HMF6819",
+     "bits": 438.1,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. HNIBRBA4712",
+     "bits": 440.5,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. PAMB 3232",
+     "bits": 434.9,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halomonas sp. PAMB 3264",
+     "bits": 435.7,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Halopseudomonas pertucinogena",
+     "bits": 401.3,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Halopseudomonas xinjiangensis",
+     "bits": 410.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Hydrocarboniclastica marina",
+     "bits": 381.3,
+     "status": "PD",
+     "family": "Alteromonadaceae"
+    },
+    {
+     "species": "Klebsiella sp. RIT-PI-d",
+     "bits": 468.1,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Kosakonia cowanii",
+     "bits": 471.9,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Kosakonia sp. 1610",
+     "bits": 471.9,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Kosakonia sp. CCTCC M2018092",
+     "bits": 469.8,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Kosakonia sp. HypNH10",
+     "bits": 469.7,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia adecarboxylata",
+     "bits": 433.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia barmai",
+     "bits": 429.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia pneumoniae",
+     "bits": 430.1,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. 119287",
+     "bits": 431.1,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH1",
+     "bits": 430.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH2",
+     "bits": 430.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH3",
+     "bits": 433.3,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH4",
+     "bits": 433.3,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH5",
+     "bits": 430.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH6",
+     "bits": 428.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH7",
+     "bits": 428.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. LSNIH8",
+     "bits": 428.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Leclercia sp. W6",
+     "bits": 430.3,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Litchfieldella xinjiangensis",
+     "bits": 387.7,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Luteimonas chenhongjianii",
+     "bits": 380.5,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Lysobacteraceae bacterium NML93-0399",
+     "bits": 412.9,
+     "status": "P",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Mixta sp. BE291",
+     "bits": 478.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Mixta tenebrionis",
+     "bits": 482.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Mixta theicola",
+     "bits": 482.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Modicisalibacter luteus",
+     "bits": 402.0,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Modicisalibacter xianhensis",
+     "bits": 409.6,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Pantoea alhagi",
+     "bits": 481.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea dispersa",
+     "bits": 478.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea endophytica",
+     "bits": 475.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea eucrina",
+     "bits": 468.9,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea folii",
+     "bits": 475.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea latae",
+     "bits": 470.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea leporis",
+     "bits": 475.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea nemavictus",
+     "bits": 472.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea osteomyelitidis",
+     "bits": 480.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea phyllosphaerae",
+     "bits": 469.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea piersonii",
+     "bits": 475.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea rodasii",
+     "bits": 480.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea rwandensis",
+     "bits": 471.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea septica",
+     "bits": 471.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. AG1095",
+     "bits": 474.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Acro-807",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Ae16",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Ap-870",
+     "bits": 477.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. B270",
+     "bits": 475.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. BL1",
+     "bits": 474.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. BRR-3P",
+     "bits": 471.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. CCBC3-3-1",
+     "bits": 477.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Cy-640",
+     "bits": 476.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. DY-15",
+     "bits": 475.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. DY-17",
+     "bits": 474.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. DY-5",
+     "bits": 476.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. EA-12",
+     "bits": 478.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. EABMAA-21",
+     "bits": 475.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. FDAARGOS_194",
+     "bits": 471.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. FN0302",
+     "bits": 482.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. FN0305",
+     "bits": 482.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. FN0307",
+     "bits": 482.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. FN060301",
+     "bits": 478.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. GL120224-02",
+     "bits": 475.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. GM01",
+     "bits": 471.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. GbtcB22",
+     "bits": 474.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. ICBG 1758",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. ICBG 828",
+     "bits": 478.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. ICBG 985",
+     "bits": 478.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. JK",
+     "bits": 475.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. MBD-2R",
+     "bits": 476.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. M_9",
+     "bits": 471.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Nvir",
+     "bits": 470.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. PNA 03-3",
+     "bits": 477.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. PNA 14-12",
+     "bits": 477.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. PNT03",
+     "bits": 475.9,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. PSNIH1",
+     "bits": 468.9,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. R102",
+     "bits": 478.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. RIT-PI-b",
+     "bits": 472.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. RIT413",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. S18",
+     "bits": 475.9,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. S61",
+     "bits": 474.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0175",
+     "bits": 478.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0180",
+     "bits": 477.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0183",
+     "bits": 477.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0184",
+     "bits": 478.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0215",
+     "bits": 477.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SGAir0418",
+     "bits": 477.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SIMBA_079",
+     "bits": 472.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SM3",
+     "bits": 474.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SOD02",
+     "bits": 476.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. SS70",
+     "bits": 474.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Seng",
+     "bits": 475.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. Taur",
+     "bits": 475.7,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. VS1",
+     "bits": 478.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. WEP",
+     "bits": 475.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. X85",
+     "bits": 475.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea sp. sgz302252",
+     "bits": 468.3,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea stewartii",
+     "bits": 476.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea trifolii",
+     "bits": 475.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Pantoea wallisii",
+     "bits": 441.1,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Phytobacter massiliensis",
+     "bits": 475.4,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Phytopseudomonas argentinensis",
+     "bits": 446.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Phytopseudomonas flavescens",
+     "bits": 441.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Phytopseudomonas punonensis",
+     "bits": 448.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Phytopseudomonas seleniipraecipitans",
+     "bits": 439.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Phytopseudomonas straminea",
+     "bits": 443.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pistricoccus aurantiacus",
+     "bits": 392.2,
+     "status": "PD",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Pseudenterobacter timonensis",
+     "bits": 434.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Pseudescherichia sp. L3",
+     "bits": 434.7,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Pseudescherichia vulneris",
+     "bits": 424.6,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Pseudomonadaceae bacterium SI-3",
+     "bits": 413.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12",
+     "bits": 394.8,
+     "status": "PD",
+     "family": "未分類"
+    },
+    {
+     "species": "Pseudomonas aestiva",
+     "bits": 393.3,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas alabamensis",
+     "bits": 436.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas algeriensis",
+     "bits": 448.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas alliivorans",
+     "bits": 446.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas artemisiae",
+     "bits": 415.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas asturiensis",
+     "bits": 443.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas asuensis",
+     "bits": 405.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas azadiae",
+     "bits": 444.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas baltica",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas benzopyrenica",
+     "bits": 391.2,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas bohemica",
+     "bits": 446.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas boreofloridensis",
+     "bits": 403.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas californiensis",
+     "bits": 435.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas cannabina",
+     "bits": 446.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas capeferrum",
+     "bits": 427.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas cedrina",
+     "bits": 440.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas cistanchae",
+     "bits": 422.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas coleopterorum",
+     "bits": 442.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas cremoricolorata",
+     "bits": 411.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas duriflava",
+     "bits": 412.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas flavescens",
+     "bits": 433.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas flavocrustae",
+     "bits": 393.6,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas floridensis",
+     "bits": 449.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas fluorescens",
+     "bits": 424.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas fulva",
+     "bits": 404.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas gebzensis",
+     "bits": 408.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas graminis",
+     "bits": 434.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas japonica",
+     "bits": 405.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas kuykendallii",
+     "bits": 411.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas lutea",
+     "bits": 439.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas luteola",
+     "bits": 410.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas maioricensis",
+     "bits": 443.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas marginalis",
+     "bits": 447.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas massiliensis",
+     "bits": 414.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas matsuisoli",
+     "bits": 424.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas nanhaiensis",
+     "bits": 407.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas oryzihabitans",
+     "bits": 389.3,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas ovata",
+     "bits": 452.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas parafulva",
+     "bits": 398.7,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas petrae",
+     "bits": 437.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas phoenicis",
+     "bits": 412.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas plecoglossicida",
+     "bits": 424.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas profundi",
+     "bits": 422.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas putida",
+     "bits": 425.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas quercus",
+     "bits": 403.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas reidholzensis",
+     "bits": 421.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas rhizoryzae",
+     "bits": 392.7,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas rhizosphaerae",
+     "bits": 445.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas saliphila",
+     "bits": 423.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas saudimassiliensis",
+     "bits": 418.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas saudiphocaensis",
+     "bits": 385.4,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas shirazensis",
+     "bits": 424.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas songnenensis",
+     "bits": 405.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. 02C 26",
+     "bits": 426.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. 10B238",
+     "bits": 412.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. 9Ag",
+     "bits": 414.5,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. AG1028",
+     "bits": 441.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. Bi70",
+     "bits": 450.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 13602",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 13710",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 13719",
+     "bits": 446.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 13727",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 8758",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CFBP 8771",
+     "bits": 445.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. CNPSo 3701",
+     "bits": 445.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. Choline-3u-10",
+     "bits": 413.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. DC3200b2",
+     "bits": 415.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. E102",
+     "bits": 447.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. EpS/L25",
+     "bits": 396.7,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. G34",
+     "bits": 450.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. K35",
+     "bits": 409.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. KNUC1026",
+     "bits": 435.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. Leaf127",
+     "bits": 453.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. Leaf129",
+     "bits": 441.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. MGal98",
+     "bits": 450.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. MM211",
+     "bits": 441.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. MM227",
+     "bits": 445.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. OIL-1",
+     "bits": 421.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PA1(2017)",
+     "bits": 448.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PA15(2017)",
+     "bits": 446.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PA27(2017)",
+     "bits": 448.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PDM11",
+     "bits": 443.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PDM12",
+     "bits": 450.7,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PGPPP4",
+     "bits": 389.9,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PS01301",
+     "bits": 441.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. PvP001",
+     "bits": 441.6,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. RIT-PI-S",
+     "bits": 397.5,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. RIT-PI-a",
+     "bits": 441.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. S36",
+     "bits": 393.9,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. SCT",
+     "bits": 403.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. Snoq117.2",
+     "bits": 390.9,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. TTU2014-105ASC",
+     "bits": 402.4,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. URMO17WK12:I11",
+     "bits": 404.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas sp. sia0905",
+     "bits": 439.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas syringae",
+     "bits": 449.8,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas syringae group genomosp. 3",
+     "bits": 446.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas typographi",
+     "bits": 453.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas urmiensis",
+     "bits": 430.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudomonas viridiflava",
+     "bits": 445.2,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Pseudoxanthomonas composti",
+     "bits": 360.1,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Rosenbergiella australiborealis",
+     "bits": 437.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rosenbergiella collisarenosi",
+     "bits": 439.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rosenbergiella epipactidis",
+     "bits": 446.6,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rosenbergiella gaditana",
+     "bits": 441.5,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rosenbergiella metrosideri",
+     "bits": 443.4,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rosenbergiella nectarea",
+     "bits": 440.8,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Rouxiella chamberiensis",
+     "bits": 480.6,
+     "status": "P",
+     "family": "Yersiniaceae"
+    },
+    {
+     "species": "Rouxiella sp. T17",
+     "bits": 477.8,
+     "status": "P",
+     "family": "Yersiniaceae"
+    },
+    {
+     "species": "Salinicola aestuarinus",
+     "bits": 461.7,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Salinicola avicenniae",
+     "bits": 408.7,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Salinicola halophilus",
+     "bits": 466.3,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Salinicola rhizosphaerae",
+     "bits": 454.7,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Salinicola salarius",
+     "bits": 472.8,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Salinicola sp. MIT1003",
+     "bits": 473.3,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Stenotrophomonas lacuserhaii",
+     "bits": 386.6,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Stenotrophomonas sp. Betaine-02u-21",
+     "bits": 391.1,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Stenotrophomonas sp. Betaine-02u-23",
+     "bits": 391.1,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Stenotrophomonas sp. Bg11-02",
+     "bits": 391.1,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "Stutzerimonas chloritidismutans",
+     "bits": 409.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas decontaminans",
+     "bits": 404.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas frequens",
+     "bits": 392.2,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas kunmingensis",
+     "bits": 409.4,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas marianensis",
+     "bits": 416.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas nosocomialis",
+     "bits": 399.6,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas stutzeri",
+     "bits": 399.0,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas tarimensis",
+     "bits": 392.3,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas tianxiuensis",
+     "bits": 410.0,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas urumqiensis",
+     "bits": 377.6,
+     "status": "PD",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas xanthomarina",
+     "bits": 409.1,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Stutzerimonas zhaodongensis",
+     "bits": 416.3,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "Superficieibacter electus",
+     "bits": 466.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Superficieibacter sp. 1612_C1",
+     "bits": 467.5,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Superficieibacter sp. BNK-5",
+     "bits": 467.9,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Superficieibacter sp. HKU1",
+     "bits": 466.0,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Tatumella sp. OPLPL6",
+     "bits": 446.2,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "Type-D symbiont",
+     "bits": 477.7,
+     "status": "P",
+     "family": "Enterobacteriaceae"
+    },
+    {
+     "species": "Vreelandella aquamarina",
+     "bits": 459.1,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella halophytica",
+     "bits": 446.2,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella malpeensis",
+     "bits": 439.0,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella mediterranea",
+     "bits": 446.3,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella nanhaiensis",
+     "bits": 475.3,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella populi",
+     "bits": 477.3,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella songnenensis",
+     "bits": 472.1,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella sulfidaeris",
+     "bits": 456.4,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Vreelandella xerophytica",
+     "bits": 451.9,
+     "status": "P",
+     "family": "Halomonadaceae"
+    },
+    {
+     "species": "Xanthomonas citri",
+     "bits": 394.8,
+     "status": "PD",
+     "family": "Lysobacteraceae"
+    },
+    {
+     "species": "[Erwinia] mediterraneensis",
+     "bits": 475.0,
+     "status": "P",
+     "family": "Erwiniaceae"
+    },
+    {
+     "species": "[Pseudomonas] sp. BICA1-14",
+     "bits": 407.9,
+     "status": "P",
+     "family": "Pseudomonadaceae"
+    },
+    {
+     "species": "bacteria symbiont BFo2 of Frankliniella occidentalis",
+     "bits": 446.6,
+     "status": "P",
+     "family": "未分類"
+    },
+    {
+     "species": "gamma proteobacterium",
+     "bits": 478.1,
+     "status": "P",
+     "family": "未分類"
+    },
+    {
+     "species": "Ramlibacter tataouinensis TTB310",
+     "bits": 353.8,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia niastensis DSM 21313",
+     "bits": 376.6,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Janthinobacterium psychrotolerans",
+     "bits": 348.4,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Pseudoduganella armeniaca",
+     "bits": 369.9,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia oculi",
+     "bits": 368.2,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Pseudoduganella plicata",
+     "bits": 379.4,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia arenae",
+     "bits": 367.3,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia forsythiae",
+     "bits": 375.7,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Verticiella alkaliphila",
+     "bits": 345.3,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Telluria beijingensis",
+     "bits": 375.0,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Azohydromonas lata",
+     "bits": 333.3,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Duganella zoogloeoides",
+     "bits": 371.6,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia phyllosphaerae",
+     "bits": 362.2,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia consociata",
+     "bits": 369.8,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    },
+    {
+     "species": "Massilia jejuensis",
+     "bits": 374.8,
+     "status": "PD",
+     "family": "Oxalobacteraceae"
+    }
+   ]
+  },
+  "crtB": {
+   "n_in_band": 0,
+   "status_counts": {},
+   "rows": []
+  },
+  "crtI": {
+   "n_in_band": 0,
+   "status_counts": {},
+   "rows": []
+  },
+  "crtY": {
+   "n_in_band": 0,
+   "status_counts": {},
+   "rows": []
+  },
+  "crtZ": {
+   "n_in_band": 0,
+   "status_counts": {},
+   "rows": []
+  }
+ },
+ "gene_score_distribution_main": {
+  "crtE": {
+   "n": 407,
+   "min": 167.6,
+   "p5": 375.0,
+   "median": 449.5,
+   "max": 491.7,
+   "n_below_threshold": 64
+  },
+  "crtB": {
+   "n": 395,
+   "min": 14.4,
+   "p5": 494.1,
+   "median": 535.1,
+   "max": 566.2,
+   "n_below_threshold": 2
+  },
+  "crtI": {
+   "n": 407,
+   "min": 13.9,
+   "p5": 946.0,
+   "median": 1001.8,
+   "max": 1032.0,
+   "n_below_threshold": 2
+  },
+  "crtY": {
+   "n": 406,
+   "min": 13.5,
+   "p5": 590.0,
+   "median": 653.35,
+   "max": 685.1,
+   "n_below_threshold": 4
+  },
+  "crtZ": {
+   "n": 405,
+   "min": 9.6,
+   "p5": 294.1,
+   "median": 321.0,
+   "max": 342.6,
+   "n_below_threshold": 5
+  }
+ },
+ "family_status_main": {
+  "crtE": {
+   "Yersiniaceae": {
+    "n": 7,
+    "P": 7
+   },
+   "Enterobacteriaceae": {
+    "n": 51,
+    "P": 46,
+    "A": 4,
+    "PD": 1
+   },
+   "未分類": {
+    "n": 3,
+    "PD": 1,
+    "P": 2
+   },
+   "Pleomorphomonadaceae": {
+    "n": 1,
+    "PD": 1
+   },
+   "Erwiniaceae": {
+    "n": 160,
+    "P": 158,
+    "PD": 1,
+    "A": 1
+   },
+   "Pseudomonadaceae": {
+    "n": 126,
+    "PD": 22,
+    "P": 101,
+    "A": 3
+   },
+   "Lysobacteraceae": {
+    "n": 10,
+    "P": 2,
+    "PD": 8
+   },
+   "Oxalobacteraceae": {
+    "n": 16,
+    "PD": 16
+   },
+   "Alteromonadaceae": {
+    "n": 1,
+    "PD": 1
+   },
+   "Halomonadaceae": {
+    "n": 40,
+    "PD": 13,
+    "P": 27
+   }
+  },
+  "crtB": {
+   "Yersiniaceae": {
+    "n": 7,
+    "P": 7
+   },
+   "Enterobacteriaceae": {
+    "n": 51,
+    "P": 47,
+    "A": 4
+   },
+   "未分類": {
+    "n": 3,
+    "D": 1,
+    "P": 2
+   },
+   "Pleomorphomonadaceae": {
+    "n": 1,
+    "PD": 1
+   },
+   "Erwiniaceae": {
+    "n": 160,
+    "P": 158,
+    "A": 1,
+    "PD": 1
+   },
+   "Pseudomonadaceae": {
+    "n": 126,
+    "PD": 13,
+    "P": 98,
+    "D": 12,
+    "A": 3
+   },
+   "Lysobacteraceae": {
+    "n": 10,
+    "P": 3,
+    "PD": 7
+   },
+   "Oxalobacteraceae": {
+    "n": 16,
+    "PD": 5,
+    "P": 11
+   },
+   "Alteromonadaceae": {
+    "n": 1,
+    "PD": 1
+   },
+   "Halomonadaceae": {
+    "n": 40,
+    "P": 39,
+    "PD": 1
+   }
+  },
+  "crtI": {
+   "Yersiniaceae": {
+    "n": 7,
+    "P": 7
+   },
+   "Enterobacteriaceae": {
+    "n": 51,
+    "P": 47,
+    "A": 4
+   },
+   "未分類": {
+    "n": 3,
+    "P": 3
+   },
+   "Pleomorphomonadaceae": {
+    "n": 1,
+    "PD": 1
+   },
+   "Erwiniaceae": {
+    "n": 160,
+    "P": 155,
+    "D": 2,
+    "A": 1,
+    "PD": 2
+   },
+   "Pseudomonadaceae": {
+    "n": 126,
+    "PD": 12,
+    "P": 111,
+    "A": 3
+   },
+   "Lysobacteraceae": {
+    "n": 10,
+    "P": 10
+   },
+   "Oxalobacteraceae": {
+    "n": 16,
+    "P": 13,
+    "PD": 3
+   },
+   "Alteromonadaceae": {
+    "n": 1,
+    "P": 1
+   },
+   "Halomonadaceae": {
+    "n": 40,
+    "P": 39,
+    "PD": 1
+   }
+  },
+  "crtY": {
+   "Yersiniaceae": {
+    "n": 7,
+    "P": 6,
+    "D": 1
+   },
+   "Enterobacteriaceae": {
+    "n": 51,
+    "P": 47,
+    "A": 4
+   },
+   "未分類": {
+    "n": 3,
+    "P": 3
+   },
+   "Pleomorphomonadaceae": {
+    "n": 1,
+    "P": 1
+   },
+   "Erwiniaceae": {
+    "n": 160,
+    "P": 157,
+    "D": 2,
+    "A": 1
+   },
+   "Pseudomonadaceae": {
+    "n": 126,
+    "P": 123,
+    "A": 3
+   },
+   "Lysobacteraceae": {
+    "n": 10,
+    "P": 10
+   },
+   "Oxalobacteraceae": {
+    "n": 16,
+    "P": 16
+   },
+   "Alteromonadaceae": {
+    "n": 1,
+    "P": 1
+   },
+   "Halomonadaceae": {
+    "n": 40,
+    "P": 38,
+    "PD": 1,
+    "D": 1
+   }
+  },
+  "crtZ": {
+   "Yersiniaceae": {
+    "n": 7,
+    "P": 6,
+    "D": 1
+   },
+   "Enterobacteriaceae": {
+    "n": 51,
+    "P": 47,
+    "A": 4
+   },
+   "未分類": {
+    "n": 3,
+    "P": 3
+   },
+   "Pleomorphomonadaceae": {
+    "n": 1,
+    "P": 1
+   },
+   "Erwiniaceae": {
+    "n": 160,
+    "P": 158,
+    "A": 1,
+    "Dfrag": 1
+   },
+   "Pseudomonadaceae": {
+    "n": 126,
+    "P": 120,
+    "A": 3,
+    "D": 3
+   },
+   "Lysobacteraceae": {
+    "n": 10,
+    "P": 10
+   },
+   "Oxalobacteraceae": {
+    "n": 16,
+    "P": 14,
+    "D": 2
+   },
+   "Alteromonadaceae": {
+    "n": 1,
+    "P": 1
+   },
+   "Halomonadaceae": {
+    "n": 40,
+    "P": 40
+   }
+  }
+ },
+ "alpha_crtx_by_genus": {
+  "Algimonas": {
+   "n": 3,
+   "max": 230.4,
+   "median": 228.6
+  },
+  "Aurantimonas": {
+   "n": 3,
+   "max": 432.8,
+   "median": 432.4
+  },
+  "Aureimonas": {
+   "n": 11,
+   "max": 466.6,
+   "median": 392.9
+  },
+  "Devosia": {
+   "n": 3,
+   "max": 407.1,
+   "median": 375.8
+  },
+  "Falsirhodobacter": {
+   "n": 5,
+   "max": 345.8,
+   "median": 335.5
+  },
+  "Fulvimarina": {
+   "n": 5,
+   "max": 406.1,
+   "median": 388.7
+  },
+  "Halodurantibacterium": {
+   "n": 3,
+   "max": 385.0,
+   "median": 328.5
+  },
+  "Jiella": {
+   "n": 9,
+   "max": 440.5,
+   "median": 418.4
+  },
+  "Lichenibacterium": {
+   "n": 3,
+   "max": 423.1,
+   "median": 412.3
+  },
+  "Paracoccus": {
+   "n": 30,
+   "max": 338.6,
+   "median": 305.45
+  },
+  "Roseixanthobacter": {
+   "n": 5,
+   "max": 433.4,
+   "median": 431.4
+  },
+  "Sphingomonas": {
+   "n": 32,
+   "max": 391.0,
+   "median": 317.15
+  },
+  "Tianweitania": {
+   "n": 3,
+   "max": 451.1,
+   "median": 450.6
+  },
+  "Xanthobacter": {
+   "n": 17,
+   "max": 399.6,
+   "median": 395.0
+  }
+ },
+ "seed_composition": {
+  "crtX": {
+   "n": 111,
+   "note": "screen1 hmm_seed.faa (UniRef50/注釈ベース)"
+  },
+  "crtE": {
+   "n": 130,
+   "mapped_to_ledger": 130,
+   "families": {
+    "Erwiniaceae": 52,
+    "Pseudomonadaceae": 43,
+    "Enterobacteriaceae": 19,
+    "Lysobacteraceae": 5,
+    "Halomonadaceae": 5,
+    "Yersiniaceae": 4,
+    "未分類": 2
+   },
+   "verified_subset_n": 130,
+   "aln_not_in_verified": 0
+  },
+  "crtB": {
+   "n": 181,
+   "mapped_to_ledger": 181,
+   "families": {
+    "Erwiniaceae": 79,
+    "Pseudomonadaceae": 53,
+    "Enterobacteriaceae": 20,
+    "Halomonadaceae": 14,
+    "Lysobacteraceae": 8,
+    "Yersiniaceae": 6,
+    "未分類": 1
+   },
+   "verified_subset_n": 32,
+   "aln_not_in_verified": 149
+  },
+  "crtI": {
+   "n": 189,
+   "mapped_to_ledger": 189,
+   "families": {
+    "Erwiniaceae": 79,
+    "Pseudomonadaceae": 58,
+    "Enterobacteriaceae": 21,
+    "Halomonadaceae": 15,
+    "Lysobacteraceae": 8,
+    "Yersiniaceae": 6,
+    "未分類": 2
+   },
+   "verified_subset_n": 179,
+   "aln_not_in_verified": 10
+  },
+  "crtY": {
+   "n": 189,
+   "mapped_to_ledger": 189,
+   "families": {
+    "Erwiniaceae": 79,
+    "Pseudomonadaceae": 56,
+    "Enterobacteriaceae": 24,
+    "Halomonadaceae": 15,
+    "Lysobacteraceae": 8,
+    "Yersiniaceae": 5,
+    "未分類": 2
+   },
+   "verified_subset_n": 189,
+   "aln_not_in_verified": 0
+  },
+  "crtZ": {
+   "n": 111,
+   "mapped_to_ledger": 111,
+   "families": {
+    "Erwiniaceae": 55,
+    "Pseudomonadaceae": 28,
+    "Enterobacteriaceae": 12,
+    "Lysobacteraceae": 7,
+    "Halomonadaceae": 5,
+    "未分類": 2,
+    "Yersiniaceae": 2
+   }
+  }
+ }
+}

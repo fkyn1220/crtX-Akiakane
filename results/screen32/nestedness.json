@@ -1,0 +1,1800 @@
+[
+ {
+  "accession": "ALB64063.1",
+  "species": "Cronobacter condimenti",
+  "genus": "Cronobacter",
+  "family": "Enterobacteriaceae",
+  "pendant_branch": 0.049,
+  "nearest10": [
+   {
+    "acc": "ALB69421.1",
+    "species": "Cronobacter muytjensii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.088
+   },
+   {
+    "acc": "ALB68152.1",
+    "species": "Cronobacter dublinensis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.115
+   },
+   {
+    "acc": "STD15021.1",
+    "species": "Cronobacter universalis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.147
+   },
+   {
+    "acc": "ALX77279.1",
+    "species": "Cronobacter malonaticus",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.165
+   },
+   {
+    "acc": "PQX74685.1",
+    "species": "Cronobacter sakazakii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "部分クラスター型",
+    "dist": 0.182
+   },
+   {
+    "acc": "CBA33697.1",
+    "species": "Cronobacter turicensis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.202
+   },
+   {
+    "acc": "A0ABV4ACG3",
+    "species": "Pseudenterobacter timonensis",
+    "genus": "Pseudenterobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.542
+   },
+   {
+    "acc": "VYT80889.1",
+    "species": "Phytobacter massiliensis",
+    "genus": "Phytobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.562
+   },
+   {
+    "acc": "AUY40247.1",
+    "species": "Leclercia sp. LSNIH3",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.569
+   },
+   {
+    "acc": "POW71511.1",
+    "species": "Leclercia sp. LSNIH4",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.569
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 391,
+   "types": {
+    "Akiakane型（crtZ分離）": 16,
+    "完全クラスター型": 341,
+    "部分クラスター型": 4,
+    "ほぼ完全クラスター型": 13,
+    "crtX単独型": 16,
+    "判定不能": 1
+   },
+   "genera": {
+    "Cronobacter": 7,
+    "Enterobacter": 8,
+    "Erwinia": 15,
+    "Pantoea": 128,
+    "未分類": 6,
+    "Rouxiella": 2,
+    "Chthonobacter": 1,
+    "Phytohalomonas": 1,
+    "Escherichia": 1,
+    "Pseudescherichia": 2,
+    "Franconibacter": 3,
+    "Azotobacter": 2,
+    "Azorhizophilus": 1,
+    "Stutzerimonas": 13,
+    "Pseudomonas": 99,
+    "Halopseudomonas": 2,
+    "Hydrocarboniclastica": 1,
+    "Phytopseudomonas": 6,
+    "Coralloluteibacterium": 1,
+    "Luteimonas": 1,
+    "Xanthomonas": 1,
+    "Stenotrophomonas": 5,
+    "Pseudoxanthomonas": 1,
+    "Billgrantia": 4,
+    "Halomonas": 13,
+    "Litchfieldella": 1,
+    "Modicisalibacter": 2,
+    "Vreelandella": 11,
+    "Pistricoccus": 1,
+    "Salinicola": 7,
+    "Duffyella": 1,
+    "Chimaeribacter": 3,
+    "Nissabacter": 2,
+    "Leclercia": 14,
+    "Kosakonia": 4,
+    "Superficieibacter": 4,
+    "Klebsiella": 1,
+    "Rosenbergiella": 6,
+    "Tatumella": 1,
+    "Phytobacter": 1,
+    "Mixta": 7,
+    "Pseudenterobacter": 1
+   },
+   "families": {
+    "Enterobacteriaceae": 47,
+    "Erwiniaceae": 158,
+    "未分類": 3,
+    "Yersiniaceae": 7,
+    "Pleomorphomonadaceae": 1,
+    "Halomonadaceae": 40,
+    "Pseudomonadaceae": 124,
+    "Alteromonadaceae": 1,
+    "Lysobacteraceae": 10
+   }
+  }
+ },
+ {
+  "accession": "ALB68152.1",
+  "species": "Cronobacter dublinensis",
+  "genus": "Cronobacter",
+  "family": "Enterobacteriaceae",
+  "pendant_branch": 0.027,
+  "nearest10": [
+   {
+    "acc": "ALB69421.1",
+    "species": "Cronobacter muytjensii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.027
+   },
+   {
+    "acc": "ALB64063.1",
+    "species": "Cronobacter condimenti",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.115
+   },
+   {
+    "acc": "STD15021.1",
+    "species": "Cronobacter universalis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.163
+   },
+   {
+    "acc": "ALX77279.1",
+    "species": "Cronobacter malonaticus",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.181
+   },
+   {
+    "acc": "PQX74685.1",
+    "species": "Cronobacter sakazakii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "部分クラスター型",
+    "dist": 0.197
+   },
+   {
+    "acc": "CBA33697.1",
+    "species": "Cronobacter turicensis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.218
+   },
+   {
+    "acc": "A0ABV4ACG3",
+    "species": "Pseudenterobacter timonensis",
+    "genus": "Pseudenterobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.517
+   },
+   {
+    "acc": "VYT80889.1",
+    "species": "Phytobacter massiliensis",
+    "genus": "Phytobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.538
+   },
+   {
+    "acc": "AUY40247.1",
+    "species": "Leclercia sp. LSNIH3",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.545
+   },
+   {
+    "acc": "POW71511.1",
+    "species": "Leclercia sp. LSNIH4",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.545
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 386,
+   "types": {
+    "Akiakane型（crtZ分離）": 14,
+    "完全クラスター型": 339,
+    "部分クラスター型": 3,
+    "ほぼ完全クラスター型": 13,
+    "crtX単独型": 16,
+    "判定不能": 1
+   },
+   "genera": {
+    "Cronobacter": 2,
+    "Enterobacter": 8,
+    "Erwinia": 15,
+    "Pantoea": 128,
+    "未分類": 6,
+    "Rouxiella": 2,
+    "Chthonobacter": 1,
+    "Phytohalomonas": 1,
+    "Escherichia": 1,
+    "Pseudescherichia": 2,
+    "Franconibacter": 3,
+    "Azotobacter": 2,
+    "Azorhizophilus": 1,
+    "Stutzerimonas": 13,
+    "Pseudomonas": 99,
+    "Halopseudomonas": 2,
+    "Hydrocarboniclastica": 1,
+    "Phytopseudomonas": 6,
+    "Coralloluteibacterium": 1,
+    "Luteimonas": 1,
+    "Xanthomonas": 1,
+    "Stenotrophomonas": 5,
+    "Pseudoxanthomonas": 1,
+    "Billgrantia": 4,
+    "Halomonas": 13,
+    "Litchfieldella": 1,
+    "Modicisalibacter": 2,
+    "Vreelandella": 11,
+    "Pistricoccus": 1,
+    "Salinicola": 7,
+    "Duffyella": 1,
+    "Chimaeribacter": 3,
+    "Nissabacter": 2,
+    "Leclercia": 14,
+    "Kosakonia": 4,
+    "Superficieibacter": 4,
+    "Klebsiella": 1,
+    "Rosenbergiella": 6,
+    "Tatumella": 1,
+    "Phytobacter": 1,
+    "Mixta": 7,
+    "Pseudenterobacter": 1
+   },
+   "families": {
+    "Enterobacteriaceae": 42,
+    "Erwiniaceae": 158,
+    "未分類": 3,
+    "Yersiniaceae": 7,
+    "Pleomorphomonadaceae": 1,
+    "Halomonadaceae": 40,
+    "Pseudomonadaceae": 124,
+    "Alteromonadaceae": 1,
+    "Lysobacteraceae": 10
+   }
+  }
+ },
+ {
+  "accession": "CBA33697.1",
+  "species": "Cronobacter turicensis",
+  "genus": "Cronobacter",
+  "family": "Enterobacteriaceae",
+  "pendant_branch": 0.037,
+  "nearest10": [
+   {
+    "acc": "ALX77279.1",
+    "species": "Cronobacter malonaticus",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.037
+   },
+   {
+    "acc": "PQX74685.1",
+    "species": "Cronobacter sakazakii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "部分クラスター型",
+    "dist": 0.054
+   },
+   {
+    "acc": "STD15021.1",
+    "species": "Cronobacter universalis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.054
+   },
+   {
+    "acc": "ALB69421.1",
+    "species": "Cronobacter muytjensii",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.191
+   },
+   {
+    "acc": "ALB64063.1",
+    "species": "Cronobacter condimenti",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.202
+   },
+   {
+    "acc": "ALB68152.1",
+    "species": "Cronobacter dublinensis",
+    "genus": "Cronobacter",
+    "family": "Enterobacteriaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.218
+   },
+   {
+    "acc": "A0ABV4ACG3",
+    "species": "Pseudenterobacter timonensis",
+    "genus": "Pseudenterobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.645
+   },
+   {
+    "acc": "VYT80889.1",
+    "species": "Phytobacter massiliensis",
+    "genus": "Phytobacter",
+    "family": "Enterobacteriaceae",
+    "type": "完全クラスター型",
+    "dist": 0.665
+   },
+   {
+    "acc": "AUY40247.1",
+    "species": "Leclercia sp. LSNIH3",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.672
+   },
+   {
+    "acc": "POW71511.1",
+    "species": "Leclercia sp. LSNIH4",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.672
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 391,
+   "types": {
+    "Akiakane型（crtZ分離）": 16,
+    "完全クラスター型": 341,
+    "部分クラスター型": 4,
+    "ほぼ完全クラスター型": 13,
+    "crtX単独型": 16,
+    "判定不能": 1
+   },
+   "genera": {
+    "Cronobacter": 7,
+    "Enterobacter": 8,
+    "Erwinia": 15,
+    "Pantoea": 128,
+    "未分類": 6,
+    "Rouxiella": 2,
+    "Chthonobacter": 1,
+    "Phytohalomonas": 1,
+    "Escherichia": 1,
+    "Pseudescherichia": 2,
+    "Franconibacter": 3,
+    "Azotobacter": 2,
+    "Azorhizophilus": 1,
+    "Stutzerimonas": 13,
+    "Pseudomonas": 99,
+    "Halopseudomonas": 2,
+    "Hydrocarboniclastica": 1,
+    "Phytopseudomonas": 6,
+    "Coralloluteibacterium": 1,
+    "Luteimonas": 1,
+    "Xanthomonas": 1,
+    "Stenotrophomonas": 5,
+    "Pseudoxanthomonas": 1,
+    "Billgrantia": 4,
+    "Halomonas": 13,
+    "Litchfieldella": 1,
+    "Modicisalibacter": 2,
+    "Vreelandella": 11,
+    "Pistricoccus": 1,
+    "Salinicola": 7,
+    "Duffyella": 1,
+    "Chimaeribacter": 3,
+    "Nissabacter": 2,
+    "Leclercia": 14,
+    "Kosakonia": 4,
+    "Superficieibacter": 4,
+    "Klebsiella": 1,
+    "Rosenbergiella": 6,
+    "Tatumella": 1,
+    "Phytobacter": 1,
+    "Mixta": 7,
+    "Pseudenterobacter": 1
+   },
+   "families": {
+    "Enterobacteriaceae": 47,
+    "Erwiniaceae": 158,
+    "未分類": 3,
+    "Yersiniaceae": 7,
+    "Pleomorphomonadaceae": 1,
+    "Halomonadaceae": 40,
+    "Pseudomonadaceae": 124,
+    "Alteromonadaceae": 1,
+    "Lysobacteraceae": 10
+   }
+  }
+ },
+ {
+  "accession": "AAA21261.1",
+  "species": "Pantoea agglomerans",
+  "genus": "Pantoea",
+  "family": "Erwiniaceae",
+  "pendant_branch": 0.009,
+  "nearest10": [
+   {
+    "acc": "A0ABT9T8V1",
+    "species": "[Curtobacterium] plantarum",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "UPI001AA818F9",
+    "species": "Pantoea sp. 1B4",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "UPI001CBCC99A",
+    "species": "Pantoea sp. OVA07A",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "UPI00221E5079",
+    "species": "Pantoea sp. JV6",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "UPI0022208E78",
+    "species": "Pantoea sp. RG18",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "UPI002FFF3558",
+    "species": "Pantoea sp. Haah2121",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.009
+   },
+   {
+    "acc": "KOA70011.1",
+    "species": "Pantoea sp. CFSAN033090",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.019
+   },
+   {
+    "acc": "UPI00117D0A5A",
+    "species": "Pantoea sp. paga",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.028
+   },
+   {
+    "acc": "UPI003EB9BDC3",
+    "species": "Pantoea sp. Lu_F5_004",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.028
+   },
+   {
+    "acc": "WP_115758208.1",
+    "species": "Pantoea pleuroti",
+    "genus": "Pantoea",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.028
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 7,
+   "types": {
+    "Akiakane型（crtZ分離）": 1,
+    "完全クラスター型": 5,
+    "ほぼ完全クラスター型": 1
+   },
+   "genera": {
+    "Pantoea": 7
+   },
+   "families": {
+    "Erwiniaceae": 7
+   }
+  }
+ },
+ {
+  "accession": "A0ABS5JEK7",
+  "species": "Nissabacter archeti",
+  "genus": "Nissabacter",
+  "family": "Yersiniaceae",
+  "pendant_branch": 0.0,
+  "nearest10": [
+   {
+    "acc": "PLR54309.1",
+    "species": "Chimaeribacter arupi",
+    "genus": "Chimaeribacter",
+    "family": "Yersiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.018
+   },
+   {
+    "acc": "PLR39353.1",
+    "species": "Chimaeribacter coloradensis",
+    "genus": "Chimaeribacter",
+    "family": "Yersiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.058
+   },
+   {
+    "acc": "PLR38752.1",
+    "species": "Chimaeribacter californicus",
+    "genus": "Chimaeribacter",
+    "family": "Yersiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.096
+   },
+   {
+    "acc": "UCB32635.1",
+    "species": "Duffyella gerundensis",
+    "genus": "Duffyella",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.546
+   },
+   {
+    "acc": "QCR35664.1",
+    "species": "Nissabacter sp. SGAir0207",
+    "genus": "Nissabacter",
+    "family": "Yersiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.556
+   },
+   {
+    "acc": "AUY40247.1",
+    "species": "Leclercia sp. LSNIH3",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.642
+   },
+   {
+    "acc": "POW71511.1",
+    "species": "Leclercia sp. LSNIH4",
+    "genus": "Leclercia",
+    "family": "Enterobacteriaceae",
+    "type": "crtX単独型",
+    "dist": 0.642
+   },
+   {
+    "acc": "A0ABW7CHT4",
+    "species": "Erwinia plantamica",
+    "genus": "Erwinia",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.676
+   },
+   {
+    "acc": "UPI00264D58C2",
+    "species": "Erwinia wuhanensis",
+    "genus": "Erwinia",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.676
+   },
+   {
+    "acc": "A0ABV4E3D1",
+    "species": "Erwinia aeris",
+    "genus": "Erwinia",
+    "family": "Erwiniaceae",
+    "type": "完全クラスター型",
+    "dist": 0.684
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 6,
+   "types": {
+    "完全クラスター型": 5,
+    "Akiakane型（crtZ分離）": 1
+   },
+   "genera": {
+    "Duffyella": 1,
+    "Chimaeribacter": 3,
+    "Nissabacter": 2
+   },
+   "families": {
+    "Erwiniaceae": 1,
+    "Yersiniaceae": 5
+   }
+  }
+ },
+ {
+  "accession": "AMA45862.1",
+  "species": "Pseudomonas alabamensis",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.295,
+  "nearest10": [
+   {
+    "acc": "SYX90666.1",
+    "species": "Pseudomonas reidholzensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.568
+   },
+   {
+    "acc": "AIR90893.1",
+    "species": "Pseudomonas cremoricolorata",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "部分クラスター型",
+    "dist": 0.616
+   },
+   {
+    "acc": "POF89159.1",
+    "species": "Pseudomonas putida",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.621
+   },
+   {
+    "acc": "AUF96234.1",
+    "species": "Pseudomonas sp. 02C 26",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.638
+   },
+   {
+    "acc": "VVM79181.1",
+    "species": "Pseudomonas fluorescens",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.638
+   },
+   {
+    "acc": "WP_447734321.1",
+    "species": "Pseudomonas shirazensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.638
+   },
+   {
+    "acc": "WP_413047528.1",
+    "species": "Pseudomonas phoenicis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.642
+   },
+   {
+    "acc": "WP_181107112.1",
+    "species": "Pseudomonas plecoglossicida",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.646
+   },
+   {
+    "acc": "WP_304485336.1",
+    "species": "Pseudomonas boreofloridensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.67
+   },
+   {
+    "acc": "WP_322463695.1",
+    "species": "Pseudomonas gebzensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.686
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 13,
+   "types": {
+    "Akiakane型（crtZ分離）": 3,
+    "完全クラスター型": 7,
+    "ほぼ完全クラスター型": 3
+   },
+   "genera": {
+    "Pseudomonas": 13
+   },
+   "families": {
+    "Pseudomonadaceae": 13
+   }
+  }
+ },
+ {
+  "accession": "ONH52343.1",
+  "species": "Pseudomonas cedrina",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.056,
+  "nearest10": [
+   {
+    "acc": "WP_169375018.1",
+    "species": "Pseudomonas azadiae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.111
+   },
+   {
+    "acc": "WP_110951263.1",
+    "species": "Pseudomonas bohemica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.381
+   },
+   {
+    "acc": "KFE56476.1",
+    "species": "Pseudomonas syringae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.405
+   },
+   {
+    "acc": "YAF60419.1",
+    "species": "Pseudomonas sp. E102",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.515
+   },
+   {
+    "acc": "WP_420763614.1",
+    "species": "Pseudomonas algeriensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.515
+   },
+   {
+    "acc": "WP_243247522.1",
+    "species": "Pseudomonas maioricensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.531
+   },
+   {
+    "acc": "A0ABR9A4H9",
+    "species": "Pseudomonas lutea",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.613
+   },
+   {
+    "acc": "OCX24847.1",
+    "species": "Pseudomonas graminis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.614
+   },
+   {
+    "acc": "WP_237253163.1",
+    "species": "Pseudomonas petrae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.705
+   },
+   {
+    "acc": "WP_231654335.1",
+    "species": "Pseudomonas californiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.711
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 7,
+   "types": {
+    "Akiakane型（crtZ分離）": 2,
+    "完全クラスター型": 5
+   },
+   "genera": {
+    "Pseudomonas": 7
+   },
+   "families": {
+    "Pseudomonadaceae": 7
+   }
+  }
+ },
+ {
+  "accession": "OCX24847.1",
+  "species": "Pseudomonas graminis",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.005,
+  "nearest10": [
+   {
+    "acc": "WP_237253163.1",
+    "species": "Pseudomonas petrae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.102
+   },
+   {
+    "acc": "A0ABR9A4H9",
+    "species": "Pseudomonas lutea",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.138
+   },
+   {
+    "acc": "WP_110951263.1",
+    "species": "Pseudomonas bohemica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.448
+   },
+   {
+    "acc": "YAF60419.1",
+    "species": "Pseudomonas sp. E102",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.493
+   },
+   {
+    "acc": "WP_420763614.1",
+    "species": "Pseudomonas algeriensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.493
+   },
+   {
+    "acc": "WP_243247522.1",
+    "species": "Pseudomonas maioricensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.509
+   },
+   {
+    "acc": "WP_231654335.1",
+    "species": "Pseudomonas californiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.573
+   },
+   {
+    "acc": "ORC62104.1",
+    "species": "Pseudomonas floridensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.579
+   },
+   {
+    "acc": "WP_169375018.1",
+    "species": "Pseudomonas azadiae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.613
+   },
+   {
+    "acc": "ONH52343.1",
+    "species": "Pseudomonas cedrina",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.614
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 10,
+   "types": {
+    "Akiakane型（crtZ分離）": 3,
+    "完全クラスター型": 7
+   },
+   "genera": {
+    "Pseudomonas": 10
+   },
+   "families": {
+    "Pseudomonadaceae": 10
+   }
+  }
+ },
+ {
+  "accession": "POF89159.1",
+  "species": "Pseudomonas putida",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.0,
+  "nearest10": [
+   {
+    "acc": "AUF96234.1",
+    "species": "Pseudomonas sp. 02C 26",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.016
+   },
+   {
+    "acc": "VVM79181.1",
+    "species": "Pseudomonas fluorescens",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.016
+   },
+   {
+    "acc": "WP_447734321.1",
+    "species": "Pseudomonas shirazensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.016
+   },
+   {
+    "acc": "WP_181107112.1",
+    "species": "Pseudomonas plecoglossicida",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.025
+   },
+   {
+    "acc": "SYX90666.1",
+    "species": "Pseudomonas reidholzensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.38
+   },
+   {
+    "acc": "WP_304485336.1",
+    "species": "Pseudomonas boreofloridensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.482
+   },
+   {
+    "acc": "WP_186553249.1",
+    "species": "Pseudomonas urmiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.548
+   },
+   {
+    "acc": "AMA45862.1",
+    "species": "Pseudomonas alabamensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.621
+   },
+   {
+    "acc": "UPI001913F821",
+    "species": "Pseudomonas sp. S36",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.629
+   },
+   {
+    "acc": "AIR90893.1",
+    "species": "Pseudomonas cremoricolorata",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "部分クラスター型",
+    "dist": 0.647
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 8,
+   "types": {
+    "完全クラスター型": 4,
+    "ほぼ完全クラスター型": 2,
+    "Akiakane型（crtZ分離）": 2
+   },
+   "genera": {
+    "Pseudomonas": 8
+   },
+   "families": {
+    "Pseudomonadaceae": 8
+   }
+  }
+ },
+ {
+  "accession": "SYX90666.1",
+  "species": "Pseudomonas reidholzensis",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.049,
+  "nearest10": [
+   {
+    "acc": "WP_186553249.1",
+    "species": "Pseudomonas urmiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.267
+   },
+   {
+    "acc": "WP_304485336.1",
+    "species": "Pseudomonas boreofloridensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.36
+   },
+   {
+    "acc": "POF89159.1",
+    "species": "Pseudomonas putida",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.38
+   },
+   {
+    "acc": "AUF96234.1",
+    "species": "Pseudomonas sp. 02C 26",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.396
+   },
+   {
+    "acc": "VVM79181.1",
+    "species": "Pseudomonas fluorescens",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.396
+   },
+   {
+    "acc": "WP_447734321.1",
+    "species": "Pseudomonas shirazensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "ほぼ完全クラスター型",
+    "dist": 0.396
+   },
+   {
+    "acc": "WP_181107112.1",
+    "species": "Pseudomonas plecoglossicida",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.404
+   },
+   {
+    "acc": "AMA45862.1",
+    "species": "Pseudomonas alabamensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.568
+   },
+   {
+    "acc": "UPI001913F821",
+    "species": "Pseudomonas sp. S36",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.575
+   },
+   {
+    "acc": "AIR90893.1",
+    "species": "Pseudomonas cremoricolorata",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "部分クラスター型",
+    "dist": 0.594
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 8,
+   "types": {
+    "完全クラスター型": 4,
+    "ほぼ完全クラスター型": 2,
+    "Akiakane型（crtZ分離）": 2
+   },
+   "genera": {
+    "Pseudomonas": 8
+   },
+   "families": {
+    "Pseudomonadaceae": 8
+   }
+  }
+ },
+ {
+  "accession": "AIS18187.1",
+  "species": "Pseudomonas rhizosphaerae",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.013,
+  "nearest10": [
+   {
+    "acc": "CAI3788810.1",
+    "species": "Pseudomonas sp. MM227",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "A0A7X1KRW7",
+    "species": "Pseudomonas baltica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "UPI00178610C2",
+    "species": "Pseudomonas sp. CFBP 13727",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "UPI0017864471",
+    "species": "Pseudomonas sp. CFBP 13710",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "UPI0017866B6D",
+    "species": "Pseudomonas sp. CFBP 8771",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "UPI00177FDAF9",
+    "species": "Pseudomonas sp. CFBP 13602",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.05
+   },
+   {
+    "acc": "UPI003392E57E",
+    "species": "Pseudomonas sp. PvP001",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.054
+   },
+   {
+    "acc": "A0ABR9BXK6",
+    "species": "Pseudomonas coleopterorum",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.055
+   },
+   {
+    "acc": "KNC15972.1",
+    "species": "Pseudomonas sp. RIT-PI-a",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.055
+   },
+   {
+    "acc": "KQQ62835.1",
+    "species": "Pseudomonas sp. Leaf129",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.055
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 9,
+   "types": {
+    "完全クラスター型": 8,
+    "Akiakane型（crtZ分離）": 1
+   },
+   "genera": {
+    "Pseudomonas": 9
+   },
+   "families": {
+    "Pseudomonadaceae": 9
+   }
+  }
+ },
+ {
+  "accession": "BBA66854.1",
+  "species": "Pseudomonas sp.",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 2.354,
+  "nearest10": [
+   {
+    "acc": "UPI001F2C1AAE",
+    "species": "Pseudomonas sp. KNUC1026",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.683
+   },
+   {
+    "acc": "WP_458984085.1",
+    "species": "Pseudomonas cistanchae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.87
+   },
+   {
+    "acc": "A0ABV7LZZ0",
+    "species": "Modicisalibacter luteus",
+    "genus": "Modicisalibacter",
+    "family": "Halomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.938
+   },
+   {
+    "acc": "WP_147182764.1",
+    "species": "Pistricoccus aurantiacus",
+    "genus": "Pistricoccus",
+    "family": "Halomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.941
+   },
+   {
+    "acc": "TDX31689.1",
+    "species": "Modicisalibacter xianhensis",
+    "genus": "Modicisalibacter",
+    "family": "Halomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.943
+   },
+   {
+    "acc": "UPI001CC0A2A2",
+    "species": "Pseudomonas nanhaiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.948
+   },
+   {
+    "acc": "WP_120994739.1",
+    "species": "Stutzerimonas urumqiensis",
+    "genus": "Stutzerimonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.968
+   },
+   {
+    "acc": "KJS80883.1",
+    "species": "[Pseudomonas] sp. BICA1-14",
+    "genus": "Stutzerimonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.986
+   },
+   {
+    "acc": "WP_160418965.1",
+    "species": "Vreelandella zhuhanensis",
+    "genus": "Vreelandella",
+    "family": "Halomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.989
+   },
+   {
+    "acc": "WP_183325278.1",
+    "species": "Halomonas cerina",
+    "genus": "Halomonas",
+    "family": "Halomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 2.989
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 7,
+   "types": {
+    "完全クラスター型": 6,
+    "Akiakane型（crtZ分離）": 1
+   },
+   "genera": {
+    "Pseudomonas": 7
+   },
+   "families": {
+    "Pseudomonadaceae": 7
+   }
+  }
+ },
+ {
+  "accession": "KQQ62835.1",
+  "species": "Pseudomonas sp. Leaf129",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.0,
+  "nearest10": [
+   {
+    "acc": "A0ABR9BXK6",
+    "species": "Pseudomonas coleopterorum",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.0
+   },
+   {
+    "acc": "KNC15972.1",
+    "species": "Pseudomonas sp. RIT-PI-a",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.0
+   },
+   {
+    "acc": "UPI00249A0014",
+    "species": "Pseudomonas sp. PS01301",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.0
+   },
+   {
+    "acc": "UPI003392E57E",
+    "species": "Pseudomonas sp. PvP001",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.017
+   },
+   {
+    "acc": "AIS18187.1",
+    "species": "Pseudomonas rhizosphaerae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.055
+   },
+   {
+    "acc": "CAI3788810.1",
+    "species": "Pseudomonas sp. MM227",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "A0A7X1KRW7",
+    "species": "Pseudomonas baltica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI00178610C2",
+    "species": "Pseudomonas sp. CFBP 13727",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI0017864471",
+    "species": "Pseudomonas sp. CFBP 13710",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI0017866B6D",
+    "species": "Pseudomonas sp. CFBP 8771",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 13,
+   "types": {
+    "完全クラスター型": 10,
+    "Akiakane型（crtZ分離）": 3
+   },
+   "genera": {
+    "Pseudomonas": 13
+   },
+   "families": {
+    "Pseudomonadaceae": 13
+   }
+  }
+ },
+ {
+  "accession": "KNC15972.1",
+  "species": "Pseudomonas sp. RIT-PI-a",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": null,
+  "nearest10": [
+   {
+    "acc": "A0ABR9BXK6",
+    "species": "Pseudomonas coleopterorum",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.0
+   },
+   {
+    "acc": "UPI00249A0014",
+    "species": "Pseudomonas sp. PS01301",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.0
+   },
+   {
+    "acc": "KQQ62835.1",
+    "species": "Pseudomonas sp. Leaf129",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.0
+   },
+   {
+    "acc": "UPI003392E57E",
+    "species": "Pseudomonas sp. PvP001",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.017
+   },
+   {
+    "acc": "AIS18187.1",
+    "species": "Pseudomonas rhizosphaerae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.055
+   },
+   {
+    "acc": "CAI3788810.1",
+    "species": "Pseudomonas sp. MM227",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "A0A7X1KRW7",
+    "species": "Pseudomonas baltica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI00178610C2",
+    "species": "Pseudomonas sp. CFBP 13727",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI0017864471",
+    "species": "Pseudomonas sp. CFBP 13710",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   },
+   {
+    "acc": "UPI0017866B6D",
+    "species": "Pseudomonas sp. CFBP 8771",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.079
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 13,
+   "types": {
+    "完全クラスター型": 10,
+    "Akiakane型（crtZ分離）": 3
+   },
+   "genera": {
+    "Pseudomonas": 13
+   },
+   "families": {
+    "Pseudomonadaceae": 13
+   }
+  }
+ },
+ {
+  "accession": "KFE56476.1",
+  "species": "Pseudomonas syringae",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.203,
+  "nearest10": [
+   {
+    "acc": "WP_110951263.1",
+    "species": "Pseudomonas bohemica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.382
+   },
+   {
+    "acc": "WP_169375018.1",
+    "species": "Pseudomonas azadiae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.405
+   },
+   {
+    "acc": "ONH52343.1",
+    "species": "Pseudomonas cedrina",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.405
+   },
+   {
+    "acc": "YAF60419.1",
+    "species": "Pseudomonas sp. E102",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.516
+   },
+   {
+    "acc": "WP_420763614.1",
+    "species": "Pseudomonas algeriensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.517
+   },
+   {
+    "acc": "WP_243247522.1",
+    "species": "Pseudomonas maioricensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.532
+   },
+   {
+    "acc": "A0ABR9A4H9",
+    "species": "Pseudomonas lutea",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.614
+   },
+   {
+    "acc": "OCX24847.1",
+    "species": "Pseudomonas graminis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "Akiakane型（crtZ分離）",
+    "dist": 0.615
+   },
+   {
+    "acc": "WP_237253163.1",
+    "species": "Pseudomonas petrae",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.706
+   },
+   {
+    "acc": "WP_231654335.1",
+    "species": "Pseudomonas californiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.712
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 7,
+   "types": {
+    "Akiakane型（crtZ分離）": 2,
+    "完全クラスター型": 5
+   },
+   "genera": {
+    "Pseudomonas": 7
+   },
+   "families": {
+    "Pseudomonadaceae": 7
+   }
+  }
+ },
+ {
+  "accession": "KPB71265.1",
+  "species": "Pseudomonas syringae group genomosp. 3",
+  "genus": "Pseudomonas",
+  "family": "Pseudomonadaceae",
+  "pendant_branch": 0.0,
+  "nearest10": [
+   {
+    "acc": "WP_007253232.1",
+    "species": "Pseudomonas cannabina",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.0
+   },
+   {
+    "acc": "WP_231654335.1",
+    "species": "Pseudomonas californiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.36
+   },
+   {
+    "acc": "ORC62104.1",
+    "species": "Pseudomonas floridensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.413
+   },
+   {
+    "acc": "A0ABU7ND11",
+    "species": "Pseudomonas viridiflava",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.47
+   },
+   {
+    "acc": "KTC12227.1",
+    "species": "Pseudomonas marginalis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.478
+   },
+   {
+    "acc": "UPI00090EE798",
+    "species": "Pseudomonas asturiensis",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.481
+   },
+   {
+    "acc": "A0ABS4C3G0",
+    "species": "Pseudomonas alliivorans",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.508
+   },
+   {
+    "acc": "KQQ60042.1",
+    "species": "Pseudomonas sp. Leaf127",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.688
+   },
+   {
+    "acc": "WP_109513608.1",
+    "species": "Pseudomonas ovata",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.688
+   },
+   {
+    "acc": "WP_110951263.1",
+    "species": "Pseudomonas bohemica",
+    "genus": "Pseudomonas",
+    "family": "Pseudomonadaceae",
+    "type": "完全クラスター型",
+    "dist": 0.692
+   }
+  ],
+  "smallest_clade6": {
+   "n_tips": 8,
+   "types": {
+    "完全クラスター型": 7,
+    "Akiakane型（crtZ分離）": 1
+   },
+   "genera": {
+    "Pseudomonas": 8
+   },
+   "families": {
+    "Pseudomonadaceae": 8
+   }
+  }
+ }
+]

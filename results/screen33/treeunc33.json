@@ -1,0 +1,210 @@
+{
+ "support_distribution_primary": {
+  "n_internal": 190,
+  "lt50": 76,
+  "lt70": 102,
+  "lt80": 118,
+  "lt95": 141,
+  "eq100": 30
+ },
+ "key_clade_supports": {
+  "MRCA_family_Enterobacteriaceae": {
+   "support": 1.0,
+   "n_tips": 88
+  },
+  "MRCA_family_Halomonadaceae": {
+   "support": 87.0,
+   "n_tips": 24
+  },
+  "MRCA_family_Pseudomonadaceae": {
+   "support": 100.0,
+   "n_tips": 66
+  },
+  "MRCA_family_Xanthomonadaceae": {
+   "support": 95.0,
+   "n_tips": 4
+  },
+  "MRCA_all_positive": {
+   "support": 9.0,
+   "n_tips": 164
+  }
+ },
+ "contracted_80": {
+  "n_polytomies": 25,
+  "parsimony": {
+   "total_steps": 13.0,
+   "losses_only_root1": 13.0,
+   "gains_only_root0": 56.0
+  },
+  "models": {
+   "ER": {
+    "kind": "ER",
+    "q01": 6.3451182521943945,
+    "q10": 6.3451182521943945,
+    "loglik": -43.46939277115001,
+    "k": 1,
+    "AIC": 88.93878554230002
+   },
+   "ARD": {
+    "kind": "ARD",
+    "q01": 3.5680391235218867,
+    "q10": 6.159440674845297,
+    "loglik": -43.26340850022494,
+    "k": 2,
+    "AIC": 90.52681700044988
+   },
+   "H0": {
+    "kind": "H0",
+    "q01": 0.0,
+    "q10": 5.5804338778372635,
+    "loglik": -41.789776433649955,
+    "k": 1,
+    "AIC": 85.57955286729991
+   },
+   "GAINONLY": {
+    "kind": "GAINONLY",
+    "q01": 37.97490155858034,
+    "q10": 0.0,
+    "loglik": -131.5874934277295,
+    "k": 1,
+    "AIC": 265.174986855459
+   },
+   "ARD_root1": {
+    "kind": "ARD_root1",
+    "q01": 1.8144121713616293e-13,
+    "q10": 5.580432794361745,
+    "loglik": -41.789776433649635,
+    "k": 2,
+    "AIC": 87.57955286729927
+   },
+   "ARD_root0": {
+    "kind": "ARD_root0",
+    "q01": 236.3476635301016,
+    "q10": 33.87755535137201,
+    "loglik": -63.05173447785479,
+    "k": 2,
+    "AIC": 130.10346895570956
+   }
+  },
+  "dAIC_H0_vs_best": 0.0,
+  "dAIC_GAINONLY_vs_best": 179.59543398815907,
+  "root_P_ARD": 1.0,
+  "family_P_ARD": {
+   "Enterobacteriaceae": 1.0,
+   "Halomonadaceae": 0.994362559237768,
+   "Pseudomonadaceae": 1.0,
+   "Xanthomonadaceae": 0.9622348350338921
+  }
+ },
+ "resolutions_80": {
+  "n": 200,
+  "total_steps_min_med_max": [
+   9.0,
+   12.0,
+   13.0
+  ],
+  "losses_only_root1_min_med_max": [
+   9.0,
+   12.0,
+   13.0
+  ],
+  "gains_only_root0_min_med_max": [
+   25.0,
+   35.0,
+   45.0
+  ],
+  "gains_range_overall": [
+   0,
+   5
+  ]
+ },
+ "contracted_95": {
+  "n_polytomies": 22,
+  "parsimony": {
+   "total_steps": 21.0,
+   "losses_only_root1": 21.0,
+   "gains_only_root0": 71.0
+  },
+  "models": {
+   "ER": {
+    "kind": "ER",
+    "q01": 16.323770324586988,
+    "q10": 16.323770324586988,
+    "loglik": -78.80264567324721,
+    "k": 1,
+    "AIC": 159.60529134649443
+   },
+   "ARD": {
+    "kind": "ARD",
+    "q01": 382.44850500370757,
+    "q10": 49.637013402409295,
+    "loglik": -69.60568373595919,
+    "k": 2,
+    "AIC": 143.21136747191838
+   },
+   "H0": {
+    "kind": "H0",
+    "q01": 0.0,
+    "q10": 9.81109062859453,
+    "loglik": -79.86715880741434,
+    "k": 1,
+    "AIC": 161.73431761482868
+   },
+   "GAINONLY": {
+    "kind": "GAINONLY",
+    "q01": 51.23354981349978,
+    "q10": 0.0,
+    "loglik": -157.07306636378507,
+    "k": 1,
+    "AIC": 316.14613272757015
+   },
+   "ARD_root1": {
+    "kind": "ARD_root1",
+    "q01": 14.659033312406926,
+    "q10": 16.007198841882026,
+    "loglik": -78.10147742410746,
+    "k": 2,
+    "AIC": 160.20295484821492
+   },
+   "ARD_root0": {
+    "kind": "ARD_root0",
+    "q01": 383.9706632885375,
+    "q10": 46.493191046174495,
+    "loglik": -67.41139425702183,
+    "k": 2,
+    "AIC": 138.82278851404365
+   }
+  },
+  "dAIC_H0_vs_best": 22.91152910078503,
+  "dAIC_GAINONLY_vs_best": 177.3233442135265,
+  "root_P_ARD": 4.66510255498743e-06,
+  "family_P_ARD": {
+   "Enterobacteriaceae": 4.66510255498743e-06,
+   "Halomonadaceae": 4.66510255498743e-06,
+   "Pseudomonadaceae": 0.9999323478756045,
+   "Xanthomonadaceae": 0.8851222471342104
+  }
+ },
+ "resolutions_95": {
+  "n": 200,
+  "total_steps_min_med_max": [
+   13.0,
+   18.0,
+   21.0
+  ],
+  "losses_only_root1_min_med_max": [
+   13.0,
+   19.0,
+   21.0
+  ],
+  "gains_only_root0_min_med_max": [
+   30.0,
+   39.0,
+   49.0
+  ],
+  "gains_range_overall": [
+   0,
+   15
+  ]
+ }
+}

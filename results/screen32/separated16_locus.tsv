@@ -1,0 +1,17 @@
+accession	species	genus	crtZ_status	crtZ_bits	crtZ_locus	cluster_contigs	n_cluster_genes_same_contig	nearest_cluster_gene	gap_bp	cluster_strands	crtZ_strand_vs_cluster	crtZ_position	note
+ALB64063.1	Cronobacter condimenti	Cronobacter	P	326.8	NZ_CP012264.1:3673496-3674029(-)	['NZ_CP012264.1']	5	crtB	0	{'crtE': 1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+ALB68152.1	Cronobacter dublinensis	Cronobacter	P	326.9	NZ_CP012266.1:3763265-3763798(-)	['NZ_CP012266.1']	5	crtB	0	{'crtE': 1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+CBA33697.1	Cronobacter turicensis	Cronobacter	P	323.9	NC_013282.2:3694798-3695331(-)	['NC_013282.2']	5	crtB	0	{'crtE': 1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+AAA21261.1	Pantoea agglomerans	Pantoea	P	330.3	NZ_CP077368.1:188523-189050(+)	['NZ_CP077368.1']	5	crtB	0	{'crtE': -1, 'crtB': -1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	downstream	
+A0ABS5JEK7	Nissabacter archeti	Nissabacter	D		JAERKB010000003.1:221263-221802(+)	['JAERKB010000003.1']	5	crtB	0	{'crtE': -1, 'crtB': -1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	downstream	
+AMA45862.1	Pseudomonas alabamensis	Pseudomonas	P	306.7	NZ_CP013997.1:2226239-2226775(+)	['NZ_CP013997.1']	5	crtB	0	{'crtE': 1, 'crtB': -1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	downstream	
+ONH52343.1	Pseudomonas cedrina	Pseudomonas	P	306.3	NZ_MNPW01000009.1:293592-294128(-)	['NZ_MNPW01000009.1']	5	crtB	0	{'crtE': -1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+OCX24847.1	Pseudomonas graminis	Pseudomonas	P	310.6	NZ_MDEN01000053.1:87365-87910(-)	['NZ_MDEN01000053.1']	5	crtB	0	{'crtE': -1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+POF89159.1	Pseudomonas putida	Pseudomonas	P	302.5	NZ_MIND01000018.1:3225700-3226236(+)	['NZ_MIND01000018.1']	4	crtI	868	{'crtE': 1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	upstream	
+SYX90666.1	Pseudomonas reidholzensis	Pseudomonas	P	305.8	NZ_UNOZ01000020.1:32565-33101(-)	['NZ_UNOZ01000020.1']	4	crtI	874	{'crtE': -1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+AIS18187.1	Pseudomonas rhizosphaerae	Pseudomonas	P	306.9	NZ_CP009533.1:2793558-2794094(-)	['NZ_CP009533.1']	5	crtB	0	{'crtE': -1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+BBA66854.1	Pseudomonas sp.												crtZ on separate accession LC317092.1; cluster on LC317091.1 (Fukaya et al. 2018 records). Genomic distance not measurable from the two records.
+KQQ62835.1	Pseudomonas sp. Leaf129	Pseudomonas	P	306.8	NZ_LMOC01000001.1:67489-68058(+)	['NZ_LMOC01000001.1']	5	crtB	0	{'crtE': 1, 'crtB': -1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	downstream	
+KNC15972.1	Pseudomonas sp. RIT-PI-a	Pseudomonas	D	14.0	LGIR01000012.1:67390-67923(+)	['LGIR01000012.1']	5	crtB	0	{'crtE': 1, 'crtB': -1, 'crtI': -1, 'crtY': -1, 'crtX': -1}	opposite-or-mixed	downstream	
+KFE56476.1	Pseudomonas syringae	Pseudomonas	D	12.2	JPQU01000027.1:62857-63390(-)	['JPQU01000027.1']	5	crtB	0	{'crtE': -1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	
+KPB71265.1	Pseudomonas syringae group genomosp. 3	Pseudomonas	P	308.3	NZ_LGLD01000047.1:31972-32508(-)	['NZ_LGLD01000047.1']	5	crtB	0	{'crtE': -1, 'crtB': 1, 'crtI': 1, 'crtY': 1, 'crtX': 1}	opposite-or-mixed	downstream	

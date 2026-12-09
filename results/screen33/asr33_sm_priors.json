@@ -1,0 +1,92 @@
+{
+ "primary": {
+  "ARD_rates": {
+   "q01": 4.007661890931393,
+   "q10": 4.571892970095244
+  },
+  "flat": {
+   "gains_mean": 4.446,
+   "gains_ci95": [
+    1.0,
+    9.0
+   ],
+   "losses_mean": 12.362,
+   "losses_ci95": [
+    9.0,
+    17.0
+   ],
+   "n_maps": 500
+  },
+  "fixed_present": {
+   "gains_mean": 2.826,
+   "gains_ci95": [
+    0.0,
+    7.0
+   ],
+   "losses_mean": 14.51,
+   "losses_ci95": [
+    12.0,
+    18.0
+   ],
+   "n_maps": 500
+  },
+  "fixed_absent": {
+   "gains_mean": 5.256,
+   "gains_ci95": [
+    3.0,
+    9.0
+   ],
+   "losses_mean": 11.172,
+   "losses_ci95": [
+    8.0,
+    15.0
+   ],
+   "n_maps": 500
+  }
+ },
+ "extended": {
+  "ARD_rates": {
+   "q01": 0.9037399463576677,
+   "q10": 4.06381346123675
+  },
+  "flat": {
+   "gains_mean": 3.328,
+   "gains_ci95": [
+    1.0,
+    6.0
+   ],
+   "losses_mean": 11.252,
+   "losses_ci95": [
+    8.0,
+    18.0
+   ],
+   "n_maps": 500
+  },
+  "fixed_present": {
+   "gains_mean": 3.354,
+   "gains_ci95": [
+    1.0,
+    6.0
+   ],
+   "losses_mean": 11.724,
+   "losses_ci95": [
+    9.0,
+    18.0
+   ],
+   "n_maps": 500
+  },
+  "fixed_absent": {
+   "gains_mean": 3.53,
+   "gains_ci95": [
+    2.0,
+    6.0
+   ],
+   "losses_mean": 10.582,
+   "losses_ci95": [
+    8.0,
+    17.0
+   ],
+   "n_maps": 500
+  }
+ }
+}

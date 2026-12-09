@@ -1,0 +1,41 @@
+{
+ "terminal": {
+  "terminal": 385,
+  "internal": 2
+ },
+ "n_arrays": 387,
+ "patterns": [
+  [
+   "crtZ-crtB-crtI-crtY-crtX-crtE",
+   200
+  ],
+  [
+   "crtE-crtX-crtY-crtI-crtB-crtZ",
+   182
+  ],
+  [
+   "crtE-crtZ-crtB-crtI-crtY-crtX",
+   2
+  ],
+  [
+   "crtZ-crtB-crtI-crtY-crtX",
+   2
+  ],
+  [
+   "crtX-crtY-crtI-crtB-crtZ",
+   1
+  ]
+ ],
+ "internal_cases": [
+  [
+   "WP_210272665.1",
+   "Chthonobacter rhizosphaerae",
+   "crtE-crtZ-crtB-crtI-crtY-crtX"
+  ],
+  [
+   "WP_160418965.1",
+   "Vreelandella zhuhanensis",
+   "crtE-crtZ-crtB-crtI-crtY-crtX"
+  ]
+ ]
+}

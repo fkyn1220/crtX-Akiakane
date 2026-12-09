@@ -1,0 +1,234 @@
+{
+ "A395": {
+  "n_tips": 395,
+  "n_linked": 360,
+  "parsimony_cost_scan": {
+   "inc/sep=0.34": {
+    "cost_root_linked": 17.8,
+    "cost_root_nonlinked": 16.14,
+    "preferred_root": 0
+   },
+   "inc/sep=0.5": {
+    "cost_root_linked": 19.5,
+    "cost_root_nonlinked": 18.0,
+    "preferred_root": 0
+   },
+   "inc/sep=1.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 20.0,
+    "preferred_root": 1
+   },
+   "inc/sep=1.5": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 21.0,
+    "preferred_root": 1
+   },
+   "inc/sep=2.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 22.0,
+    "preferred_root": 1
+   },
+   "inc/sep=2.5": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 23.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 24.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.5": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 25.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.6": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 25.200000000000003,
+    "preferred_root": 1
+   },
+   "inc/sep=4.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 26.0,
+    "preferred_root": 1
+   },
+   "inc/sep=5.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 28.0,
+    "preferred_root": 1
+   },
+   "inc/sep=6.0": {
+    "cost_root_linked": 20.0,
+    "cost_root_nonlinked": 30.0,
+    "preferred_root": 1
+   },
+   "sep/inc=2.0": {
+    "cost_root_linked": 39.0,
+    "cost_root_nonlinked": 36.0,
+    "preferred_root": 0
+   },
+   "sep/inc=3.0": {
+    "cost_root_linked": 53.0,
+    "cost_root_nonlinked": 48.0,
+    "preferred_root": 0
+   }
+  },
+  "breakeven_inc_sep_ratio": null
+ },
+ "B352": {
+  "n_tips": 352,
+  "n_linked": 321,
+  "parsimony_cost_scan": {
+   "inc/sep=0.34": {
+    "cost_root_linked": 14.12,
+    "cost_root_nonlinked": 12.459999999999999,
+    "preferred_root": 0
+   },
+   "inc/sep=0.5": {
+    "cost_root_linked": 16.0,
+    "cost_root_nonlinked": 14.5,
+    "preferred_root": 0
+   },
+   "inc/sep=1.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 17.0,
+    "preferred_root": 1
+   },
+   "inc/sep=1.5": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 18.0,
+    "preferred_root": 1
+   },
+   "inc/sep=2.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 19.0,
+    "preferred_root": 1
+   },
+   "inc/sep=2.5": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 20.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 21.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.5": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 22.0,
+    "preferred_root": 1
+   },
+   "inc/sep=3.6": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 22.200000000000003,
+    "preferred_root": 1
+   },
+   "inc/sep=4.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 23.0,
+    "preferred_root": 1
+   },
+   "inc/sep=5.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 25.0,
+    "preferred_root": 1
+   },
+   "inc/sep=6.0": {
+    "cost_root_linked": 17.0,
+    "cost_root_nonlinked": 27.0,
+    "preferred_root": 1
+   },
+   "sep/inc=2.0": {
+    "cost_root_linked": 32.0,
+    "cost_root_nonlinked": 29.0,
+    "preferred_root": 0
+   },
+   "sep/inc=3.0": {
+    "cost_root_linked": 42.0,
+    "cost_root_nonlinked": 37.0,
+    "preferred_root": 0
+   }
+  },
+  "breakeven_inc_sep_ratio": null
+ },
+ "ML_gene_tree": {
+  "ER": {
+   "kind": "ER",
+   "q01": 0.4424782002788468,
+   "q10": 0.4424782002788468,
+   "loglik": -116.42146776870426,
+   "k": 1,
+   "diverged": false
+  },
+  "ARD": {
+   "kind": "ARD",
+   "q01": 18.76330180757502,
+   "q10": 1.6208358451595672,
+   "loglik": -99.76496252840023,
+   "k": 2,
+   "diverged": false
+  },
+  "ARD_root1": {
+   "kind": "ARD_root1",
+   "q01": 24.956523726660766,
+   "q10": 2.1463119039587513,
+   "loglik": -100.2052710916403,
+   "k": 2,
+   "diverged": false
+  },
+  "ARD_root0": {
+   "kind": "ARD_root0",
+   "q01": 15.429622285129867,
+   "q10": 1.2442576546908033,
+   "loglik": -97.55664607762543,
+   "k": 2,
+   "diverged": false
+  }
+ },
+ "ML_gene_tree_bounded": {
+  "ARD_stationary": {
+   "q01": 18.76337109898508,
+   "q10": 1.6208416588327326,
+   "loglik": -99.76496252841737,
+   "k": 2,
+   "hit_bound": false
+  },
+  "ARD_root1": {
+   "q01": 24.95678356823642,
+   "q10": 2.1463108390975383,
+   "loglik": -100.20527109282037,
+   "k": 2,
+   "hit_bound": false
+  },
+  "ARD_root0": {
+   "q01": 15.429477092180065,
+   "q10": 1.2442452722862605,
+   "loglik": -97.55664607798722,
+   "k": 2,
+   "hit_bound": false
+  }
+ },
+ "ML_cladogram": {
+  "ARD_stationary": {
+   "q01": 0.1463249994453803,
+   "q10": 0.025236490849480254,
+   "loglik": -89.77284719163585,
+   "k": 2
+  },
+  "ARD_root1": {
+   "q01": 0.09247926935809342,
+   "q10": 0.026973941387846395,
+   "loglik": -91.65249190689514,
+   "k": 2
+  },
+  "ARD_root0": {
+   "q01": 0.18464508247261122,
+   "q10": 0.024101630845351753,
+   "loglik": -87.83711473156673,
+   "k": 2
+  },
+  "root_P_linked_cladogram_ARD": 0.10915921667513856
+ }
+}

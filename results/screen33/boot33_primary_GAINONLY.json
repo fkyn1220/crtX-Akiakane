@@ -1,0 +1,20 @@
+{
+ "frame": "primary",
+ "null": "GAINONLY",
+ "nreps": 200,
+ "degenerate_reps": 176,
+ "null_params": {
+  "q01": 17.667420296990766,
+  "q10": 0.0,
+  "loglik": -93.25692857900547
+ },
+ "ard_loglik_obs": -45.004048074181334,
+ "observed_2dlnL": 96.50576100964828,
+ "boot_mean": 0.0515194605197405,
+ "boot_sd": 0.5363139876524072,
+ "boot_q95": 0.0,
+ "boot_max": 7.169874257396517,
+ "empirical_p": 0.004975124378109453,
+ "warmstart_max_abs_err_first25": 6.782130412830156e-12,
+ "elapsed_s": 166.0926582813263
+}

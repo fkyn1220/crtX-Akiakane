@@ -1,0 +1,21 @@
+{
+ "mismatch_old": [],
+ "changes": {
+  "arb": [],
+  "ver": [
+   [
+    "UPI003CF47F9F",
+    "Pseudomonas sp. DC3200b2",
+    "main",
+    "P",
+    953.2,
+    952.4,
+    "P-score",
+    "PD-range",
+    false,
+    "WP_426199208.1|ACP691_RS07920|NZ_JAFCTA010000002.1:479308-480798(-1)",
+    "WP_426199208.1|ACP691_RS07920|NZ_JAFCTA010000002.1:479308-480798(-1)"
+   ]
+  ]
+ }
+}

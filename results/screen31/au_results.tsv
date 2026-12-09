@@ -1,0 +1,15 @@
+comparison	evaluated_on_alignment	own_tree	other_tree	own_tree_logL	other_tree_logL	delta_logL	p_AU_other_tree	verdict
+crtB vs crtI	crtB	crtB tree	crtI tree	-18204.90	-18505.08	300.18	1.66e-06	crtI tree rejected
+crtB vs crtI	crtI	crtI tree	crtB tree	-16358.67	-16737.01	378.34	4.06e-38	crtB tree rejected
+crtB vs crtX	crtB	crtB tree	crtX tree	-18204.90	-18439.67	234.78	6.67e-54	crtX tree rejected
+crtB vs crtX	crtX	crtX tree	crtB tree	-30819.03	-31348.43	529.40	1.57e-08	crtB tree rejected
+crtI vs crtX	crtI	crtI tree	crtX tree	-16358.67	-16569.01	210.34	7.76e-05	crtX tree rejected
+crtI vs crtX	crtX	crtX tree	crtI tree	-30819.03	-31156.64	337.61	3.72e-05	crtI tree rejected
+crtB vs crtB+crtI concatenated	crtB	crtB tree	concatenated tree	-18204.90	-18299.04	94.15	2.42e-05	concatenated tree rejected
+crtB vs crtB+crtI concatenated	concatenated	concatenated tree	crtB tree	-34938.02	-35167.76	229.75	9.19e-06	crtB tree rejected
+crtI vs crtB+crtI concatenated	crtI	crtI tree	concatenated tree	-16358.67	-16404.19	45.52	0.0879	concatenated tree NOT rejected
+crtI vs crtB+crtI concatenated	concatenated	concatenated tree	crtI tree	-34938.02	-35096.98	158.96	7.8e-04	crtI tree rejected
+crtX vs crtB+crtI concatenated	crtX	crtX tree	concatenated tree	-30819.03	-31066.79	247.76	8.16e-102	concatenated tree rejected
+crtX vs crtB+crtI concatenated	concatenated	concatenated tree	crtX tree	-34938.02	-35248.31	310.30	8.02e-10	crtX tree rejected
+reproduction of screen7/24: crtX vs cluster (crtE+B+I+Y)	crtX	crtX tree	cluster tree	NA	NA	193.49	3.76e-57	cluster tree rejected (reproduces screen7/24 delta_logL 193.5)
+reproduction of screen7/24: crtX vs cluster (crtE+B+I+Y)	cluster (crtE+B+I+Y)	cluster tree	crtX tree	NA	NA	184.57	5.35e-05	crtX tree rejected (reproduces screen7/24 delta_logL 184.6)

@@ -1,0 +1,155 @@
+{
+ "crtB/old": {
+  "cluster_pos": [
+   507.2,
+   553.0,
+   560.5,
+   6
+  ],
+  "swiss_right_min": 40.1,
+  "swiss_wrong_max": 106.0,
+  "swiss_wrong_all": [
+   106.0,
+   94.1,
+   93.2,
+   93.2,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   92.8
+  ],
+  "swiss_other_max": 104.6,
+  "neg_proteome_max": 0
+ },
+ "crtB/arb": {
+  "cluster_pos": [
+   507.2,
+   553.0,
+   560.5,
+   6
+  ],
+  "swiss_right_min": 40.1,
+  "swiss_wrong_max": 106.0,
+  "swiss_wrong_all": [
+   106.0,
+   94.1,
+   93.2,
+   93.2,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   93.0,
+   92.8
+  ],
+  "swiss_other_max": 104.6,
+  "neg_proteome_max": 0
+ },
+ "crtB/ver": {
+  "cluster_pos": [
+   474.8,
+   499.1,
+   572.8,
+   6
+  ],
+  "swiss_right_min": 32.1,
+  "swiss_wrong_max": 97.9,
+  "swiss_wrong_all": [
+   97.9,
+   79.0,
+   78.4,
+   78.4,
+   78.4,
+   78.4,
+   78.4,
+   78.4,
+   78.2,
+   78.2,
+   77.9
+  ],
+  "swiss_other_max": 91.1,
+  "neg_proteome_max": 0
+ },
+ "crtI/old": {
+  "cluster_pos": [
+   973.6,
+   1018.7,
+   1020.8,
+   6
+  ],
+  "swiss_right_min": 298.6,
+  "swiss_wrong_max": 338.9,
+  "swiss_wrong_all": [
+   338.9,
+   335.5,
+   309.7,
+   309.7,
+   309.6,
+   309.6,
+   309.6,
+   309.6,
+   309.6,
+   308.0,
+   307.6,
+   305.9
+  ],
+  "swiss_other_max": 298.6,
+  "neg_proteome_max": 22.4
+ },
+ "crtI/arb": {
+  "cluster_pos": [
+   973.6,
+   1018.7,
+   1020.8,
+   6
+  ],
+  "swiss_right_min": 298.6,
+  "swiss_wrong_max": 338.9,
+  "swiss_wrong_all": [
+   338.9,
+   335.5,
+   309.7,
+   309.7,
+   309.6,
+   309.6,
+   309.6,
+   309.6,
+   309.6,
+   308.0,
+   307.6,
+   305.9
+  ],
+  "swiss_other_max": 298.6,
+  "neg_proteome_max": 22.4
+ },
+ "crtI/ver": {
+  "cluster_pos": [
+   970.0,
+   1023.8,
+   1026.5,
+   6
+  ],
+  "swiss_right_min": 296.5,
+  "swiss_wrong_max": 336.6,
+  "swiss_wrong_all": [
+   336.6,
+   333.0,
+   308.1,
+   308.1,
+   308.0,
+   308.0,
+   308.0,
+   308.0,
+   308.0,
+   306.6,
+   306.0,
+   304.3
+  ],
+  "swiss_other_max": 296.5,
+  "neg_proteome_max": 22.6
+ }
+}

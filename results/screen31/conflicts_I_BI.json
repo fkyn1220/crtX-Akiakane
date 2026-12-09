@@ -1,0 +1,570 @@
+{
+ "n_taxa": 118,
+ "splits_A": 115,
+ "splits_B": 115,
+ "shared": 85,
+ "RF": 60,
+ "supported_conflicts_in_crtI": [
+  {
+   "split_size": 51,
+   "support": "90.9/79",
+   "taxa": [
+    "A0ABT9T8V1",
+    "AAA21261.1",
+    "AAZ73147.1",
+    "ABE77351.1",
+    "AIX75037.1",
+    "ALB64063.1",
+    "ALB68152.1",
+    "ALB69421.1",
+    "ALX77279.1",
+    "ARF52664.1",
+    "ARJ41356.1",
+    "AST69143.1",
+    "AUX92180.1",
+    "AWP34749.1",
+    "CAK6500851.1",
+    "CAO1659581.1",
+    "CAZ90574.1",
+    "CBA33697.1",
+    "KKB03162.1",
+    "KMV34607.1",
+    "KNC08449.1",
+    "KOA70011.1",
+    "KYP94099.1",
+    "OAE03913.1",
+    "OHZ03211.1",
+    "OLR19596.1",
+    "OQP30621.1",
+    "OWY75477.1",
+    "OXM20242.1",
+    "PIJ45581.1",
+    "PLR38752.1",
+    "PLR39353.1",
+    "PLR54309.1",
+    "PNK70296.1",
+    "POP49411.1",
+    "POW55325.1",
+    "PXV74150.1",
+    "PXW15555.1",
+    "PZL89959.1",
+    "PZL95682.1",
+    "QCR35664.1",
+    "RKT90593.1",
+    "SEQ33285.1",
+    "SFO06972.1",
+    "TDS67796.1",
+    "TWD38332.1",
+    "VXC62996.1",
+    "VYT80889.1",
+    "XIH30779.1",
+    "XIH66216.1",
+    "XIH70789.1"
+   ],
+   "n_conflicting_in_other": 4
+  },
+  {
+   "split_size": 17,
+   "support": "95.7/100",
+   "taxa": [
+    "A0A1I1W3Y7",
+    "A0A1I3NLI5",
+    "A0A1M7J389",
+    "A0A7Y9XK56",
+    "CAI3788810.1",
+    "KFE56476.1",
+    "KNC15972.1",
+    "KQQ60042.1",
+    "KQQ62835.1",
+    "KTC12227.1",
+    "OCX24847.1",
+    "OLU16918.1",
+    "OLU29410.1",
+    "OLU33828.1",
+    "ONH52343.1",
+    "ORC62104.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 15,
+   "support": "89.5/86",
+   "taxa": [
+    "A0A1I3Z463",
+    "AAZ73128.1",
+    "AAZ73140.1",
+    "KJV28201.1",
+    "KJV45524.1",
+    "KNC05528.1",
+    "KTR98259.1",
+    "ORM70154.1",
+    "ORM73339.1",
+    "OWS74288.1",
+    "PJZ07563.1",
+    "PLR25773.1",
+    "PPC69419.1",
+    "PPC71745.1",
+    "XIH04511.1"
+   ],
+   "n_conflicting_in_other": 3
+  },
+  {
+   "split_size": 8,
+   "support": "88.6/83",
+   "taxa": [
+    "A0A1I3Z463",
+    "AAZ73128.1",
+    "KJV28201.1",
+    "KJV45524.1",
+    "KNC05528.1",
+    "ORM70154.1",
+    "PJZ07563.1",
+    "PLR25773.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 7,
+   "support": "96.4/99",
+   "taxa": [
+    "A0ABT9T8V1",
+    "ABE77351.1",
+    "AWP34749.1",
+    "KOA70011.1",
+    "PXW15555.1",
+    "PZL95682.1",
+    "SFO06972.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 6,
+   "support": "83.4/68",
+   "taxa": [
+    "A0A1H1Z0C9",
+    "KUM44765.1",
+    "OYT83639.1",
+    "SEO52842.1",
+    "SFU77846.1",
+    "TDX31689.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 5,
+   "support": "85.8/93",
+   "taxa": [
+    "KFE56476.1",
+    "KTC12227.1",
+    "OCX24847.1",
+    "ORC62104.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 5,
+   "support": "95.1/68",
+   "taxa": [
+    "CAZ90574.1",
+    "KMV34607.1",
+    "PLR38752.1",
+    "PLR39353.1",
+    "PLR54309.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 3,
+   "support": "75.8/99",
+   "taxa": [
+    "ALB64063.1",
+    "ALX77279.1",
+    "CBA33697.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 2,
+   "support": "77.2/100",
+   "taxa": [
+    "OLU29410.1",
+    "OLU33828.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 2,
+   "support": "85.4/92",
+   "taxa": [
+    "KFE56476.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 2,
+   "support": "77.7/97",
+   "taxa": [
+    "AHY41271.1",
+    "AWT12574.1"
+   ],
+   "n_conflicting_in_other": 1
+  }
+ ],
+ "supported_conflicts_in_crtBI": [
+  {
+   "split_size": 53,
+   "support": "92.5/88",
+   "taxa": [
+    "A0ABT9T8V1",
+    "AAA21261.1",
+    "AAZ73147.1",
+    "ABE77351.1",
+    "AIX75037.1",
+    "ALB64063.1",
+    "ALB68152.1",
+    "ALB69421.1",
+    "ALX77279.1",
+    "ARF52664.1",
+    "ARJ41356.1",
+    "AST69143.1",
+    "AUX92180.1",
+    "AWP34749.1",
+    "CAK6500851.1",
+    "CAO1659581.1",
+    "CAZ90574.1",
+    "CBA33697.1",
+    "KKB03162.1",
+    "KMV34607.1",
+    "KNC08449.1",
+    "KOA70011.1",
+    "KYP94099.1",
+    "OAE03913.1",
+    "OHZ03211.1",
+    "OLR19596.1",
+    "OQP30621.1",
+    "OWY75477.1",
+    "OXM20242.1",
+    "PIJ45581.1",
+    "PLR38752.1",
+    "PLR39353.1",
+    "PLR54309.1",
+    "PNK70296.1",
+    "POP49411.1",
+    "POU04019.1",
+    "POW55325.1",
+    "PXV74150.1",
+    "PXW15555.1",
+    "PZL89959.1",
+    "PZL95682.1",
+    "QCR35664.1",
+    "RKT90593.1",
+    "SEQ33285.1",
+    "SFO06972.1",
+    "SFR11360.1",
+    "TDS67796.1",
+    "TWD38332.1",
+    "VXC62996.1",
+    "VYT80889.1",
+    "XIH30779.1",
+    "XIH66216.1",
+    "XIH70789.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 39,
+   "support": "97.3/90",
+   "taxa": [
+    "A0A1I1W3Y7",
+    "A0A1I3NLI5",
+    "A0A1M7J389",
+    "A0A7Y9XK56",
+    "AHY41271.1",
+    "AMA45862.1",
+    "AWM60240.1",
+    "AWT12574.1",
+    "AZZ46951.1",
+    "BBA66854.1",
+    "CAI3788810.1",
+    "CEG54859.1",
+    "CRN08096.1",
+    "GCA54299.1",
+    "KFE56476.1",
+    "KJJ64712.1",
+    "KJS80883.1",
+    "KNC15972.1",
+    "KQQ60042.1",
+    "KQQ62835.1",
+    "KRW66554.1",
+    "KTC12227.1",
+    "KUM44765.1",
+    "OCX24847.1",
+    "OCX98829.1",
+    "OLU16918.1",
+    "OLU29410.1",
+    "OLU33828.1",
+    "ONH52343.1",
+    "ORC62104.1",
+    "OYT83639.1",
+    "PKG94812.1",
+    "POF89159.1",
+    "PZP23004.1",
+    "SEO52842.1",
+    "SFJ42247.1",
+    "SYX90666.1",
+    "VXC12535.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 3
+  },
+  {
+   "split_size": 21,
+   "support": "91.2/90",
+   "taxa": [
+    "AIX75037.1",
+    "ALB64063.1",
+    "ALB68152.1",
+    "ALB69421.1",
+    "ALX77279.1",
+    "ARJ41356.1",
+    "AST69143.1",
+    "AUX92180.1",
+    "CAZ90574.1",
+    "CBA33697.1",
+    "KMV34607.1",
+    "KNC08449.1",
+    "OLR19596.1",
+    "PLR38752.1",
+    "PLR39353.1",
+    "PLR54309.1",
+    "POP49411.1",
+    "POU04019.1",
+    "QCR35664.1",
+    "SFR11360.1",
+    "VYT80889.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 17,
+   "support": "91.6/96",
+   "taxa": [
+    "AHY41271.1",
+    "AWM60240.1",
+    "AWT12574.1",
+    "AZZ46951.1",
+    "CEG54859.1",
+    "GCA54299.1",
+    "KJJ64712.1",
+    "KJS80883.1",
+    "KRW66554.1",
+    "KUM44765.1",
+    "OCX98829.1",
+    "OYT83639.1",
+    "PKG94812.1",
+    "PZP23004.1",
+    "SEO52842.1",
+    "SFJ42247.1",
+    "VXC12535.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 15,
+   "support": "93.7/91",
+   "taxa": [
+    "A0A1I1W3Y7",
+    "A0A1I3NLI5",
+    "A0A1M7J389",
+    "A0A7Y9XK56",
+    "AMA45862.1",
+    "BBA66854.1",
+    "CAI3788810.1",
+    "CRN08096.1",
+    "KNC15972.1",
+    "KQQ62835.1",
+    "OLU16918.1",
+    "OLU29410.1",
+    "OLU33828.1",
+    "POF89159.1",
+    "SYX90666.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 14,
+   "support": "90.3/96",
+   "taxa": [
+    "AAZ73140.1",
+    "AJA71152.1",
+    "KJV28201.1",
+    "KJV45524.1",
+    "KTR98259.1",
+    "OIX98283.1",
+    "ORM70154.1",
+    "ORM73339.1",
+    "OWS74288.1",
+    "PJZ07563.1",
+    "PPC62160.1",
+    "PPC69419.1",
+    "PPC71745.1",
+    "XIH04511.1"
+   ],
+   "n_conflicting_in_other": 3
+  },
+  {
+   "split_size": 10,
+   "support": "99.2/98",
+   "taxa": [
+    "AAZ73140.1",
+    "AJA71152.1",
+    "KTR98259.1",
+    "OIX98283.1",
+    "ORM73339.1",
+    "OWS74288.1",
+    "PPC62160.1",
+    "PPC69419.1",
+    "PPC71745.1",
+    "XIH04511.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 7,
+   "support": "97.2/100",
+   "taxa": [
+    "KFE56476.1",
+    "KQQ60042.1",
+    "KTC12227.1",
+    "OCX24847.1",
+    "ONH52343.1",
+    "ORC62104.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 7,
+   "support": "92.4/77",
+   "taxa": [
+    "CAZ90574.1",
+    "KMV34607.1",
+    "PLR38752.1",
+    "PLR39353.1",
+    "PLR54309.1",
+    "POU04019.1",
+    "SFR11360.1"
+   ],
+   "n_conflicting_in_other": 4
+  },
+  {
+   "split_size": 6,
+   "support": "84.5/88",
+   "taxa": [
+    "A0ABT9T8V1",
+    "ABE77351.1",
+    "AWP34749.1",
+    "KOA70011.1",
+    "PXW15555.1",
+    "SFO06972.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 5,
+   "support": "77.2/100",
+   "taxa": [
+    "AAZ73140.1",
+    "OWS74288.1",
+    "PPC69419.1",
+    "PPC71745.1",
+    "XIH04511.1"
+   ],
+   "n_conflicting_in_other": 2
+  },
+  {
+   "split_size": 4,
+   "support": "84/90",
+   "taxa": [
+    "AAZ73140.1",
+    "OWS74288.1",
+    "PPC69419.1",
+    "XIH04511.1"
+   ],
+   "n_conflicting_in_other": 3
+  },
+  {
+   "split_size": 4,
+   "support": "65.6/96",
+   "taxa": [
+    "AJA71152.1",
+    "OIX98283.1",
+    "ORM73339.1",
+    "PPC62160.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 4,
+   "support": "99.6/99",
+   "taxa": [
+    "CAZ90574.1",
+    "KMV34607.1",
+    "POU04019.1",
+    "SFR11360.1"
+   ],
+   "n_conflicting_in_other": 5
+  },
+  {
+   "split_size": 3,
+   "support": "95.9/98",
+   "taxa": [
+    "KFE56476.1",
+    "ONH52343.1",
+    "YAF60419.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 3,
+   "support": "95.3/100",
+   "taxa": [
+    "A0A1I3Z463",
+    "AAZ73128.1",
+    "PLR25773.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 3,
+   "support": "86.9/88",
+   "taxa": [
+    "AWP34749.1",
+    "PXW15555.1",
+    "SFO06972.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 2,
+   "support": "96.5/100",
+   "taxa": [
+    "OLU16918.1",
+    "OLU33828.1"
+   ],
+   "n_conflicting_in_other": 1
+  },
+  {
+   "split_size": 2,
+   "support": "90.3/89",
+   "taxa": [
+    "OCX98829.1",
+    "SFJ42247.1"
+   ],
+   "n_conflicting_in_other": 2
+  }
+ ]
+}

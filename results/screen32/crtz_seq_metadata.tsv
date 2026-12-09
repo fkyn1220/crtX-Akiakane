@@ -1,0 +1,400 @@
+accession	species	genus	family	new_type	seq_len	source
+ALB64063.1	Cronobacter condimenti	Cronobacter	Enterobacteriaceae	Akiakane型（crtZ分離）	177	P: proteome WP_071884396.1
+ALB68152.1	Cronobacter dublinensis	Cronobacter	Enterobacteriaceae	Akiakane型（crtZ分離）	177	P: proteome WP_071602241.1
+ALX77279.1	Cronobacter malonaticus	Cronobacter	Enterobacteriaceae	完全クラスター型	180	P: proteome WP_032983487.1
+ALB69421.1	Cronobacter muytjensii	Cronobacter	Enterobacteriaceae	完全クラスター型	177	P: proteome WP_038867803.1
+PQX74685.1	Cronobacter sakazakii	Cronobacter	Enterobacteriaceae	部分クラスター型	180	P: proteome WP_029039004.1
+CBA33697.1	Cronobacter turicensis	Cronobacter	Enterobacteriaceae	Akiakane型（crtZ分離）	177	P: proteome WP_071820318.1
+STD15021.1	Cronobacter universalis	Cronobacter	Enterobacteriaceae	完全クラスター型	180	P: proteome WP_038856283.1
+KGT86042.1	Enterobacter cancerogenus	Enterobacter	Enterobacteriaceae	部分クラスター型	176	P: proteome KGT86167.1
+A0ABP2ZIV4	Enterobacter cloacae	Enterobacter	Enterobacteriaceae	完全クラスター型	183	P: proteome WP_023481834.1
+OLR19596.1	Enterobacter kobei	Enterobacter	Enterobacteriaceae	完全クラスター型	189	P: proteome WP_088220642.1
+SFR11360.1	Enterobacter sp. kpr-6	Enterobacter	Enterobacteriaceae	完全クラスター型	175	P: proteome WP_090462514.1
+POU04019.1	Escherichia sp. ESNIH1	Escherichia	Enterobacteriaceae	完全クラスター型	176	P: proteome WP_103818368.1
+A0ABV1PK25	Franconibacter daqui	Franconibacter	Enterobacteriaceae	完全クラスター型	188	P: proteome MER0125196.1
+CAZ90574.1	Franconibacter helveticus	Franconibacter	Enterobacteriaceae	完全クラスター型	188	P: proteome WP_024562341.1
+KMV34607.1	Franconibacter pulveris	Franconibacter	Enterobacteriaceae	完全クラスター型	188	P: proteome KMV34611.1
+KNC08449.1	Klebsiella sp. RIT-PI-d	Klebsiella	Enterobacteriaceae	完全クラスター型	189	P: proteome KNC10270.1
+AST69143.1	Kosakonia cowanii	Kosakonia	Enterobacteriaceae	完全クラスター型	183	P: proteome WP_094420202.1
+UPI002B2F9966	Leclercia adecarboxylata	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_114387566.1
+A0ABS7RWB7	Leclercia barmai	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome MBZ0059271.1
+A0ABX8K0P2	Leclercia pneumoniae	Leclercia	Enterobacteriaceae	crtX単独型	182	P: proteome WP_207293322.1
+AUU86779.1	Leclercia sp. LSNIH1	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103178852.1
+POW65811.1	Leclercia sp. LSNIH2	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103178852.1
+AUY40247.1	Leclercia sp. LSNIH3	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103791973.1
+POW71511.1	Leclercia sp. LSNIH4	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103791973.1
+POV33550.1	Leclercia sp. LSNIH5	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103178852.1
+POU78194.1	Leclercia sp. LSNIH6	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103823447.1
+POU76243.1	Leclercia sp. LSNIH7	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103823447.1
+POW52939.1	Leclercia sp. LSNIH8	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_103823447.1
+VYT80889.1	Phytobacter massiliensis	Phytobacter	Enterobacteriaceae	完全クラスター型	185	P: proteome WP_156564749.1
+A0ABV4ACG3	Pseudenterobacter timonensis	Pseudenterobacter	Enterobacteriaceae	完全クラスター型	178	P: proteome MEX9254726.1
+STQ61412.1	Pseudescherichia vulneris	Pseudescherichia	Enterobacteriaceae	完全クラスター型	176	P: proteome WP_042387980.1
+POP49411.1	Superficieibacter electus	Superficieibacter	Enterobacteriaceae	完全クラスター型	182	P: proteome WP_103674818.1
+AAZ73128.1	Enterobacteriaceae bacterium DC260	未分類	Enterobacteriaceae	完全クラスター型	0	no sequence (crtZ_status=A)
+AAZ73147.1	Enterobacteriaceae bacterium DC413	未分類	Enterobacteriaceae	完全クラスター型	0	no sequence (crtZ_status=A)
+AAZ73140.1	Enterobacteriaceae bacterium DC416	未分類	Enterobacteriaceae	完全クラスター型	0	no sequence (crtZ_status=A)
+UCB32635.1	Duffyella gerundensis	Duffyella	Erwiniaceae	完全クラスター型	189	P: proteome WP_187487078.1
+A0ABV4E3D1	Erwinia aeris	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome MEY8769388.1
+A0ABW7CHT4	Erwinia plantamica	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome MFG6075776.1
+A0AA50DH37	Erwinia pyri	Erwinia	Erwiniaceae	完全クラスター型	172	P: proteome WP_306207267.1
+KAF0858414.1	Mixta calida	Mixta	Erwiniaceae	完全クラスター型	189	P: proteome WP_038628635.1
+AUX92180.1	Mixta gaviniae	Mixta	Erwiniaceae	完全クラスター型	190	P: proteome WP_104956084.1
+QHM73849.1	Mixta intestinalis	Mixta	Erwiniaceae	完全クラスター型	190	P: proteome WP_160623413.1
+A0A506VF87	Mixta tenebrionis	Mixta	Erwiniaceae	完全クラスター型	190	P: proteome WP_141174924.1
+QHM76864.1	Mixta theicola	Mixta	Erwiniaceae	完全クラスター型	190	P: proteome WP_160250818.1
+POW55325.1	Candidatus Pantoea alvi	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_103797015.1
+A0ABX0RPD4	Candidatus Pantoea communis	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome NIG18314.1
+A0A3N4NKL1	Candidatus Pantoea deserta	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_123802315.1
+A0A286DPG1	Candidatus Pantoea floridensis	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_097098168.1
+A0ABX0QV54	Candidatus Pantoea formicae	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome NIE98712.1
+A0AB34CMP4	Candidatus Pantoea gossypiicola	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_150015509.1
+A0ABX0RKE8	Candidatus Pantoea multigeneris	Pantoea	Erwiniaceae	完全クラスター型	160	P: proteome NIF23796.1
+A0A518XIY2	Candidatus Pantoea soli	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_145891339.1
+A0A1I3Z463	Candidatus Pantoea symbiotica	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_008108032.1
+SFO06972.1	Candidatus Pantoea varia	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_090964646.1
+AAA21261.1	Pantoea agglomerans	Pantoea	Erwiniaceae	Akiakane型（crtZ分離）	175	P: proteome WP_062759150.1
+ARJ41356.1	Pantoea alhagi	Pantoea	Erwiniaceae	完全クラスター型	190	P: proteome WP_085068194.1
+RKT90593.1	Pantoea allii	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_013027996.1
+XIH30779.1	Pantoea ananatis	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_064366016.1
+KKB03162.1	Pantoea anthophila	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome KKB03158.1
+VXC62996.1	Pantoea brenneri	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_069729139.1
+ORM55917.1	Pantoea conspicua	Pantoea	Erwiniaceae	ほぼ完全クラスター型	175	P: proteome WP_094119066.1
+A0A506QH67	Pantoea deleyi	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_140916916.1
+KTR98259.1	Pantoea dispersa	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome KTR98255.1
+PLR25773.1	Pantoea endophytica	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_101761117.1
+A0ABY2ZJR7	Pantoea eucalypti	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033762477.1
+A0ABS1Z5G1	Pantoea eucrina	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBM0747658.1
+PZL95682.1	Pantoea graminicola	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_111139616.1
+OQP30621.1	Pantoea latae	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_081142245.1
+A0ABV2DZD0	Pantoea leporis	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MET3076401.1
+A0ABU8Q1C3	Pantoea nemavictus	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_180824181.1
+A0ACS9WJU8	Pantoea phosphatilytica	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MGJ0128762.1
+A0ACH3NDJ7	Pantoea phytostimulans	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_409075994.1
+A0AAJ5UC21	Pantoea piersonii	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_120455973.1
+PJZ07563.1	Pantoea rodasii	Pantoea	Erwiniaceae	完全クラスター型	183	P: proteome WP_100699777.1
+ORM70154.1	Pantoea rwandensis	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome WP_084933941.1
+PWW14062.1	Pantoea sp. AG702	Pantoea	Erwiniaceae	部分クラスター型	175	P: proteome WP_013027996.1
+OWY75477.1	Pantoea sp. AMG 501	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_013027996.1
+PZL89959.1	Pantoea sp. ARC270	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_009093087.1
+OXM20242.1	Pantoea sp. AV62	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_069729139.1
+OIX98283.1	Pantoea sp. Ae16	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_040113672.1
+KJV45524.1	Pantoea sp. BL1	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome KJV45520.1
+ABE77351.1	Pantoea sp. C1B1Y	Pantoea	Erwiniaceae	完全クラスター型	0	no sequence (crtZ_status=A)
+KOA70011.1	Pantoea sp. CFSAN033090	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome KOA70015.1
+PNK70296.1	Pantoea sp. FDAARGOS_194	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_096074183.1
+PPC62160.1	Pantoea sp. ICBG 1758	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_040113672.1
+PPC69419.1	Pantoea sp. ICBG 828	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+PPC71745.1	Pantoea sp. ICBG 985	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+PXW15555.1	Pantoea sp. JKS000250	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_110331998.1
+CAK6500851.1	Pantoea sp. Nvir	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_103797015.1
+OAE03913.1	Pantoea sp. OXWO6B1	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_063877023.1
+PXV74150.1	Pantoea sp. PNA 03-3	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033742309.1
+TDS67796.1	Pantoea sp. PNA 14-12	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033742309.1
+AJA71152.1	Pantoea sp. PSNIH1	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_040113672.1
+AIX75037.1	Pantoea sp. PSNIH2	Pantoea	Erwiniaceae	完全クラスター型	189	P: proteome WP_038628635.1
+POY65699.1	Pantoea sp. PSNIH3	Pantoea	Erwiniaceae	完全クラスター型	189	P: proteome WP_038628635.1
+POU70319.1	Pantoea sp. PSNIH4	Pantoea	Erwiniaceae	完全クラスター型	189	P: proteome WP_038628635.1
+POU41207.1	Pantoea sp. PSNIH5	Pantoea	Erwiniaceae	完全クラスター型	189	P: proteome WP_038628635.1
+KNC05528.1	Pantoea sp. RIT-PI-b	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome KNC05532.1
+XIH80563.1	Pantoea sp. SGAir0175	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+XIH70789.1	Pantoea sp. SGAir0180	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_394551278.1
+XIH66216.1	Pantoea sp. SGAir0183	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_394551278.1
+XIH61799.1	Pantoea sp. SGAir0184	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+XIH51269.1	Pantoea sp. SGAir0215	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033742309.1
+XIH04511.1	Pantoea sp. SGAir0418	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+TWD38332.1	Pantoea sp. SJZ147	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_063877023.1
+KJV28201.1	Pantoea sp. SM3	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome KJV28205.1
+OWS74288.1	Pantoea sp. VS1	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+ARF52664.1	Pantoea stewartii	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_006122046.1
+A0ABT1VRD0	Pantoea trifolii	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MCQ8229692.1
+AWP34749.1	Pantoea vagans	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033762477.1
+ORM73339.1	Pantoea wallisii	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_128601251.1
+A0ABT9T8V1	[Curtobacterium] plantarum	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MDQ0019923.1
+A0ABS5T484	Rosenbergiella australiborealis	Rosenbergiella	Erwiniaceae	完全クラスター型	166	P: proteome MBT0727160.1
+A0ABS5SXS9	Rosenbergiella gaditana	Rosenbergiella	Erwiniaceae	完全クラスター型	176	P: proteome MBT0724906.1
+SEQ33285.1	Rosenbergiella nectarea	Rosenbergiella	Erwiniaceae	完全クラスター型	176	P: proteome WP_092672957.1
+PIJ45581.1	Tatumella sp. OPLPL6	Tatumella	Erwiniaceae	完全クラスター型	176	P: proteome WP_099822489.1
+PLR54309.1	Chimaeribacter arupi	Chimaeribacter	Yersiniaceae	完全クラスター型	178	P: proteome WP_101827874.1
+PLR38752.1	Chimaeribacter californicus	Chimaeribacter	Yersiniaceae	完全クラスター型	178	P: proteome WP_241522112.1
+PLR39353.1	Chimaeribacter coloradensis	Chimaeribacter	Yersiniaceae	完全クラスター型	178	P: proteome WP_241523743.1
+A0ABS5JEK7	Nissabacter archeti	Nissabacter	Yersiniaceae	Akiakane型（crtZ分離）	178	D: ORF from tblastn region JAERKB010000003.1:221263-221802, 178 aa
+QCR35664.1	Nissabacter sp. SGAir0207	Nissabacter	Yersiniaceae	完全クラスター型	178	P: proteome WP_137762777.1
+A0ABY7HSS9	Rouxiella chamberiensis	Rouxiella	Yersiniaceae	ほぼ完全クラスター型	188	P: proteome WP_269128114.1
+KYP94099.1	bacteria symbiont BFo2 of Frankliniella occidentalis	未分類	未分類	完全クラスター型	176	P: proteome KYP94103.1
+ASL27116.1	Azotobacter chroococcum	Azotobacter	Pseudomonadaceae	完全クラスター型	173	P: proteome WP_089168600.1
+A0A1H1Z0C9	Halopseudomonas xinjiangensis	Halopseudomonas	Pseudomonadaceae	完全クラスター型	176	P: proteome WP_093397147.1
+A0A1I3NLI5	Phytopseudomonas argentinensis	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_074887936.1
+A0A7Y9XK56	Phytopseudomonas flavescens	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome NYH72728.1
+A0A1M7J389	Phytopseudomonas punonensis	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_073266954.1
+A0A1I1W3Y7	Phytopseudomonas straminea	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_093504633.1
+AMA45862.1	Pseudomonas alabamensis	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_085987364.1
+A0ABS4C3G0	Pseudomonas alliivorans	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBP0944901.1
+A0A7X1KRW7	Pseudomonas baltica	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBC2676828.1
+WP_007253232.1	Pseudomonas cannabina	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_007253236.1
+ONH52343.1	Pseudomonas cedrina	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_076953108.1
+A0ABR9BXK6	Pseudomonas coleopterorum	Pseudomonas	Pseudomonadaceae	完全クラスター型	189	P: proteome MBD8769601.1
+AIR90893.1	Pseudomonas cremoricolorata	Pseudomonas	Pseudomonadaceae	部分クラスター型	185	P: proteome WP_038413537.1
+ORC62104.1	Pseudomonas floridensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_083180700.1
+VVM79181.1	Pseudomonas fluorescens	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_101319132.1
+AVF57799.1	Pseudomonas fulva	Pseudomonas	Pseudomonadaceae	ほぼ完全クラスター型	183	P: proteome WP_080992844.1
+OCX24847.1	Pseudomonas graminis	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	181	P: proteome WP_141695115.1
+PZP23004.1	Pseudomonas kuykendallii	Pseudomonas	Pseudomonadaceae	完全クラスター型	167	P: proteome WP_273232743.1
+A0ABR9A4H9	Pseudomonas lutea	Pseudomonas	Pseudomonadaceae	完全クラスター型	181	P: proteome MBD8120831.1
+SPZ08513.1	Pseudomonas luteola	Pseudomonas	Pseudomonadaceae	完全クラスター型	166	P: proteome WP_010795023.1
+KTC12227.1	Pseudomonas marginalis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome KTC12231.1
+A0A917PRY0	Pseudomonas matsuisoli	Pseudomonas	Pseudomonadaceae	完全クラスター型	170	P: proteome WP_188982930.1
+WP_150338429.1	Pseudomonas oryzihabitans	Pseudomonas	Pseudomonadaceae	完全クラスター型	159	P: proteome WP_042135559.1
+AQW68451.1	Pseudomonas parafulva	Pseudomonas	Pseudomonadaceae	完全クラスター型	183	P: proteome WP_078478496.1
+POF89159.1	Pseudomonas putida	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_103437227.1
+A0ABX0YGH5	Pseudomonas quercus	Pseudomonas	Pseudomonadaceae	完全クラスター型	176	P: proteome NJP02016.1
+SYX90666.1	Pseudomonas reidholzensis	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_119142297.1
+AIS18187.1	Pseudomonas rhizosphaerae	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_084139804.1
+BBA66854.1	Pseudomonas sp.	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	156	query strain: LC317092.1 CDS translation
+AUF96234.1	Pseudomonas sp. 02C 26	Pseudomonas	Pseudomonadaceae	ほぼ完全クラスター型	178	P: proteome WP_101319132.1
+KJJ64712.1	Pseudomonas sp. 10B238	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome KJJ64716.1
+VXC12535.1	Pseudomonas sp. 9Ag	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_102836767.1
+CAH0176538.1	Pseudomonas sp. Bi70	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_192426221.1
+PKG94812.1	Pseudomonas sp. Choline-3u-10	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_101152874.1
+YAF60419.1	Pseudomonas sp. E102	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_434647935.1
+KUM44765.1	Pseudomonas sp. EpS/L25	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_082706878.1
+OCX98829.1	Pseudomonas sp. K35	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome OCX98825.1
+KQQ60042.1	Pseudomonas sp. Leaf127	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_056837362.1
+KQQ62835.1	Pseudomonas sp. Leaf129	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	189	P: proteome WP_082223600.1
+CAI3788810.1	Pseudomonas sp. MM227	Pseudomonas	Pseudomonadaceae	完全クラスター型	164	P: proteome WP_197975821.1
+OLU16918.1	Pseudomonas sp. PA1(2017)	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_075930199.1
+OLU29410.1	Pseudomonas sp. PA15(2017)	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_075961203.1
+OLU33828.1	Pseudomonas sp. PA27(2017)	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_075930199.1
+OYT83639.1	Pseudomonas sp. PGPPP4	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_286733694.1
+KNC15972.1	Pseudomonas sp. RIT-PI-a	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	189	D: ORF (length-constrained 140-215 aa) from tblastn region LGIR01000012.1:67390-67923, 189 aa
+GCA54299.1	Pseudomonas sp. SCT	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_003293989.1
+SEO52842.1	Pseudomonas sp. Snoq117.2	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_093249373.1
+KRW66554.1	Pseudomonas sp. TTU2014-105ASC	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_058064932.1
+CRN08096.1	Pseudomonas sp. URMO17WK12:I11	Pseudomonas	Pseudomonadaceae	完全クラスター型	183	P: proteome WP_080992844.1
+KFE56476.1	Pseudomonas syringae	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	186	D: ORF from tblastn region JPQU01000027.1:62857-63390, 186 aa
+KPB71265.1	Pseudomonas syringae group genomosp. 3	Pseudomonas	Pseudomonadaceae	Akiakane型（crtZ分離）	178	P: proteome WP_007253236.1
+A0ABR7Z1D4	Pseudomonas typographi	Pseudomonas	Pseudomonadaceae	完全クラスター型	164	P: proteome MBD1599317.1
+A0ABU7ND11	Pseudomonas viridiflava	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MEE4042794.1
+ESQ99408.1	Stutzerimonas chloritidismutans	Stutzerimonas	Pseudomonadaceae	完全クラスター型	218	D: ORF from tblastn region NZ_AOFQ01000031.1:53486-54035, 218 aa
+AHY41271.1	Stutzerimonas decontaminans	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_038656334.1
+AWT12574.1	Stutzerimonas frequens	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_014597912.1
+SFJ42247.1	Stutzerimonas kunmingensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_090520971.1
+AWM60240.1	Stutzerimonas stutzeri	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_106157393.1
+CEG54859.1	Stutzerimonas xanthomarina	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_041015844.1
+KJS80883.1	[Pseudomonas] sp. BICA1-14	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome KJS80879.1
+AZZ46951.1	Pseudomonadaceae bacterium SI-3	未分類	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_046161698.1
+OHC16758.1	Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	未分類	未分類	ほぼ完全クラスター型	177	P: proteome OHC16761.1
+A0A8J7VUR7	Coralloluteibacterium stylophorae	Coralloluteibacterium	Lysobacteraceae	完全クラスター型	175	P: proteome MBS7458266.1
+ATD67888.1	Luteimonas chenhongjianii	Luteimonas	Lysobacteraceae	完全クラスター型	170	P: proteome WP_096298732.1
+KIP87005.1	Stenotrophomonas maltophilia	Stenotrophomonas	Lysobacteraceae	ほぼ完全クラスター型	166	P: proteome KIP87001.1
+PKH74193.1	Stenotrophomonas sp. Betaine-02u-21	Stenotrophomonas	Lysobacteraceae	完全クラスター型	166	P: proteome WP_101101035.1
+PKH69701.1	Stenotrophomonas sp. Betaine-02u-23	Stenotrophomonas	Lysobacteraceae	完全クラスター型	166	P: proteome WP_101101035.1
+PKH94606.1	Stenotrophomonas sp. Bg11-02	Stenotrophomonas	Lysobacteraceae	完全クラスター型	166	P: proteome WP_101101035.1
+ASR43375.1	Xanthomonas citri	Xanthomonas	Lysobacteraceae	完全クラスター型	170	P: proteome ASR43371.1
+PBJ81573.1	Lysobacteraceae bacterium NML93-0399	未分類	Lysobacteraceae	完全クラスター型	170	P: proteome WP_096009679.1
+A0ABS6ZJ09	Billgrantia antri	Billgrantia	Halomonadaceae	完全クラスター型	183	P: proteome MBW6390055.1
+A0ABR9FZ80	Halomonas colorata	Halomonas	Halomonadaceae	完全クラスター型	175	P: proteome MBE0463958.1
+A0ABT2EH42	Halomonas dongshanensis	Halomonas	Halomonadaceae	完全クラスター型	182	P: proteome MCS2610925.1
+A0ACH1WVK1	Halomonas kashgarensis	Halomonas	Halomonadaceae	完全クラスター型	183	P: proteome WP_346796513.1
+SFU77846.1	Halomonas korlensis	Halomonas	Halomonadaceae	完全クラスター型	168	P: proteome WP_089796288.1
+A0ABV7LZZ0	Modicisalibacter luteus	Modicisalibacter	Halomonadaceae	完全クラスター型	169	P: proteome MFC3292202.1
+TDX31689.1	Modicisalibacter xianhensis	Modicisalibacter	Halomonadaceae	完全クラスター型	169	P: proteome WP_134016548.1
+OHZ03211.1	Salinicola sp. MIT1003	Salinicola	Halomonadaceae	完全クラスター型	175	P: proteome WP_244179930.1
+CAO1659581.1	Salinicola sp. NYA28a	Salinicola	Halomonadaceae	ほぼ完全クラスター型	189	P: proteome WP_448127401.1
+A0ACC5VQR9	Vreelandella aquamarina	Vreelandella	Halomonadaceae	完全クラスター型	175	P: proteome MBZ5485993.1
+A0ABS8DP62	Vreelandella malpeensis	Vreelandella	Halomonadaceae	完全クラスター型	183	P: proteome MCB8888073.1
+A0A3S0W3N5	Vreelandella nanhaiensis	Vreelandella	Halomonadaceae	完全クラスター型	175	P: proteome WP_127063593.1
+A0A3S0YL35	Vreelandella populi	Vreelandella	Halomonadaceae	完全クラスター型	176	P: proteome WP_126951482.1
+PRY66827.1	Vreelandella songnenensis	Vreelandella	Halomonadaceae	完全クラスター型	175	P: proteome WP_106373769.1
+A0A365TQ34	Vreelandella sulfidaeris	Vreelandella	Halomonadaceae	完全クラスター型	176	P: proteome WP_113269000.1
+WP_136550273.1	Hydrocarboniclastica marina	Hydrocarboniclastica	Alteromonadaceae	完全クラスター型	177	P: proteome WP_136550269.1
+UPI001CA4026B	Enterobacter sp. C2	Enterobacter	Enterobacteriaceae	判定不能	0	no sequence (crtZ_status=A)
+UPI001C46435F	Enterobacter sp. ENT03	Enterobacter	Enterobacteriaceae	完全クラスター型	190	P: proteome MBV7406610.1
+UPI001106D3EF	Enterobacter sp. MF024	Enterobacter	Enterobacteriaceae	crtX単独型	178	P: proteome WP_138369485.1
+UPI002ABEA093	Enterobacter sp. PGRG2	Enterobacter	Enterobacteriaceae	完全クラスター型	188	P: proteome WP_318374203.1
+UPI0015CED8FE	Enterobacter sp. Sphag1F	Enterobacter	Enterobacteriaceae	完全クラスター型	177	P: proteome MBB3306944.1
+UPI003D1FFB87	Kosakonia sp. 1610	Kosakonia	Enterobacteriaceae	完全クラスター型	183	P: proteome MGF6439006.1
+UPI000F60AB2E	Kosakonia sp. CCTCC M2018092	Kosakonia	Enterobacteriaceae	完全クラスター型	183	P: proteome WP_124968618.1
+UPI0024499330	Kosakonia sp. HypNH10	Kosakonia	Enterobacteriaceae	完全クラスター型	183	P: proteome MDH2911277.1
+UPI0012E1DA79	Leclercia sp. 119287	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_156263296.1
+UPI001E437D44	Leclercia sp. G3L	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_231312784.1
+UPI000DF25D04	Leclercia sp. W6	Leclercia	Enterobacteriaceae	crtX単独型	178	P: proteome WP_114315505.1
+UPI002150150D	Pseudescherichia sp. L3	Pseudescherichia	Enterobacteriaceae	完全クラスター型	176	P: proteome MCR4458680.1
+UPI0018844944	Superficieibacter sp. 1612_C1	Superficieibacter	Enterobacteriaceae	完全クラスター型	185	P: proteome WP_194205177.1
+UPI0039BFED48	Superficieibacter sp. BNK-5	Superficieibacter	Enterobacteriaceae	完全クラスター型	185	P: proteome WP_414162909.1
+UPI0023E1B4B2	Superficieibacter sp. HKU1	Superficieibacter	Enterobacteriaceae	完全クラスター型	185	P: proteome WP_276165056.1
+UPI00073E4759	Type-D symbiont	未分類	Enterobacteriaceae	完全クラスター型	176	P: proteome WP_058973295.1
+WP_301250882.1	Erwinia artemisiae	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome WP_369894751.1
+UPI003192E626	Erwinia magellanica	Erwinia	Erwiniaceae	完全クラスター型	172	P: proteome MEM6050667.1
+UPI00055618D3	Erwinia oleae	Erwinia	Erwiniaceae	完全クラスター型	168	P: proteome WP_034949631.1
+WP_246759543.1	Erwinia phyllosphaerae	Erwinia	Erwiniaceae	完全クラスター型	179	P: proteome WP_246759539.1
+UPI003195650A	Erwinia psychrophila	Erwinia	Erwiniaceae	完全クラスター型	177	P: proteome MEM6160494.1
+UPI0005576F57	Erwinia sp. 9145	Erwinia	Erwiniaceae	完全クラスター型	168	P: proteome WP_034917969.1
+UPI003008B84D	Erwinia sp. CGal63	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome WP_336140545.1
+UPI00299073AA	Erwinia sp. MMLR14_017	Erwinia	Erwiniaceae	完全クラスター型	172	P: proteome MDW8846000.1
+UPI00190DBD75	Erwinia sp. S59	Erwinia	Erwiniaceae	完全クラスター型	176	P: proteome MBK0090132.1
+UPI00190ABBED	Erwinia sp. S63	Erwinia	Erwiniaceae	完全クラスター型	176	P: proteome MBK0095767.1
+UPI0035224895	Erwinia sp. STN24	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome MEZ0582075.1
+UPI00264D58C2	Erwinia wuhanensis	Erwinia	Erwiniaceae	完全クラスター型	181	P: proteome MDN8540326.1
+UPI002856F30A	Mixta sp. BE291	Mixta	Erwiniaceae	完全クラスター型	190	P: proteome MDR7343459.1
+UPI0023B8C448	Mixta sp. Marseille-Q2659	Mixta	Erwiniaceae	ほぼ完全クラスター型	188	P: proteome WP_275556683.1
+WP_215848554.1	Candidatus Pantoea bituminis	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_215848550.1
+UPI003EBBCF89	Candidatus Pantoea rara	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_292986012.1
+WP_222925828.1	Pantoea alfalfae	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_161735401.1
+WP_427105442.1	Pantoea bangladeshensis	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_427105438.1
+WP_161735409.1	Pantoea citricola	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_161735401.1
+WP_479403243.1	Pantoea folii	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome WP_479400346.1
+WP_397217452.1	Pantoea osteomyelitidis	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_397217446.1
+UPI003DA046F7	Pantoea phyllosphaerae	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MGJ0191438.1
+WP_115758208.1	Pantoea pleuroti	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_031593382.1
+WP_096074187.1	Pantoea septica	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_096074183.1
+UPI001AA818F9	Pantoea sp. 1B4	Pantoea	Erwiniaceae	ほぼ完全クラスター型	175	P: proteome MBN1090889.1
+UPI0005356198	Pantoea sp. 9140	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_033784988.1
+UPI000DA2479A	Pantoea sp. AG1095	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_101761117.1
+UPI00141A4B4B	Pantoea sp. Acro-807	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome NIE71530.1
+UPI001419F053	Pantoea sp. Ap-870	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome NIE51956.1
+UPI001BFF1BC7	Pantoea sp. B270	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBU6519738.1
+UPI0031F5A63A	Pantoea sp. BRR-3P	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_345830379.1
+UPI0011BDCB7B	Pantoea sp. CCBC3-3-1	Pantoea	Erwiniaceae	完全クラスター型	180	P: proteome WP_147197651.1
+UPI0014198431	Pantoea sp. Cy-640	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome NIG13957.1
+UPI001C97D936	Pantoea sp. DY-15	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBY4888579.1
+UPI001C96F209	Pantoea sp. DY-17	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBY4952616.1
+UPI001C94F2C7	Pantoea sp. DY-5	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBY4839742.1
+UPI0024B60056	Pantoea sp. EA-12	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome MDI9219630.1
+UPI0024B567E0	Pantoea sp. EABMAA-21	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome MDI9278717.1
+UPI003CF3D081	Pantoea sp. EEL5	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MGC6657111.1
+UPI00142D7992	Pantoea sp. EKM10T	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_022624706.1
+UPI003CF7D8CE	Pantoea sp. FN0302	Pantoea	Erwiniaceae	完全クラスター型	190	P: proteome MGD8108382.1
+UPI003CF16C4E	Pantoea sp. FN0305	Pantoea	Erwiniaceae	完全クラスター型	190	P: proteome MGD8206309.1
+UPI003CE7431E	Pantoea sp. FN0307	Pantoea	Erwiniaceae	完全クラスター型	190	P: proteome MGD8165032.1
+UPI003D16F193	Pantoea sp. FN060301	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_428945343.1
+UPI000BC57199	Pantoea sp. GL120224-02	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome WP_058962012.1
+UPI0002711E06	Pantoea sp. GM01	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_007889748.1
+UPI001C2F2F36	Pantoea sp. GbtcB22	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_101761117.1
+UPI002FFF3558	Pantoea sp. Haah2121	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_010247467.1
+UPI0022378591	Pantoea sp. JK	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MCW6033685.1
+UPI00221E5079	Pantoea sp. JV6	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MCW0973625.1
+UPI0022AEE43B	Pantoea sp. LMR881	Pantoea	Erwiniaceae	ほぼ完全クラスター型	172	P: proteome MCZ4057854.1
+UPI0024B9AB4A	Pantoea sp. Lij88	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_283544700.1
+UPI003EB9BDC3	Pantoea sp. Lu_F5_004	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_031593382.1
+UPI0031833A0D	Pantoea sp. MBD-2R	Pantoea	Erwiniaceae	完全クラスター型	180	P: proteome WP_342755419.1
+UPI0012327098	Pantoea sp. M_9	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_065647494.1
+UPI003CFF70A5	Pantoea sp. NSTU24	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MGD9427183.1
+UPI001CBCC99A	Pantoea sp. OVA07A	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_010247467.1
+UPI00177D3271	Pantoea sp. PNT01	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MBD9553148.1
+UPI0017817426	Pantoea sp. PNT03	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome MBD9660080.1
+UPI0010A7A19E	Pantoea sp. R102	Pantoea	Erwiniaceae	完全クラスター型	0	no sequence (crtZ_status=Dfrag)
+UPI003AEE1D9C	Pantoea sp. R13S299	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MFW0700080.1
+UPI0022208E78	Pantoea sp. RG18	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MCW0938884.1
+UPI000D360B98	Pantoea sp. RIT413	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_040113672.1
+UPI002B21A57B	Pantoea sp. S18	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_154156598.1
+UPI001909CAAA	Pantoea sp. S61	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome MBK0125700.1
+UPI0026F13085	Pantoea sp. SIMBA_079	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_065647494.1
+UPI002156F8ED	Pantoea sp. SOD02	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_008108032.1
+UPI0024530C5F	Pantoea sp. SS70	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_210080072.1
+UPI001322DC64	Pantoea sp. Seng	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome MXP54899.1
+UPI001354268B	Pantoea sp. Taur	Pantoea	Erwiniaceae	完全クラスター型	176	P: proteome MXP57077.1
+UPI0035690E5A	Pantoea sp. WEP	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_022547228.1
+UPI0024135337	Pantoea sp. X85	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_101761117.1
+UPI0021A85797	Pantoea sp. XY16	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome MCT2418155.1
+UPI00117D0A5A	Pantoea sp. paga	Pantoea	Erwiniaceae	完全クラスター型	175	P: proteome WP_031593382.1
+UPI0036D25F8B	Pantoea sp. sgz302252	Pantoea	Erwiniaceae	完全クラスター型	181	P: proteome WP_380178698.1
+UPI001030D0A2	[Erwinia] mediterraneensis	Pantoea	Erwiniaceae	完全クラスター型	177	P: proteome WP_130835856.1
+WP_071432229.1	Rosenbergiella collisarenosi	Rosenbergiella	Erwiniaceae	完全クラスター型	168	P: proteome WP_071432217.1
+UPI0006647A84	Rosenbergiella epipactidis	Rosenbergiella	Erwiniaceae	完全クラスター型	176	P: proteome KMV69350.1
+WP_241646143.1	Rosenbergiella metrosideri	Rosenbergiella	Erwiniaceae	完全クラスター型	176	P: proteome WP_241646139.1
+UPI002FC81E3A	Rouxiella sp. T17	Rouxiella	Yersiniaceae	完全クラスター型	178	P: proteome WP_332733964.1
+WP_129472336.1	Pseudoxanthomonas composti	Pseudoxanthomonas	Lysobacteraceae	完全クラスター型	176	P: proteome WP_129472332.1
+WP_191768544.1	Stenotrophomonas lacuserhaii	Stenotrophomonas	Lysobacteraceae	完全クラスター型	150	P: proteome WP_225211838.1
+WP_445212332.1	Billgrantia hypersalina	Billgrantia	Halomonadaceae	完全クラスター型	183	P: proteome WP_445212328.1
+WP_111413571.1	Billgrantia lactosivorans	Billgrantia	Halomonadaceae	完全クラスター型	183	P: proteome WP_111413567.1
+UPI003DA52A11	Billgrantia sp. C5P2	Billgrantia	Halomonadaceae	完全クラスター型	183	P: proteome WP_434231842.1
+WP_183325278.1	Halomonas cerina	Halomonas	Halomonadaceae	完全クラスター型	170	P: proteome WP_183325286.1
+WP_459866948.1	Halomonas shantousis	Halomonas	Halomonadaceae	完全クラスター型	169	P: proteome WP_459866930.1
+UPI0020A10DE2	Halomonas sp. 707D4	Halomonas	Halomonadaceae	判定不能	155	P: proteome MCP1328695.1
+UPI00209C7363	Halomonas sp. 707D7	Halomonas	Halomonadaceae	完全クラスター型	182	P: proteome MCP1314839.1
+UPI0021E36321	Halomonas sp. GD1P12	Halomonas	Halomonadaceae	完全クラスター型	179	P: proteome WP_263586183.1
+UPI003793FA94	Halomonas sp. HMF6819	Halomonas	Halomonadaceae	完全クラスター型	179	P: proteome MFI0472342.1
+UPI0037457B04	Halomonas sp. HNIBRBA4712	Halomonas	Halomonadaceae	完全クラスター型	181	P: proteome MFG6665935.1
+UPI0028988034	Halomonas sp. PAMB 3232	Halomonas	Halomonadaceae	完全クラスター型	179	P: proteome WP_263586183.1
+UPI00289E4373	Halomonas sp. PAMB 3264	Halomonas	Halomonadaceae	完全クラスター型	179	P: proteome WP_311958631.1
+WP_043529730.1	Litchfieldella xinjiangensis	Litchfieldella	Halomonadaceae	完全クラスター型	183	P: proteome WP_043529721.1
+WP_106476893.1	Phytohalomonas tamaricis	Phytohalomonas	Halomonadaceae	crtX単独型	160	P: proteome WP_106475587.1
+WP_147182764.1	Pistricoccus aurantiacus	Pistricoccus	Halomonadaceae	完全クラスター型	162	P: proteome WP_147182768.1
+WP_110687723.1	Salinicola aestuarinus	Salinicola	Halomonadaceae	完全クラスター型	175	P: proteome WP_245391871.1
+WP_251979126.1	Salinicola avicenniae	Salinicola	Halomonadaceae	完全クラスター型	175	P: proteome WP_251979122.1
+WP_110669151.1	Salinicola halophilus	Salinicola	Halomonadaceae	完全クラスター型	175	P: proteome WP_110669259.1
+WP_189446108.1	Salinicola rhizosphaerae	Salinicola	Halomonadaceae	完全クラスター型	186	P: proteome WP_229809201.1
+WP_110635334.1	Salinicola salarius	Salinicola	Halomonadaceae	完全クラスター型	175	P: proteome WP_244179930.1
+WP_447957190.1	Vreelandella halophytica	Vreelandella	Halomonadaceae	完全クラスター型	181	P: proteome WP_447957186.1
+WP_447527792.1	Vreelandella mediterranea	Vreelandella	Halomonadaceae	完全クラスター型	181	P: proteome WP_447527788.1
+WP_447555309.1	Vreelandella xerophytica	Vreelandella	Halomonadaceae	完全クラスター型	181	P: proteome WP_447555305.1
+UPI00035E2162	Vreelandella zhanjiangensis	Vreelandella	Halomonadaceae	完全クラスター型	175	P: proteome WP_018918802.1
+WP_160418965.1	Vreelandella zhuhanensis	Vreelandella	Halomonadaceae	完全クラスター型	170	P: proteome WP_160418961.1
+WP_376948816.1	Azorhizophilus paspali	Azorhizophilus	Pseudomonadaceae	完全クラスター型	172	P: proteome WP_376948824.1
+WP_152389290.1	Azotobacter salinestris	Azotobacter	Pseudomonadaceae	完全クラスター型	172	P: proteome WP_152389286.1
+WP_188636791.1	Halopseudomonas pertucinogena	Halopseudomonas	Pseudomonadaceae	完全クラスター型	173	P: proteome WP_188636795.1
+WP_092369422.1	Phytopseudomonas seleniipraecipitans	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_092369432.1
+WP_084303261.1	Pseudomonas flavescens	Phytopseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_084303264.1
+WP_133859454.1	Pseudomonas aestiva	Pseudomonas	Pseudomonadaceae	完全クラスター型	159	P: proteome WP_347884121.1
+WP_420763614.1	Pseudomonas algeriensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_420763618.1
+WP_483831416.1	Pseudomonas artemisiae	Pseudomonas	Pseudomonadaceae	完全クラスター型	159	P: proteome WP_483831420.1
+UPI00090EE798	Pseudomonas asturiensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_073162091.1
+WP_188865775.1	Pseudomonas asuensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	165	P: proteome WP_188865770.1
+WP_169375018.1	Pseudomonas azadiae	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_169375014.1
+WP_338546534.1	Pseudomonas benzopyrenica	Pseudomonas	Pseudomonadaceae	完全クラスター型	159	P: proteome WP_338547385.1
+WP_110951263.1	Pseudomonas bohemica	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_110951476.1
+WP_304485336.1	Pseudomonas boreofloridensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_039577343.1
+WP_231654335.1	Pseudomonas californiensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_231654332.1
+WP_458984085.1	Pseudomonas cistanchae	Pseudomonas	Pseudomonadaceae	完全クラスター型	192	P: proteome WP_458984089.1
+WP_145143001.1	Pseudomonas duriflava	Pseudomonas	Pseudomonadaceae	完全クラスター型	182	P: proteome WP_145142988.1
+WP_280307006.1	Pseudomonas flavocrustae	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_273861115.1
+WP_322463695.1	Pseudomonas gebzensis	Pseudomonas	Pseudomonadaceae	ほぼ完全クラスター型	186	P: proteome WP_322463692.1
+UPI0015E3F3E2	Pseudomonas japonica	Pseudomonas	Pseudomonadaceae	完全クラスター型	177	P: proteome MBA1245139.1
+WP_243247522.1	Pseudomonas maioricensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_243247518.1
+UPI0005916C79	Pseudomonas massiliensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	160	P: proteome WP_040263133.1
+UPI001CC0A2A2	Pseudomonas nanhaiensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	176	P: proteome WP_223654402.1
+WP_109513608.1	Pseudomonas ovata	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_056837362.1
+WP_237253163.1	Pseudomonas petrae	Pseudomonas	Pseudomonadaceae	完全クラスター型	181	P: proteome WP_237253232.1
+WP_413047528.1	Pseudomonas phoenicis	Pseudomonas	Pseudomonadaceae	ほぼ完全クラスター型	186	P: proteome WP_413047531.1
+UPI0012392E1C	Pseudomonas profundi	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_150299698.1
+WP_058787330.1	Pseudomonas rhizoryzae	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_081320073.1
+UPI00123C0106	Pseudomonas saliphila	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_150302987.1
+UPI0004ED7C47	Pseudomonas saudimassiliensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	173	P: proteome CEA03719.1
+WP_037023996.1	Pseudomonas saudiphocaensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_037023990.1
+WP_447734321.1	Pseudomonas shirazensis	Pseudomonas	Pseudomonadaceae	ほぼ完全クラスター型	178	P: proteome WP_101319132.1
+WP_122097853.1	Pseudomonas songnenensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	161	P: proteome WP_122097856.1
+UPI0011AD80E1	Pseudomonas sp. AG1028	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_147175711.1
+UPI00177FDAF9	Pseudomonas sp. CFBP 13602	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD8827548.1
+UPI0017864471	Pseudomonas sp. CFBP 13710	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD8730402.1
+UPI00177E8734	Pseudomonas sp. CFBP 13719	Pseudomonas	Pseudomonadaceae	完全クラスター型	189	P: proteome MBD8682924.1
+UPI00178610C2	Pseudomonas sp. CFBP 13727	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD8625046.1
+UPI001780608E	Pseudomonas sp. CFBP 8758	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD8594856.1
+UPI0017866B6D	Pseudomonas sp. CFBP 8771	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD8602881.1
+UPI002363A220	Pseudomonas sp. CNPSo 3701	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MDD1507516.1
+UPI003CF47F9F	Pseudomonas sp. DC3200b2	Pseudomonas	Pseudomonadaceae	完全クラスター型	160	P: proteome WP_426199204.1
+UPI00280820F8	Pseudomonas sp. G34	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MDQ7987122.1
+UPI001F2C1AAE	Pseudomonas sp. KNUC1026	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_236359347.1
+UPI002553C297	Pseudomonas sp. ME-P-057	Pseudomonas	Pseudomonadaceae	判定不能	0	no sequence (crtZ_status=A)
+UPI0032EC7F74	Pseudomonas sp. MGal98	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MER0042632.1
+UPI001CEE01D0	Pseudomonas sp. MM211	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_225832338.1
+UPI0013A76C38	Pseudomonas sp. OIL-1	Pseudomonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_150299698.1
+UPI0017877B04	Pseudomonas sp. PDM11	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD9397759.1
+UPI00178452C0	Pseudomonas sp. PDM12	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBD9656433.1
+UPI00249A0014	Pseudomonas sp. PS01301	Pseudomonas	Pseudomonadaceae	完全クラスター型	189	P: proteome WP_082223600.1
+UPI003392E57E	Pseudomonas sp. PvP001	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MET3717804.1
+UPI0021DAB178	Pseudomonas sp. RIT-PI-S	Pseudomonas	Pseudomonadaceae	完全クラスター型	159	P: proteome WP_263263399.1
+UPI001913F821	Pseudomonas sp. S36	Pseudomonas	Pseudomonadaceae	完全クラスター型	183	P: proteome MBK4989982.1
+UPI0004BA3714	Pseudomonas sp. URMO17WK12:I4	Pseudomonas	Pseudomonadaceae	判定不能	0	no sequence (crtZ_status=A)
+UPI001C46B225	Pseudomonas sp. sia0905	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome MBV7562765.1
+WP_186553249.1	Pseudomonas urmiensis	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_186553253.1
+WP_243604121.1	Stutzerimonas marianensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	175	P: proteome WP_243604117.1
+WP_138406892.1	Stutzerimonas nosocomialis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	173	P: proteome WP_138406888.1
+WP_386360964.1	Stutzerimonas tarimensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	171	P: proteome WP_386360956.1
+WP_448258904.1	Stutzerimonas tianxiuensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_448258911.1
+WP_120994739.1	Stutzerimonas urumqiensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	167	P: proteome WP_120994735.1
+WP_122163577.1	Stutzerimonas zhaodongensis	Stutzerimonas	Pseudomonadaceae	完全クラスター型	177	P: proteome WP_122163581.1
+WP_058776106.1	gamma proteobacterium	未分類	未分類	完全クラスター型	177	P: proteome WP_150360333.1
+WP_181131912.1	Pseudomonas capeferrum	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_181131908.1
+WP_181107112.1	Pseudomonas plecoglossicida	Pseudomonas	Pseudomonadaceae	完全クラスター型	178	P: proteome WP_181107118.1
+WP_210272665.1	Chthonobacter rhizosphaerae	Chthonobacter	Pleomorphomonadaceae	完全クラスター型	164	P: proteome WP_181706668.1
