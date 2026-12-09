@@ -1,0 +1,20 @@
+{
+ "op_n": 298,
+ "op_fails": {
+  "region_too_short": 6
+ },
+ "op_head_tags": {
+  "idi(prod)": 29,
+  "crtE(prod)": 78,
+  "fni(prod)": 47,
+  "fni": 108,
+  "crte": 12,
+  "idi": 1,
+  "crty": 23
+ },
+ "op_pos_consistency": {
+  "identical": 165,
+  "different": 0,
+  "no_match": 133
+ }
+}
