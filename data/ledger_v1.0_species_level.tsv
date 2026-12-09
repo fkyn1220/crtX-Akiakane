@@ -1,0 +1,596 @@
+species	taxon_group	family	genus	accession	length_aa	hmm_bits	identity_vs_akiakane	context	cluster_type_screen2	verdict_before_v1.0	verdict_v1.0	note
+Leminorella grimontii	Gammaproteobacteria	Budviciaceae	Leminorella	VFS56301.1	402	36.5	23.3% / 5e-06	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Leminorella richardii	Gammaproteobacteria	Budviciaceae	Leminorella	SQI36149.1	402	35.8	24.3% / 8e-08	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Atlantibacter hermannii	Gammaproteobacteria	Enterobacteriaceae	Atlantibacter	VDZ73934.1	422	492.7	44.4% / 4e-94	C30型文脈（近傍: crtM, crtN）／近傍に別のcrtX様CDSあり	Akiakane型（crtZ分離）	候補	候補	screen4精査済み: 30アセンブリの株レベル再検索でも最大495.5 bitsで確実域(>=500)に届かず候補のまま。文脈はscreen2仲裁でC40クラスター(Akiakane型)と確定
+Cronobacter condimenti	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	ALB64063.1	423	717.5	53.0% / 7e-139	未確認	Akiakane型（crtZ分離）	確実	確実	
+Cronobacter dublinensis	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	ALB68152.1	424	723.0	53.4% / 9e-137	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Cronobacter malonaticus	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	ALX77279.1	424	721.1	51.8% / 1e-133	未確認	完全クラスター型	確実	確実	
+Cronobacter muytjensii	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	ALB69421.1	424	722.2	52.9% / 1e-136	未確認	完全クラスター型	確実	確実	
+Cronobacter sakazakii	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	PQX74685.1	384	676.4	53.4% / 2e-127	±6 CDS以内にcrt遺伝子なし	部分クラスター型	確実	確実	
+Cronobacter turicensis	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	CBA33697.1	424	721.2	51.3% / 2e-130	未確認	Akiakane型（crtZ分離）	確実	確実	
+Cronobacter universalis	Gammaproteobacteria	Enterobacteriaceae	Cronobacter	STD15021.1	424	722.0	51.4% / 4e-125	未確認	C30文脈型	確実	確実	クラスター型はC30文脈型(未確定)のまま台帳に残す(screen2仲裁不能、screen4でも確定できず)。crtX自体の判定は確実
+Enterobacter cancerogenus	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	KGT86042.1	423	629.5	45.2% / 3e-113	未確認	部分クラスター型	確実	確実	
+Enterobacter cloacae	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	A0ABP2ZIV4	421	676.4	49.5% / 5e-131	クラスター内（近傍: crtI）	Akiakane型（crtZ分離）	確実	確実	
+Enterobacter kobei	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	OLR19596.1	421	726.9	51.2% / 4e-135	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Enterobacter sp. kpr-6	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	SFR11360.1	413	543.3	44.5% / 4e-100	未確認	Akiakane型（crtZ分離）	確実	確実	
+Escherichia coli	Gammaproteobacteria	Enterobacteriaceae	Escherichia	STE17492.1	402	42.4	23.3% / 3e-08	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Escherichia sp. ESNIH1	Gammaproteobacteria	Enterobacteriaceae	Escherichia	POU04019.1	413	550.7	45.9% / 1e-98	クラスター内（近傍: crtY）	完全クラスター型	確実	確実	
+Franconibacter daqui	Gammaproteobacteria	Enterobacteriaceae	Franconibacter	A0ABV1PK25	419	696.7	53.1% / 4e-131	クラスター内（近傍: crtB, crtY）	Akiakane型（crtZ分離）	確実	確実	
+Franconibacter helveticus	Gammaproteobacteria	Enterobacteriaceae	Franconibacter	CAZ90574.1	443	677.2	50.7% / 3e-119	未確認	完全クラスター型	確実	確実	
+Franconibacter pulveris	Gammaproteobacteria	Enterobacteriaceae	Franconibacter	KMV34607.1	419	697.7	53.7% / 1e-130	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Klebsiella sp. RIT-PI-d	Gammaproteobacteria	Enterobacteriaceae	Klebsiella	KNC08449.1	426	672.9	47.8% / 9e-120	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Kosakonia cowanii	Gammaproteobacteria	Enterobacteriaceae	Kosakonia	AST69143.1	421	681.2	50.5% / 2e-133	クラスター内（近傍: crtY）	完全クラスター型	確実	確実	
+Leclercia adecarboxylata	Gammaproteobacteria	Enterobacteriaceae	Leclercia	UPI002B2F9966	404	586.1	47.3% (vs Akiakane) / 54.0% (vs Pantoea)	近傍に別のcrtX様CDSあり	対象外（screen2）	要検討	確実	screen4確定: UniParcに完全長404aaが存在（screen3提案を確定）
+Leclercia barmai	Gammaproteobacteria	Enterobacteriaceae	Leclercia	A0ABS7RWB7	404	579.8	46.9% / 2e-112	未確認	crtX単独型	確実	確実	
+Leclercia pneumoniae	Gammaproteobacteria	Enterobacteriaceae	Leclercia	A0ABX8K0P2	404	580.8	46.2% / 4e-111	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH1	Gammaproteobacteria	Enterobacteriaceae	Leclercia	AUU86779.1	404	583.4	47.8% / 4e-112	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH2	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POW65811.1	404	583.4	47.8% / 4e-112	±6 CDS以内にcrt遺伝子なし	crtX単独型	確実	確実	
+Leclercia sp. LSNIH3	Gammaproteobacteria	Enterobacteriaceae	Leclercia	AUY40247.1	404	584.2	47.0% / 3e-114	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH4	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POW71511.1	404	584.2	47.0% / 3e-114	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH5	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POV33550.1	404	583.4	47.8% / 4e-112	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH6	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POU78194.1	404	587.3	46.9% / 2e-111	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH7	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POU76243.1	404	587.3	46.9% / 2e-111	未確認	crtX単独型	確実	確実	
+Leclercia sp. LSNIH8	Gammaproteobacteria	Enterobacteriaceae	Leclercia	POW52939.1	404	587.3	46.9% / 2e-111	未確認	crtX単独型	確実	確実	
+Phytobacter massiliensis	Gammaproteobacteria	Enterobacteriaceae	Phytobacter	VYT80889.1	421	700.4	51.8% / 2e-130	クラスター内（近傍: crtB, crtE, crtI）／近傍に別のcrtX様CDSあり	Akiakane型（crtZ分離）	確実	確実	
+Pseudenterobacter timonensis	Gammaproteobacteria	Enterobacteriaceae	Pseudenterobacter	A0ABV4ACG3	417	641.9	49.9% / 9e-119	クラスター内（近傍: crtB, crtY）	Akiakane型（crtZ分離）	確実	確実	
+Pseudescherichia vulneris	Gammaproteobacteria	Enterobacteriaceae	Pseudescherichia	STQ61412.1	413	544.3	45.5% / 2e-97	C30型文脈（近傍: crtM, crtN）／近傍に別のcrtX様CDSあり	Akiakane型（crtZ分離）	確実	確実	
+Siccibacter turicensis	Gammaproteobacteria	Enterobacteriaceae	Siccibacter	PSN09739.1	421	491.5	44.6% / 1e-91	±6 CDS以内にcrt遺伝子なし	crtX単独型	候補	候補	screen4精査済み: 20アセンブリ再検索で最大494.6 bits、候補のまま
+Superficieibacter electus	Gammaproteobacteria	Enterobacteriaceae	Superficieibacter	POP49411.1	429	674.7	47.1% / 8e-122	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Enterobacteriaceae bacterium DC260	Gammaproteobacteria	Enterobacteriaceae	未分類	AAZ73128.1	425	651.0	46.6% / 3e-118	未確認	完全クラスター型	確実	確実	
+Enterobacteriaceae bacterium DC413	Gammaproteobacteria	Enterobacteriaceae	未分類	AAZ73147.1	429	701.3	50.9% / 2e-132	未確認	完全クラスター型	確実	確実	
+Enterobacteriaceae bacterium DC416	Gammaproteobacteria	Enterobacteriaceae	未分類	AAZ73140.1	425	654.6	47.9% / 2e-121	未確認	完全クラスター型	確実	確実	
+Duffyella gerundensis	Gammaproteobacteria	Erwiniaceae	Duffyella	UCB32635.1	424	731.4	56.6% / 2e-155	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	ほぼ完全クラスター型	確実	確実	
+Erwinia aeris	Gammaproteobacteria	Erwiniaceae	Erwinia	A0ABV4E3D1	423	722.6	52.1% / 4e-136	クラスター内（近傍: crtB, crtY）	Akiakane型（crtZ分離）	確実	確実	
+Erwinia plantamica	Gammaproteobacteria	Erwiniaceae	Erwinia	A0ABW7CHT4	423	722.1	52.1% / 7e-136	クラスター内（近傍: crtB）	Akiakane型（crtZ分離）	確実	確実	
+Erwinia pyri	Gammaproteobacteria	Erwiniaceae	Erwinia	A0AA50DH37	422	696.4	48.5% / 3e-124	未確認	Akiakane型（crtZ分離）	確実	確実	
+Mixta calida	Gammaproteobacteria	Erwiniaceae	Mixta	KAF0858414.1	421	733.1	52.1% / 3e-131	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Mixta gaviniae	Gammaproteobacteria	Erwiniaceae	Mixta	AUX92180.1	421	728.7	51.7% / 3e-124	未確認	完全クラスター型	確実	確実	
+Mixta intestinalis	Gammaproteobacteria	Erwiniaceae	Mixta	QHM73849.1	422	729.6	51.4% / 5e-132	未確認	Akiakane型（crtZ分離）	確実	確実	
+Mixta tenebrionis	Gammaproteobacteria	Erwiniaceae	Mixta	A0A506VF87	422	711.6	52.1% / 7e-128	未確認	ほぼ完全クラスター型	確実	確実	
+Mixta theicola	Gammaproteobacteria	Erwiniaceae	Mixta	QHM76864.1	422	711.6	52.1% / 3e-127	クラスター内（近傍: crtB, crtE, crtI）／近傍に別のcrtX様CDSあり	Akiakane型（crtZ分離）	確実	確実	
+Candidatus Pantoea alvi	Gammaproteobacteria	Erwiniaceae	Pantoea	POW55325.1	429	703.3	50.9% / 2e-131	未確認	完全クラスター型	確実	確実	
+Candidatus Pantoea communis	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABX0RPD4	423	628.8	44.2% / 1e-110	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea deserta	Gammaproteobacteria	Erwiniaceae	Pantoea	A0A3N4NKL1	429	700.8	50.1% / 3e-132	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea floridensis	Gammaproteobacteria	Erwiniaceae	Pantoea	A0A286DPG1	425	646.2	46.5% / 2e-118	未確認	Akiakane型（crtZ分離）	確実	確実	
+Candidatus Pantoea formicae	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABX0QV54	423	631.3	45.7% / 2e-118	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea gossypiicola	Gammaproteobacteria	Erwiniaceae	Pantoea	A0AB34CMP4	431	724.9	46.0% / 5e-118	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea multigeneris	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABX0RKE8	423	604.5	51.7% / 9e-117	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea soli	Gammaproteobacteria	Erwiniaceae	Pantoea	A0A518XIY2	425	645.1	47.3% / 8e-122	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Pantoea symbiotica	Gammaproteobacteria	Erwiniaceae	Pantoea	A0A1I3Z463	425	647.8	45.5% / 4e-116	未確認	Akiakane型（crtZ分離）	確実	確実	
+Candidatus Pantoea varia	Gammaproteobacteria	Erwiniaceae	Pantoea	SFO06972.1	431	726.0	46.5% / 4e-116	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea agglomerans	Gammaproteobacteria	Erwiniaceae	Pantoea	AAA21261.1	431	720.1	48.3% / 8e-126	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea alhagi	Gammaproteobacteria	Erwiniaceae	Pantoea	ARJ41356.1	421	716.4	50.9% / 9e-128	未確認	完全クラスター型	確実	確実	
+Pantoea allii	Gammaproteobacteria	Erwiniaceae	Pantoea	RKT90593.1	431	732.3	48.3% / 9e-130	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea ananatis	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH30779.1	431	727.2	49.1% / 7e-130	未確認	完全クラスター型	確実	確実	
+Pantoea anthophila	Gammaproteobacteria	Erwiniaceae	Pantoea	KKB03162.1	430	733.7	46.5% / 7e-117	未確認	完全クラスター型	確実	確実	
+Pantoea brenneri	Gammaproteobacteria	Erwiniaceae	Pantoea	VXC62996.1	430	724.4	47.8% / 1e-118	未確認	完全クラスター型	確実	確実	
+Pantoea conspicua	Gammaproteobacteria	Erwiniaceae	Pantoea	ORM55917.1	430	732.9	49.1% / 1e-118	未確認	完全クラスター型	確実	確実	
+Pantoea deleyi	Gammaproteobacteria	Erwiniaceae	Pantoea	A0A506QH67	431	727.4	46.7% / 1e-108	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea dispersa	Gammaproteobacteria	Erwiniaceae	Pantoea	KTR98259.1	425	656.1	47.9% / 1e-121	未確認	完全クラスター型	確実	確実	
+Pantoea endophytica	Gammaproteobacteria	Erwiniaceae	Pantoea	PLR25773.1	425	646.9	47.4% / 5e-121	未確認	完全クラスター型	確実	確実	
+Pantoea eucalypti	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABY2ZJR7	431	728.9	46.6% / 1e-114	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea eucrina	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABS1Z5G1	425	644.8	47.1% / 1e-115	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea graminicola	Gammaproteobacteria	Erwiniaceae	Pantoea	PZL95682.1	431	733.6	46.7% / 6e-113	未確認	完全クラスター型	確実	確実	
+Pantoea latae	Gammaproteobacteria	Erwiniaceae	Pantoea	OQP30621.1	429	696.2	50.8% / 2e-129	未確認	完全クラスター型	確実	確実	
+Pantoea leporis	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABV2DZD0	425	647.0	47.4% / 3e-121	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea nemavictus	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABU8Q1C3	425	647.3	47.4% / 2e-122	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea phosphatilytica	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ACS9WJU8	431	729.2	46.4% / 3e-111	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea phytostimulans	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ACH3NDJ7	435	721.5	48.7% / 2e-111	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea piersonii	Gammaproteobacteria	Erwiniaceae	Pantoea	A0AAJ5UC21	429	695.1	49.6% / 3e-129	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea rodasii	Gammaproteobacteria	Erwiniaceae	Pantoea	PJZ07563.1	423	637.6	46.2% / 2e-116	未確認	完全クラスター型	確実	確実	
+Pantoea rwandensis	Gammaproteobacteria	Erwiniaceae	Pantoea	ORM70154.1	423	630.1	45.4% / 2e-117	未確認	完全クラスター型	確実	確実	
+Pantoea sp. AG702	Gammaproteobacteria	Erwiniaceae	Pantoea	PWW14062.1	431	732.8	48.3% / 5e-130	未確認	部分クラスター型	確実	確実	
+Pantoea sp. AMG 501	Gammaproteobacteria	Erwiniaceae	Pantoea	OWY75477.1	431	732.3	48.3% / 9e-130	未確認	完全クラスター型	確実	確実	
+Pantoea sp. ARC270	Gammaproteobacteria	Erwiniaceae	Pantoea	PZL89959.1	430	732.9	46.2% / 7e-117	未確認	完全クラスター型	確実	確実	
+Pantoea sp. AV62	Gammaproteobacteria	Erwiniaceae	Pantoea	OXM20242.1	430	722.7	47.5% / 1e-118	未確認	完全クラスター型	確実	確実	
+Pantoea sp. Ae16	Gammaproteobacteria	Erwiniaceae	Pantoea	OIX98283.1	425	642.5	47.1% / 7e-115	未確認	完全クラスター型	確実	確実	
+Pantoea sp. BL1	Gammaproteobacteria	Erwiniaceae	Pantoea	KJV45524.1	423	625.6	46.9% / 2e-113	未確認	完全クラスター型	確実	確実	
+Pantoea sp. C1B1Y	Gammaproteobacteria	Erwiniaceae	Pantoea	ABE77351.1	431	725.9	46.6% / 1e-117	未確認	完全クラスター型	確実	確実	
+Pantoea sp. CFSAN033090	Gammaproteobacteria	Erwiniaceae	Pantoea	KOA70011.1	431	730.1	46.8% / 3e-119	未確認	完全クラスター型	確実	確実	
+Pantoea sp. FDAARGOS_194	Gammaproteobacteria	Erwiniaceae	Pantoea	PNK70296.1	429	706.2	51.2% / 7e-129	未確認	完全クラスター型	確実	確実	
+Pantoea sp. ICBG 1758	Gammaproteobacteria	Erwiniaceae	Pantoea	PPC62160.1	425	642.5	47.1% / 7e-115	未確認	完全クラスター型	確実	確実	
+Pantoea sp. ICBG 828	Gammaproteobacteria	Erwiniaceae	Pantoea	PPC69419.1	425	656.6	47.7% / 2e-119	未確認	完全クラスター型	確実	確実	
+Pantoea sp. ICBG 985	Gammaproteobacteria	Erwiniaceae	Pantoea	PPC71745.1	425	657.1	47.2% / 1e-118	未確認	完全クラスター型	確実	確実	
+Pantoea sp. JKS000250	Gammaproteobacteria	Erwiniaceae	Pantoea	PXW15555.1	431	725.7	46.6% / 7e-119	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea sp. Nvir	Gammaproteobacteria	Erwiniaceae	Pantoea	CAK6500851.1	429	703.3	50.9% / 2e-131	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea sp. OXWO6B1	Gammaproteobacteria	Erwiniaceae	Pantoea	OAE03913.1	431	725.0	48.3% / 2e-126	未確認	完全クラスター型	確実	確実	
+Pantoea sp. PNA 03-3	Gammaproteobacteria	Erwiniaceae	Pantoea	PXV74150.1	431	728.6	48.6% / 2e-125	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea sp. PNA 14-12	Gammaproteobacteria	Erwiniaceae	Pantoea	TDS67796.1	431	728.6	48.6% / 2e-125	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea sp. PSNIH1	Gammaproteobacteria	Erwiniaceae	Pantoea	AJA71152.1	425	644.8	47.1% / 4e-115	未確認	完全クラスター型	確実	確実	
+Pantoea sp. PSNIH2	Gammaproteobacteria	Erwiniaceae	Pantoea	AIX75037.1	421	734.2	52.4% / 2e-131	未確認	完全クラスター型	確実	確実	
+Pantoea sp. PSNIH3	Gammaproteobacteria	Erwiniaceae	Pantoea	POY65699.1	421	734.2	52.4% / 2e-131	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. PSNIH4	Gammaproteobacteria	Erwiniaceae	Pantoea	POU70319.1	421	734.2	52.4% / 2e-131	クラスター内（近傍: crtY）	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. PSNIH5	Gammaproteobacteria	Erwiniaceae	Pantoea	POU41207.1	421	734.2	52.4% / 2e-131	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. RIT-PI-b	Gammaproteobacteria	Erwiniaceae	Pantoea	KNC05528.1	425	651.2	47.6% / 2e-122	未確認	完全クラスター型	確実	確実	
+Pantoea sp. SGAir0175	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH80563.1	425	657.4	47.9% / 5e-122	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. SGAir0180	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH70789.1	431	725.9	48.9% / 1e-124	未確認	完全クラスター型	確実	確実	
+Pantoea sp. SGAir0183	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH66216.1	431	725.3	48.9% / 7e-125	未確認	完全クラスター型	確実	確実	
+Pantoea sp. SGAir0184	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH61799.1	425	656.0	47.7% / 4e-121	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. SGAir0215	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH51269.1	431	727.1	48.9% / 3e-124	未確認	ほぼ完全クラスター型	確実	確実	
+Pantoea sp. SGAir0418	Gammaproteobacteria	Erwiniaceae	Pantoea	XIH04511.1	425	654.8	47.9% / 7e-122	未確認	完全クラスター型	確実	確実	
+Pantoea sp. SJZ147	Gammaproteobacteria	Erwiniaceae	Pantoea	TWD38332.1	431	729.4	48.1% / 3e-126	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea sp. SM3	Gammaproteobacteria	Erwiniaceae	Pantoea	KJV28201.1	423	624.8	46.9% / 3e-113	未確認	完全クラスター型	確実	確実	
+Pantoea sp. VS1	Gammaproteobacteria	Erwiniaceae	Pantoea	OWS74288.1	425	654.3	47.2% / 2e-118	未確認	完全クラスター型	確実	確実	
+Pantoea stewartii	Gammaproteobacteria	Erwiniaceae	Pantoea	ARF52664.1	431	729.0	49.2% / 9e-126	未確認	完全クラスター型	確実	確実	
+Pantoea trifolii	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABT1VRD0	425	639.3	45.5% / 3e-115	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pantoea vagans	Gammaproteobacteria	Erwiniaceae	Pantoea	AWP34749.1	431	729.9	46.8% / 4e-115	未確認	完全クラスター型	確実	確実	
+Pantoea wallisii	Gammaproteobacteria	Erwiniaceae	Pantoea	ORM73339.1	424	640.8	46.9% / 9e-109	未確認	完全クラスター型	確実	確実	
+[Curtobacterium] plantarum	Gammaproteobacteria	Erwiniaceae	Pantoea	A0ABT9T8V1	431	731.4	46.8% / 2e-118	未確認	Akiakane型（crtZ分離）	確実	確実	
+Rosenbergiella australiborealis	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	A0ABS5T484	426	625.2	44.8% / 2e-121	クラスター内（近傍: crtY）	ほぼ完全クラスター型	確実	確実	
+Rosenbergiella gaditana	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	A0ABS5SXS9	428	620.3	44.0% / 9e-116	未確認	ほぼ完全クラスター型	確実	確実	
+Rosenbergiella nectarea	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	SEQ33285.1	426	629.7	45.5% / 1e-121	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Tatumella sp. OPLPL6	Gammaproteobacteria	Erwiniaceae	Tatumella	PIJ45581.1	426	620.6	44.6% / 3e-116	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Chimaeribacter arupi	Gammaproteobacteria	Yersiniaceae	Chimaeribacter	PLR54309.1	427	733.6	54.0% / 1e-143	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Chimaeribacter californicus	Gammaproteobacteria	Yersiniaceae	Chimaeribacter	PLR38752.1	427	736.5	52.9% / 1e-142	クラスター内（近傍: crtY）	完全クラスター型	確実	確実	
+Chimaeribacter coloradensis	Gammaproteobacteria	Yersiniaceae	Chimaeribacter	PLR39353.1	425	733.4	52.8% / 6e-136	未確認	完全クラスター型	確実	確実	
+Nissabacter archeti	Gammaproteobacteria	Yersiniaceae	Nissabacter	A0ABS5JEK7	427	734.0	54.0% / 3e-144	クラスター内（近傍: crtY）	Akiakane型（crtZ分離）	確実	確実	
+Nissabacter sp. SGAir0207	Gammaproteobacteria	Yersiniaceae	Nissabacter	QCR35664.1	426	721.6	51.9% / 5e-136	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Rouxiella chamberiensis	Gammaproteobacteria	Yersiniaceae	Rouxiella	A0ABY7HSS9	425	714.5	51.0% / 1e-135	クラスター内（近傍: crtY）	Akiakane型（crtZ分離）	確実	確実	
+bacteria symbiont BFo2 of Frankliniella occidentalis	Gammaproteobacteria	未分類	未分類	KYP94099.1	426	619.2	44.1% / 2e-113	未確認	完全クラスター型	確実	確実	
+Azotobacter chroococcum	Gammaproteobacteria	Pseudomonadaceae	Azotobacter	ASL27116.1	427	620.9	49.9% / 3e-121	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	ほぼ完全クラスター型	確実	確実	
+Halopseudomonas xinjiangensis	Gammaproteobacteria	Pseudomonadaceae	Halopseudomonas	A0A1H1Z0C9	427	648.7	54.5% / 5e-146	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Phytopseudomonas argentinensis	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	A0A1I3NLI5	423	718.3	59.7% / 8e-173	未確認	Akiakane型（crtZ分離）	確実	確実	
+Phytopseudomonas flavescens	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	A0A7Y9XK56	423	710.0	60.0% / 2e-172	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Phytopseudomonas punonensis	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	A0A1M7J389	423	713.9	58.7% / 1e-170	未確認	Akiakane型（crtZ分離）	確実	確実	
+Phytopseudomonas straminea	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	A0A1I1W3Y7	423	712.6	60.1% / 4e-177	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas aeruginosa	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	BAT66258.1	82		ヒットなし (E>10)	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Pseudomonas alabamensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AMA45862.1	426	616.6	57.0% / 2e-153	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas alliivorans	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABS4C3G0	426	700.1	56.0% / 2e-167	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas baltica	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0A7X1KRW7	424	698.5	56.0% / 3e-167	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas cannabina	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_007253232.1	426	695.8	55.6% (vs Akiakane)	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	要検討	確実	screen4確定: 参照ゲノムGCF_016599635.1で完全長426aa検出（screen3提案を確定）
+Pseudomonas cedrina	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	ONH52343.1	424	688.9	55.4% / 5e-163	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas coleopterorum	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABR9BXK6	424	702.5	55.5% / 1e-163	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas cremoricolorata	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AIR90893.1	421	644.8	61.2% / 8e-164	未確認	部分クラスター型	確実	確実	
+Pseudomonas floridensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	ORC62104.1	426	690.2	53.2% / 8e-153	未確認	完全クラスター型	確実	確実	
+Pseudomonas fluorescens	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	VVM79181.1	428	681.5	65.2% / 0.0	未確認	部分クラスター型	確実	確実	
+Pseudomonas fulva	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AVF57799.1	425	653.4	99.1% / 0.0	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	ほぼ完全クラスター型	確実	確実	
+Pseudomonas graminis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OCX24847.1	424	675.3	55.0% / 2e-162	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas kuykendallii	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	PZP23004.1	427	638.8	53.6% / 4e-141	未確認	完全クラスター型	確実	確実	
+Pseudomonas lutea	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABR9A4H9	424	670.4	54.8% / 2e-158	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas luteola	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	SPZ08513.1	425	600.5	51.1% / 2e-127	未確認	C30文脈型	確実	確実	クラスター型はC30文脈型(未確定)のまま台帳に残す(screen2仲裁不能、screen4でも確定できず)。crtX自体の判定は確実
+Pseudomonas marginalis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KTC12227.1	426	697.1	56.5% / 2e-170	未確認	完全クラスター型	確実	確実	
+Pseudomonas matsuisoli	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0A917PRY0	427	634.8	53.3% / 4e-140	未確認	部分クラスター型	確実	確実	
+Pseudomonas oryzihabitans	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_150338429.1	431	509.0	44.0% (vs Akiakane)	未確認	対象外（screen2）	要検討	確実	screen4確定: 参照ゲノムGCF_008693825.1で完全長431aa検出（screen3提案を確定）
+Pseudomonas parafulva	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AQW68451.1	425	651.7	94.4% / 0.0	未確認	ほぼ完全クラスター型	確実	確実	
+Pseudomonas putida	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	POF89159.1	428	679.3	65.4% / 0.0	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas quercus	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABX0YGH5	426	659.0	53.3% / 4e-129	未確認	ほぼ完全クラスター型	確実	確実	
+Pseudomonas reidholzensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	SYX90666.1	426	655.8	65.4% / 4e-174	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas rhizosphaerae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AIS18187.1	424	706.5	55.0% / 3e-163	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp.	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	BBA66854.1	425	649.9	100.0% / 0.0	クラスター内（近傍: crtB, crtI, idi）／近傍に別のcrtX様CDSあり	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. 02C 26	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	AUF96234.1	428	679.8	64.7% / 0.0	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. 10B238	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KJJ64712.1	429	590.6	49.9% / 2e-117	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. 9Ag	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	VXC12535.1	429	596.3	51.3% / 1e-120	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. ACN5	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	PBJ02163.1	424	59.1	22.9% / 3e-08	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Pseudomonas sp. ACN8	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	PBJ17569.1	427	58.7	21.9% / 3e-06	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Pseudomonas sp. Bi70	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	CAH0176538.1	423	719.3	58.7% / 7e-170	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. Choline-3u-10	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	PKG94812.1	429	595.9	49.9% / 2e-120	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. E102	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	YAF60419.1	432	674.6	55.2% / 1e-158	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. EpS/L25	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KUM44765.1	422	506.7	44.2% / 1e-86	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. K35	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OCX98829.1	428	595.9	50.7% / 1e-121	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. Leaf127	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KQQ60042.1	425	691.4	57.4% / 2e-167	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. Leaf129	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KQQ62835.1	424	698.4	55.2% / 2e-163	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. MM227	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	CAI3788810.1	424	704.0	56.2% / 4e-168	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. NZIPFR-PS5	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	PHX38921.1	341	536.7	54.5% / 3e-125	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	要検討	要検討	screen4精査済み: 登録アセンブリは1件のみで完全長が得られず要検討のまま
+Pseudomonas sp. PA1(2017)	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OLU16918.1	423	711.0	59.7% / 3e-170	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. PA15(2017)	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OLU29410.1	423	715.5	59.9% / 8e-172	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. PA27(2017)	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OLU33828.1	423	710.7	60.4% / 2e-172	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. PGPPP4	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	OYT83639.1	431	510.8	44.3% / 3e-93	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. RIT-PI-a	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KNC15972.1	424	695.8	56.4% / 2e-164	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. SCT	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	GCA54299.1	428	604.1	51.9% / 2e-127	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. Snoq117.2	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	SEO52842.1	422	508.9	43.9% / 1e-93	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas sp. TTU2014-105ASC	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KRW66554.1	428	607.4	51.9% / 1e-129	未確認	完全クラスター型	確実	確実	
+Pseudomonas sp. URMO17WK12:I11	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	CRN08096.1	425	653.7	98.6% / 0.0	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas syringae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KFE56476.1	426	651.9	54.5% / 2e-155	未確認	Akiakane型（crtZ分離）	確実	確実	
+Pseudomonas syringae group genomosp. 3	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	KPB71265.1	426	695.8	55.6% / 3e-163	未確認	部分クラスター型	確実	確実	
+Pseudomonas typographi	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABR7Z1D4	427	682.1	51.6% / 5e-134	未確認	ほぼ完全クラスター型	確実	確実	
+Pseudomonas viridiflava	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	A0ABU7ND11	426	700.2	57.0% / 8e-171	未確認	Akiakane型（crtZ分離）	確実	確実	
+Stutzerimonas chloritidismutans	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	ESQ99408.1	428	598.2	51.7% / 5e-124	未確認	Akiakane型（crtZ分離）	確実	確実	
+Stutzerimonas decontaminans	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	AHY41271.1	428	600.4	51.4% / 7e-125	未確認	完全クラスター型	確実	確実	
+Stutzerimonas frequens	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	AWT12574.1	428	603.4	51.9% / 5e-123	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Stutzerimonas kunmingensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	SFJ42247.1	428	602.1	51.5% / 1e-126	未確認	Akiakane型（crtZ分離）	確実	確実	
+Stutzerimonas stutzeri	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	AWM60240.1	428	606.7	52.2% / 4e-129	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Stutzerimonas xanthomarina	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	CEG54859.1	428	606.5	51.7% / 2e-125	未確認	完全クラスター型	確実	確実	
+[Pseudomonas] sp. BICA1-14	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	KJS80883.1	428	601.7	51.2% / 4e-124	未確認	完全クラスター型	確実	確実	
+Thiopseudomonas sp. 4R-3cl	Gammaproteobacteria	Pseudomonadaceae	Thiopseudomonas	TFI05302.1	263		ヒットなし (E>10)	近傍に別のcrtX様CDSあり	対象外（screen2）	偽陽性の疑い	偽陽性の疑い	
+Pseudomonadaceae bacterium SI-3	Gammaproteobacteria	Pseudomonadaceae	未分類	AZZ46951.1	429	594.5	50.5% / 6e-119	未確認	完全クラスター型	確実	確実	
+Pseudomonadales bacterium GWC1_66_9	Gammaproteobacteria	未分類	未分類	OHC13167.1	341	480.3	51.0% / 2e-94	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	要検討	要検討	screen4精査済み: 登録アセンブリは1件のみで完全長が得られず要検討のまま
+Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	Gammaproteobacteria	未分類	未分類	OHC16758.1	428	598.4	50.8% / 2e-121	未確認	完全クラスター型	確実	確実	
+Coralloluteibacterium stylophorae	Gammaproteobacteria	Lysobacteraceae	Coralloluteibacterium	A0A8J7VUR7	426	616.8	53.6% / 2e-129	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Luteimonas chenhongjianii	Gammaproteobacteria	Lysobacteraceae	Luteimonas	ATD67888.1	426	606.1	51.3% / 2e-121	クラスター内（近傍: crtY）	完全クラスター型	確実	確実	
+Stenotrophomonas maltophilia	Gammaproteobacteria	Lysobacteraceae	Stenotrophomonas	KIP87005.1	426	587.4	51.3% / 1e-133	未確認	ほぼ完全クラスター型	確実	確実	
+Stenotrophomonas sp. Betaine-02u-21	Gammaproteobacteria	Lysobacteraceae	Stenotrophomonas	PKH74193.1	426	591.6	51.5% / 3e-132	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Stenotrophomonas sp. Betaine-02u-23	Gammaproteobacteria	Lysobacteraceae	Stenotrophomonas	PKH69701.1	426	591.6	51.5% / 3e-132	未確認	完全クラスター型	確実	確実	
+Stenotrophomonas sp. Bg11-02	Gammaproteobacteria	Lysobacteraceae	Stenotrophomonas	PKH94606.1	426	591.6	51.5% / 3e-132	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Xanthomonas citri	Gammaproteobacteria	Lysobacteraceae	Xanthomonas	ASR43375.1	426	603.3	53.1% / 2e-130	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	ほぼ完全クラスター型	確実	確実	
+Lysobacteraceae bacterium NML93-0399	Gammaproteobacteria	Lysobacteraceae	未分類	PBJ81573.1	426	623.5	49.3% / 2e-128	未確認	完全クラスター型	確実	確実	
+Billgrantia antri	Gammaproteobacteria	Halomonadaceae	Billgrantia	A0ABS6ZJ09	419	662.9	55.3% / 8e-147	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Halomonas colorata	Gammaproteobacteria	Halomonadaceae	Halomonas	A0ABR9FZ80	426	712.1	53.2% / 1e-136	未確認	Akiakane型（crtZ分離）	確実	確実	
+Halomonas dongshanensis	Gammaproteobacteria	Halomonadaceae	Halomonas	A0ABT2EH42	427	641.1	51.1% / 3e-117	未確認	Akiakane型（crtZ分離）	確実	確実	
+Halomonas kashgarensis	Gammaproteobacteria	Halomonadaceae	Halomonas	A0ACH1WVK1	419	658.9	53.7% / 2e-135	クラスター内（近傍: crtB）	Akiakane型（crtZ分離）	確実	確実	
+Halomonas korlensis	Gammaproteobacteria	Halomonadaceae	Halomonas	SFU77846.1	419	649.2	53.2% / 3e-132	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Modicisalibacter luteus	Gammaproteobacteria	Halomonadaceae	Modicisalibacter	A0ABV7LZZ0	432	660.6	55.5% / 5e-139	クラスター内（近傍: crtB, crtY）	Akiakane型（crtZ分離）	確実	確実	
+Modicisalibacter xianhensis	Gammaproteobacteria	Halomonadaceae	Modicisalibacter	TDX31689.1	434	653.6	51.8% / 4e-138	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Salinicola sp. MIT1003	Gammaproteobacteria	Halomonadaceae	Salinicola	OHZ03211.1	430	687.2	52.2% / 2e-135	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Salinicola sp. NYA28a	Gammaproteobacteria	Halomonadaceae	Salinicola	CAO1659581.1	430	692.3	53.4% / 1e-139	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	完全クラスター型	確実	確実	
+Vreelandella aquamarina	Gammaproteobacteria	Halomonadaceae	Vreelandella	A0ACC5VQR9	425	721.0	52.9% / 2e-131	クラスター内（近傍: crtY）	Akiakane型（crtZ分離）	確実	確実	
+Vreelandella malpeensis	Gammaproteobacteria	Halomonadaceae	Vreelandella	A0ABS8DP62	429	643.0	50.1% / 1e-124	未確認	Akiakane型（crtZ分離）	確実	確実	
+Vreelandella nanhaiensis	Gammaproteobacteria	Halomonadaceae	Vreelandella	A0A3S0W3N5	432	690.3	48.8% / 5e-129	未確認	ほぼ完全クラスター型	確実	確実	
+Vreelandella populi	Gammaproteobacteria	Halomonadaceae	Vreelandella	A0A3S0YL35	432	697.0	49.8% / 1e-131	未確認	ほぼ完全クラスター型	確実	確実	
+Vreelandella songnenensis	Gammaproteobacteria	Halomonadaceae	Vreelandella	PRY66827.1	425	713.3	50.7% / 1e-125	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	Akiakane型（crtZ分離）	確実	確実	
+Vreelandella sulfidaeris	Gammaproteobacteria	Halomonadaceae	Vreelandella	A0A365TQ34	425	714.6	50.7% / 3e-130	未確認	ほぼ完全クラスター型	確実	確実	
+Candidatus Nitrosacidicoccus urinae	Gammaproteobacteria	Chromatiaceae	Candidatus Nitrosacidicoccus	CAH9018497.1	428	306.8	30.6% / 5e-66	近傍に別のcrtX様CDSあり	crtX単独型	候補	候補	screen4精査済み: screen2でcrtX単独型と確定。経路本体の裏付けはなく候補のまま
+Gammaproteobacteria bacterium HGW-Gammaproteobacteria-9	Gammaproteobacteria	未分類	未分類	PKL95656.1	317	469.6	50.9% / 3e-97	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	要検討	要検討	screen4精査済み: 登録アセンブリは1件のみで完全長が得られず要検討のまま
+Hydrocarboniclastica marina	Gammaproteobacteria	Alteromonadaceae	Hydrocarboniclastica	WP_136550273.1	433	650.7	54.6% / 5e-145	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Marinimicrobium locisalis	Gammaproteobacteria	Cellvibrionaceae	Marinimicrobium	WP_347332188.1	424	211.7	28.1% / 3e-45	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	要検討（screen3・proteome-HMM）	要検討	screen4精査済み: 2アセンブリ中ヒットは1件(211.7 bits)のみ、要検討のまま。経路本体の裏付けなし
+Candidatus Nitrosacidicoccus tergens	Gammaproteobacteria	Chromatiaceae	Candidatus Nitrosacidicoccus	WP_197743692.1	428	305.5	30.9% / 2e-66	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 経路本体の裏付けはなく候補のまま
+Nitrosococcus halophilus	Gammaproteobacteria	Chromatiaceae	Nitrosococcus	WP_013033665.1	432	309.4	33.9% / 6e-67	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 経路本体の裏付けはなく候補のまま
+Nitrosococcus oceani	Gammaproteobacteria	Chromatiaceae	Nitrosococcus	WP_036503048.1	432	326.6	34.9% (vs Akiakane)	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	要検討（screen3・proteome-HMM）	候補	screen4確定: 別株GCF_000740735.1に完全長432aa（326.6 bits）。種レベルで候補に更新。参照株ATCC 19707の243aa断片は株レベルの差
+Nitrosococcus watsonii	Gammaproteobacteria	Chromatiaceae	Nitrosococcus	WP_049772941.1	436	307.9	33.7% / 1e-66	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 経路本体の裏付けはなく候補のまま
+Atlantibacter subterraneus	Gammaproteobacteria	Enterobacteriaceae	Atlantibacter	WP_254488361.1	418	483.2	43.5% / 2e-95	クラスター内（近傍: crtB, crtY）	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 文脈はC40クラスター内(crtB, crtY)と確認済み。483.2 bitsで候補のまま
+Enterobacter sp. C2	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	UPI001CA4026B	413	547.1	45.5% / 5e-103	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Enterobacter sp. ENT03	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	UPI001C46435F	421	716.0	49.9% / 2e-129	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Enterobacter sp. MF024	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	UPI001106D3EF	404	578.6	46.9% / 2e-111	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Enterobacter sp. PGRG2	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	UPI002ABEA093	421	734.2	51.2% / 3e-131	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Enterobacter sp. Sphag1F	Gammaproteobacteria	Enterobacteriaceae	Enterobacter	UPI0015CED8FE	425	650.5	46.5% / 8e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Kosakonia sp. 1610	Gammaproteobacteria	Enterobacteriaceae	Kosakonia	UPI003D1FFB87	421	680.3	50.9% / 6e-134	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Kosakonia sp. CCTCC M2018092	Gammaproteobacteria	Enterobacteriaceae	Kosakonia	UPI000F60AB2E	421	683.6	50.5% / 8e-132	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Kosakonia sp. HypNH10	Gammaproteobacteria	Enterobacteriaceae	Kosakonia	UPI0024499330	421	685.0	50.5% / 8e-132	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Leclercia sp. 119287	Gammaproteobacteria	Enterobacteriaceae	Leclercia	UPI0012E1DA79	404	578.5	46.4% / 7e-110	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Leclercia sp. G3L	Gammaproteobacteria	Enterobacteriaceae	Leclercia	UPI001E437D44	405	585.2	46.2% / 3e-107	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Leclercia sp. W6	Gammaproteobacteria	Enterobacteriaceae	Leclercia	UPI000DF25D04	404	587.3	47.1% / 4e-112	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudescherichia sp. L3	Gammaproteobacteria	Enterobacteriaceae	Pseudescherichia	UPI002150150D	413	546.9	45.3% / 6e-103	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Siccibacter colletis	Gammaproteobacteria	Enterobacteriaceae	Siccibacter	WP_264385833.1	421	495.4	43.0% / 2e-97	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 10アセンブリ再検索で最大495.7 bits、候補のまま。経路本体は強く検出される
+Superficieibacter sp. 1612_C1	Gammaproteobacteria	Enterobacteriaceae	Superficieibacter	UPI0018844944	429	675.0	47.2% / 3e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Superficieibacter sp. BNK-5	Gammaproteobacteria	Enterobacteriaceae	Superficieibacter	UPI0039BFED48	428	679.9	48.3% / 2e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Superficieibacter sp. HKU1	Gammaproteobacteria	Enterobacteriaceae	Superficieibacter	UPI0023E1B4B2	428	678.7	48.0% / 2e-123	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Type-D symbiont	Gammaproteobacteria	Enterobacteriaceae	未分類	UPI00073E4759	423	617.4	45.6% / 1e-113	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia artemisiae	Gammaproteobacteria	Erwiniaceae	Erwinia	WP_301250882.1	423	721.3	52.1% / 2e-135	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Erwinia magellanica	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI003192E626	422	687.5	48.2% / 7e-126	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia oleae	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI00055618D3	423	701.5	51.9% / 8e-128	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia phyllosphaerae	Gammaproteobacteria	Erwiniaceae	Erwinia	WP_246759543.1	423	708.7	53.3% / 1e-139	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Erwinia psychrophila	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI003195650A	425	719.9	51.4% / 2e-133	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia sp. 9145	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI0005576F57	423	700.4	51.4% / 8e-127	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia sp. CGal63	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI003008B84D	423	714.1	52.2% / 9e-131	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia sp. MMLR14_017	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI00299073AA	422	690.0	48.1% / 3e-126	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia sp. S59	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI00190DBD75	423	628.7	46.9% / 1e-114	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Erwinia sp. S63	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI00190ABBED	423	623.8	44.0% / 8e-109	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Erwinia sp. STN24	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI0035224895	423	721.8	52.1% / 2e-135	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Erwinia wuhanensis	Gammaproteobacteria	Erwiniaceae	Erwinia	UPI00264D58C2	423	722.6	52.4% / 1e-135	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Mixta sp. BE291	Gammaproteobacteria	Erwiniaceae	Mixta	UPI002856F30A	421	703.8	50.9% / 8e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Mixta sp. Marseille-Q2659	Gammaproteobacteria	Erwiniaceae	Mixta	UPI0023B8C448	419	721.5	51.9% / 6e-135	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Candidatus Pantoea bituminis	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_215848554.1	435	722.2	48.5% / 1e-110	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Candidatus Pantoea rara	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003EBBCF89	431	723.6	46.8% / 2e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea alfalfae	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_222925828.1	431	722.7	46.0% / 4e-117	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea bangladeshensis	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_427105442.1	431	728.0	46.7% / 6e-118	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea citricola	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_161735409.1	431	727.0	46.0% / 3e-117	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea folii	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_479403243.1	423	630.8	45.2% / 4e-114	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea osteomyelitidis	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_397217452.1	427	720.1	53.6% / 2e-143	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea phyllosphaerae	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003DA046F7	429	709.3	51.5% / 1e-129	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea pleuroti	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_115758208.1	431	729.5	46.8% / 4e-120	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea septica	Gammaproteobacteria	Erwiniaceae	Pantoea	WP_096074187.1	429	706.2	51.2% / 4e-129	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pantoea sp. 1B4	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001AA818F9	431	731.9	47.2% / 8e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. 9140	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0005356198	431	725.4	46.6% / 3e-119	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. AG1095	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI000DA2479A	425	644.1	47.2% / 2e-119	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Acro-807	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI00141A4B4B	425	641.9	47.8% / 1e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Ap-870	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001419F053	425	651.0	46.7% / 2e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. B270	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001BFF1BC7	425	654.8	47.9% / 8e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. BRR-3P	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0031F5A63A	425	647.0	46.7% / 1e-117	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. CCBC3-3-1	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0011BDCB7B	416	648.5	50.7% / 5e-120	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Cy-640	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0014198431	425	657.9	47.9% / 6e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. DY-15	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001C97D936	425	645.7	47.4% / 3e-121	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. DY-17	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001C96F209	425	643.4	46.5% / 5e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. DY-5	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001C94F2C7	425	647.0	47.6% / 3e-122	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. EA-12	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0024B60056	423	621.5	45.9% / 4e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. EABMAA-21	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0024B567E0	423	627.2	45.7% / 1e-112	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. EEL5	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003CF3D081	431	732.4	48.1% / 3e-129	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. EKM10T	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI00142D7992	431	728.4	46.8% / 1e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. FN0302	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003CF7D8CE	421	715.4	50.4% / 2e-125	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. FN0305	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003CF16C4E	421	715.5	50.8% / 1e-125	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. FN0307	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003CE7431E	421	716.1	50.8% / 5e-127	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. FN060301	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003D16F193	425	717.0	50.7% / 1e-132	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pantoea sp. GL120224-02	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI000BC57199	423	631.3	45.9% / 2e-113	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. GM01	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0002711E06	425	649.4	47.4% / 2e-121	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. GbtcB22	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001C2F2F36	425	647.1	47.4% / 2e-120	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Haah2121	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI002FFF3558	431	729.8	47.1% / 4e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. JK	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0022378591	425	645.7	46.2% / 7e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. JV6	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI00221E5079	431	731.9	46.8% / 4e-119	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. LMR881	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0022AEE43B	431	718.4	47.4% / 2e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Lij88	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0024B9AB4A	431	730.8	46.8% / 2e-121	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Lu_F5_004	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003EB9BDC3	431	731.1	46.8% / 4e-119	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. MBD-2R	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0031833A0D	416	648.1	50.7% / 2e-120	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. M_9	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0012327098	425	643.4	46.8% / 4e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. NSTU24	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003CFF70A5	431	728.0	46.7% / 1e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. OVA07A	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001CBCC99A	431	730.6	46.8% / 6e-119	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. PNT01	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI00177D3271	431	728.8	46.8% / 4e-115	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. PNT03	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0017817426	425	643.8	47.2% / 6e-120	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. R102	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0010A7A19E	425	653.5	47.9% / 6e-121	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. R13S299	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI003AEE1D9C	431	731.1	46.1% / 1e-115	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. RG18	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0022208E78	431	729.0	46.8% / 3e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. RIT413	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI000D360B98	425	640.9	46.8% / 2e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. S18	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI002B21A57B	425	647.4	46.1% / 4e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. S61	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001909CAAA	423	625.5	46.6% / 4e-113	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. SIMBA_079	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0026F13085	425	643.4	46.6% / 6e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. SOD02	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI002156F8ED	425	649.2	45.8% / 1e-115	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. SS70	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0024530C5F	425	644.7	46.2% / 2e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Seng	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001322DC64	423	630.2	46.2% / 5e-114	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. Taur	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001354268B	423	630.9	45.2% / 4e-113	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. WEP	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0035690E5A	425	651.3	47.4% / 2e-120	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. X85	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0024135337	425	647.0	46.2% / 1e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. XY16	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0021A85797	431	726.8	46.0% / 5e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. paga	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI00117D0A5A	431	731.2	46.8% / 2e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pantoea sp. sgz302252	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI0036D25F8B	423	717.7	52.4% / 2e-135	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+[Erwinia] mediterraneensis	Gammaproteobacteria	Erwiniaceae	Pantoea	UPI001030D0A2	427	695.2	52.7% / 1e-137	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Rosenbergiella collisarenosi	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	WP_071432229.1	423	616.8	45.4% / 5e-120	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Rosenbergiella epipactidis	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	UPI0006647A84	426	619.2	44.1% / 2e-113	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Rosenbergiella metrosideri	Gammaproteobacteria	Erwiniaceae	Rosenbergiella	WP_241646143.1	426	618.0	44.8% / 2e-115	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Rouxiella sp. T17	Gammaproteobacteria	Yersiniaceae	Rouxiella	UPI002FC81E3A	425	709.7	49.8% / 2e-132	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudoxanthomonas composti	Gammaproteobacteria	Lysobacteraceae	Pseudoxanthomonas	WP_129472336.1	424	567.3	50.4% / 7e-126	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stenotrophomonas lacuserhaii	Gammaproteobacteria	Lysobacteraceae	Stenotrophomonas	WP_191768544.1	426	591.1	51.5% / 9e-134	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Candidatus Methylomicrobium oryzae	Gammaproteobacteria	Methylococcaceae	Methylomicrobium	WP_202050955.1	416	263.3	32.3% / 2e-49	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	要検討（screen3・proteome-HMM）	要検討	screen4精査済み: 経路本体の裏付けはなく要検討のまま
+Billgrantia hypersalina	Gammaproteobacteria	Halomonadaceae	Billgrantia	WP_445212332.1	419	642.7	53.0% / 9e-134	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Billgrantia lactosivorans	Gammaproteobacteria	Halomonadaceae	Billgrantia	WP_111413571.1	428	629.7	51.9% / 1e-126	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Billgrantia sp. C5P2	Gammaproteobacteria	Halomonadaceae	Billgrantia	UPI003DA52A11	419	646.4	52.2% / 7e-132	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas cerina	Gammaproteobacteria	Halomonadaceae	Halomonas	WP_183325278.1	434	640.9	53.2% / 1e-129	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Halomonas shantousis	Gammaproteobacteria	Halomonadaceae	Halomonas	WP_459866948.1	431	646.5	53.3% / 3e-135	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Halomonas sp. 707D4	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI0020A10DE2	408	613.8	50.0% / 3e-119	±6 CDS以内にcrt遺伝子なし（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas sp. 707D7	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI00209C7363	429	636.4	49.4% / 8e-120	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Halomonas sp. GD1P12	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI0021E36321	430	643.4	47.8% / 4e-117	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas sp. HMF6819	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI003793FA94	430	648.3	50.4% / 1e-118	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas sp. HNIBRBA4712	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI0037457B04	430	648.0	52.6% / 1e-121	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas sp. PAMB 3232	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI0028988034	430	642.3	47.5% / 4e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Halomonas sp. PAMB 3264	Gammaproteobacteria	Halomonadaceae	Halomonas	UPI00289E4373	430	640.7	47.5% / 5e-116	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Kushneria phosphatilytica	Gammaproteobacteria	Halomonadaceae	Kushneria	WP_149054374.1	448	414.5	39.5% / 5e-81	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 4アセンブリで最大414.5 bits、候補のまま。同ゲノムにcrtI(560.9 bits)等、経路の存在は支持される
+Kushneria sinocarnis	Gammaproteobacteria	Halomonadaceae	Kushneria	WP_121171460.1	448	405.8	38.3% / 1e-71	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 同ゲノムにcrtI(562.2 bits)等、経路の存在は支持される。候補のまま
+Larsenimonas rhizosphaerae	Gammaproteobacteria	Halomonadaceae	Larsenimonas	WP_265896787.1	407	394.5	40.3% / 7e-81	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 同ゲノムにcrtI(558.7 bits)等、経路の存在は支持される。候補のまま
+Larsenimonas salina	Gammaproteobacteria	Halomonadaceae	Larsenimonas	WP_251928327.1	438	431.7	41.4% / 3e-89	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 2アセンブリとも431.7 bits、候補のまま。同ゲノムにcrtI(559.5 bits)等、経路の存在は支持される
+Larsenimonas suaedae	Gammaproteobacteria	Halomonadaceae	Larsenimonas	WP_251594861.1	438	434.5	41.9% / 2e-91	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	候補（screen3・proteome-HMM）	候補	screen4精査済み: 同ゲノムにcrtI(556.0 bits)等、経路の存在は支持される。候補のまま
+Litchfieldella xinjiangensis	Gammaproteobacteria	Halomonadaceae	Litchfieldella	WP_043529730.1	424	633.7	54.0% / 3e-143	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Phytohalomonas tamaricis	Gammaproteobacteria	Halomonadaceae	Phytohalomonas	WP_106476893.1	431	584.9	46.7% / 8e-119	±6 CDS以内にcrt遺伝子なし	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pistricoccus aurantiacus	Gammaproteobacteria	Halomonadaceae	Pistricoccus	WP_147182764.1	434	661.2	54.1% / 1e-141	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Salinicola aestuarinus	Gammaproteobacteria	Halomonadaceae	Salinicola	WP_110687723.1	455	665.8	51.1% / 2e-136	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Salinicola avicenniae	Gammaproteobacteria	Halomonadaceae	Salinicola	WP_251979126.1	431	593.3	50.9% / 2e-119	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Salinicola halophilus	Gammaproteobacteria	Halomonadaceae	Salinicola	WP_110669151.1	463	676.3	51.8% / 9e-142	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Salinicola rhizosphaerae	Gammaproteobacteria	Halomonadaceae	Salinicola	WP_189446108.1	434	633.7	53.6% / 2e-140	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Salinicola salarius	Gammaproteobacteria	Halomonadaceae	Salinicola	WP_110635334.1	425	685.6	52.7% / 1e-135	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Vreelandella halophytica	Gammaproteobacteria	Halomonadaceae	Vreelandella	WP_447957190.1	430	648.5	47.7% / 6e-114	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Vreelandella mediterranea	Gammaproteobacteria	Halomonadaceae	Vreelandella	WP_447527792.1	430	648.3	47.5% / 5e-117	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Vreelandella xerophytica	Gammaproteobacteria	Halomonadaceae	Vreelandella	WP_447555309.1	430	656.0	48.0% / 2e-123	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Vreelandella zhanjiangensis	Gammaproteobacteria	Halomonadaceae	Vreelandella	UPI00035E2162	426	708.4	52.7% / 1e-134	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Vreelandella zhuhanensis	Gammaproteobacteria	Halomonadaceae	Vreelandella	WP_160418965.1	434	633.3	52.4% / 4e-129	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Azorhizophilus paspali	Gammaproteobacteria	Pseudomonadaceae	Azorhizophilus	WP_376948816.1	427	620.2	49.9% / 8e-125	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Azotobacter salinestris	Gammaproteobacteria	Pseudomonadaceae	Azotobacter	WP_152389290.1	427	621.5	50.8% / 2e-124	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Halopseudomonas pertucinogena	Gammaproteobacteria	Pseudomonadaceae	Halopseudomonas	WP_188636791.1	428	667.9	52.8% / 3e-144	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Phytopseudomonas seleniipraecipitans	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	WP_092369422.1	423	712.9	59.5% / 1e-170	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas flavescens	Gammaproteobacteria	Pseudomonadaceae	Phytopseudomonas	WP_084303261.1	423	707.1	59.0% / 9e-169	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas aestiva	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_133859454.1	431	506.5	44.6% / 3e-91	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas algeriensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_420763614.1	432	675.1	55.2% / 7e-158	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas artemisiae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_483831416.1	427	653.6	52.8% / 6e-137	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas asturiensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00090EE798	426	685.9	56.3% / 2e-165	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas asuensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_188865775.1	425	601.7	50.0% / 1e-125	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas azadiae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_169375018.1	424	686.1	55.2% / 1e-160	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas benzopyrenica	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_338546534.1	422	510.3	43.6% / 7e-94	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas bohemica	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_110951263.1	424	679.0	55.2% / 9e-165	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas boreofloridensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_304485336.1	428	579.4	59.1% / 3e-167	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas californiensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_231654335.1	426	684.4	55.8% / 4e-160	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas cistanchae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_458984085.1	428	663.8	53.4% / 1e-137	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas duriflava	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_145143001.1	430	575.1	49.2% / 2e-114	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas flavocrustae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_280307006.1	431	506.7	44.4% / 3e-90	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas gebzensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_322463695.1	420	635.5	63.0% / 0.0	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas japonica	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0015E3F3E2	427	669.4	55.0% / 1e-145	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas maioricensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_243247522.1	424	652.1	54.6% / 4e-160	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas massiliensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0005916C79	427	665.4	54.1% / 8e-134	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas nanhaiensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001CC0A2A2	428	660.3	52.8% / 7e-145	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas ovata	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_109513608.1	425	690.2	57.3% / 4e-167	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas petrae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_237253163.1	424	673.7	54.7% / 4e-161	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas phoenicis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_413047528.1	420	651.6	63.2% / 8e-180	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas profundi	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0012392E1C	428	667.4	53.2% / 1e-144	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas rhizoryzae	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_058787330.1	422	512.6	45.4% / 7e-91	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas saliphila	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00123C0106	428	658.3	52.9% / 5e-144	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas saudimassiliensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0004ED7C47	428	665.8	53.9% / 7e-144	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas saudiphocaensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_037023996.1	427	583.9	49.4% / 1e-121	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas shirazensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_447734321.1	428	678.9	64.7% / 0.0	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas songnenensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_122097853.1	428	611.1	51.7% / 6e-129	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas sp. AG1028	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0011AD80E1	423	714.8	60.6% / 6e-175	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 13602	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00177FDAF9	424	704.4	56.9% / 1e-168	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 13710	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0017864471	424	703.1	56.9% / 2e-168	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 13719	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00177E8734	424	702.9	55.5% / 3e-166	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 13727	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00178610C2	424	701.1	56.2% / 4e-167	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 8758	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001780608E	424	704.9	57.1% / 4e-169	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CFBP 8771	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0017866B6D	424	700.9	56.4% / 8e-168	近傍にカロテノイド関連産物のみ（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. CNPSo 3701	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI002363A220	423	713.1	59.7% / 2e-175	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. DC3200b2	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI003CF47F9F	427	669.6	54.6% / 3e-135	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. G34	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00280820F8	423	718.2	59.2% / 8e-170	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. KNUC1026	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001F2C1AAE	424	703.5	53.9% / 3e-141	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. ME-P-057	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI002553C297	424	672.9	55.0% / 2e-159	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. MGal98	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0032EC7F74	423	717.0	59.0% / 1e-169	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pseudomonas sp. MM211	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001CEE01D0	422	705.7	58.8% / 2e-169	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. OIL-1	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0013A76C38	428	669.6	53.4% / 4e-145	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. PDM11	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0017877B04	423	711.4	59.9% / 8e-175	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pseudomonas sp. PDM12	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00178452C0	423	717.8	59.0% / 6e-171	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pseudomonas sp. PS01301	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI00249A0014	424	699.9	55.2% / 3e-160	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. PvP001	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI003392E57E	424	701.2	55.2% / 1e-162	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. RIT-PI-S	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0021DAB178	427	663.3	54.3% / 2e-130	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. S36	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001913F821	425	625.1	72.2% / 0.0	C40クラスター内（screen4で確認）	対象外（screen2）	確実（screen3・UniParc）	確実	UniParc由来で文脈未確認だったがscreen4でゲノム側から確認
+Pseudomonas sp. URMO17WK12:I4	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI0004BA3714	423	713.2	59.4% / 3e-175	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pseudomonas sp. sia0905	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	UPI001C46B225	423	714.3	59.9% / 2e-176	未確認	対象外（screen2）	確実（screen3・UniParc）	確実	screen4で文脈確認を試みたがnuccoreリンクが得られず未確認のまま
+Pseudomonas urmiensis	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_186553249.1	424	658.4	63.4% / 0.0	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas marianensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_243604121.1	429	586.5	50.1% / 8e-121	クラスター内（近傍: crtB, crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas nosocomialis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_138406892.1	429	614.3	51.8% / 4e-132	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas tarimensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_386360964.1	428	625.3	55.1% / 7e-146	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas tianxiuensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_448258904.1	429	592.6	51.1% / 5e-125	近傍にカロテノイド関連遺伝子産物あり（遺伝子名なし）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas urumqiensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_120994739.1	429	589.7	51.9% / 1e-121	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Stutzerimonas zhaodongensis	Gammaproteobacteria	Pseudomonadaceae	Stutzerimonas	WP_122163577.1	429	580.5	50.4% / 2e-116	クラスター内（近傍: crtY）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+gamma proteobacterium	Gammaproteobacteria	未分類	未分類	WP_058776106.1	425	654.1	46.7% / 1e-117	クラスター内（近傍: crtB）	対象外（screen2）	確実（screen3・proteome-HMM）	確実	
+Pseudomonas capeferrum	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_181131912.1	426		59.5% / 0.0	未確認（参照株 GCF_000731675.1 のゲノムには HMM ヒットなし）	対象外（screen2）	確実（screen3・BLAST）	確実	
+Pseudomonas plecoglossicida	Gammaproteobacteria	Pseudomonadaceae	Pseudomonas	WP_181107112.1	428		65.2% / 0.0	未確認（参照株 GCF_052907105.1 のゲノムには HMM ヒットなし）	対象外（screen2）	確実（screen3・BLAST）	確実	
+Aestuariivita boseongensis	Alphaproteobacteria	Paracoccaceae	Aestuariivita	WP_050927904.1	442	251.0	29.5% / GCF_001262635.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Affinirhizobium gouqiense	Alphaproteobacteria	Rhizobiaceae	Affinirhizobium	WP_252755489.1	415	439.2	41.4% / GCF_030435705.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Algimonas ampicilliniresistens	Alphaproteobacteria	Robiginitomaculaceae	Algimonas	WP_284386519.1	458	228.6	29.6% / GCF_030159955.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Algimonas arctica	Alphaproteobacteria	Robiginitomaculaceae	Algimonas	WP_189497790.1	454	230.4	32.2% / GCF_014652695.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Algimonas porphyrae	Alphaproteobacteria	Robiginitomaculaceae	Algimonas	WP_284372250.1	455	223.0	30.4% / GCF_030159935.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Allobosea psychrotolerans	Alphaproteobacteria	Alloboseaceae	Allobosea	WP_245928145.1	484	102.6	27.0% / GCF_002917105.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Alterirhizorhabdus solaris	Alphaproteobacteria	Rhizorhabdaceae	Alterirhizorhabdus	WP_238995292.1	421	286.5	37.7% / GCF_007785815.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Amaricoccus solimangrovi	Alphaproteobacteria	Paracoccaceae	Amaricoccus	WP_140456300.1	421	288.8	35.4% / GCF_006385685.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Antarcticirhabdus aurantiaca	Alphaproteobacteria	Aurantimonadaceae	Antarcticirhabdus	WP_158874402.1	427	377.5	40.7% / GCF_026723785.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aquamicrobium zhengzhouense	Alphaproteobacteria	Phyllobacteriaceae	Aquamicrobium	WP_198477916.1	423	395.1	39.7% / GCF_016124105.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Aurantimonas aggregata	Alphaproteobacteria	Aurantimonadaceae	Aurantimonas	WP_163042791.1	422	432.8	42.0% / GCF_010500835.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Aurantimonas coralicida	Alphaproteobacteria	Aurantimonadaceae	Aurantimonas	WP_024349221.1	425	432.4	43.1% / GCF_000421645.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aurantimonas endophytica	Alphaproteobacteria	Aurantimonadaceae	Aurantimonas	WP_183207452.1	421	418.9	40.2% / GCF_024105745.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas endophytica	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_188907908.1	421	392.9	41.1% / GCF_014642635.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas flava	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_210209682.1	420	372.1	41.3% / GCF_003583935.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas fodinaquatilis	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_188052175.1	411	415.9	40.0% / GCF_008369445.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Aureimonas frigidaquae	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_062229477.1	423	387.0	42.6% / GCF_001463905.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas glaciei	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_188853888.1	408	466.6	44.9% / GCF_014643375.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Aureimonas mangrovi	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_185984917.1	423	412.5	40.8% / GCF_014058705.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas phyllosphaerae	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_416356931.1	421	369.3	41.4% / GCF_047943035.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Aureimonas populi	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_209737019.1	410	419.6	41.8% / GCF_017815515.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Aureimonas psammosilenae	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_193227563.1	421	378.7	38.9% / GCF_009176975.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas pseudogalii	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_183197727.1	421	391.1	42.3% / GCF_014196835.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Aureimonas ureilytica	Alphaproteobacteria	Aurantimonadaceae	Aureimonas	WP_019995936.1	419	398.3	41.2% / GCF_001463945.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Chthonobacter albigriseus	Alphaproteobacteria	Pleomorphomonadaceae	Chthonobacter	WP_181702706.1	426	448.7	41.3% / GCF_013839445.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Chthonobacter rhizosphaerae	Alphaproteobacteria	Pleomorphomonadaceae	Chthonobacter	WP_210272665.1	424	501.5	45.2% / GCF_013839525.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	確実	
+Devosia aurantiaca	Alphaproteobacteria	Devosiaceae	Devosia	WP_164533412.1	411	375.8	40.2% / GCF_011058215.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Devosia rhizoryzae	Alphaproteobacteria	Devosiaceae	Devosia	WP_325166913.1	333	363.8	41.5% / GCF_016698665.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Devosia submarina	Alphaproteobacteria	Devosiaceae	Devosia	WP_108396096.1	422	407.1	41.3% / GCF_003056345.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Enterovirga aerilata	Alphaproteobacteria	Methylobacteriaceae	Enterovirga	WP_171218234.1	421	386.9	38.5% / GCF_013044135.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Falsirhodobacter algicola	Alphaproteobacteria	Paracoccaceae	Falsirhodobacter	WP_211785504.1	397	335.5	37.3% / GCF_018279165.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Falsirhodobacter allii	Alphaproteobacteria	Paracoccaceae	Falsirhodobacter	WP_271973267.1	395	335.5	36.3% / GCF_028307215.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Falsirhodobacter deserti	Alphaproteobacteria	Paracoccaceae	Falsirhodobacter	WP_164876009.1	397	345.8	37.4% / GCF_004015795.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Falsirhodobacter halotolerans	Alphaproteobacteria	Paracoccaceae	Falsirhodobacter	WP_244736769.1	393	343.9	39.6% / GCF_022899245.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Falsirhodobacter xinxiangensis	Alphaproteobacteria	Paracoccaceae	Falsirhodobacter	WP_136684062.1	388	287.8	35.3% / GCF_004959935.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Fulvimarina endophytica	Alphaproteobacteria	Aurantimonadaceae	Fulvimarina	WP_158555092.1	447	369.2	38.3% / GCF_003403015.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Fulvimarina fulva	Alphaproteobacteria	Aurantimonadaceae	Fulvimarina	WP_346221460.1	446	399.3	38.2% / GCF_039652615.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Fulvimarina pelagi	Alphaproteobacteria	Aurantimonadaceae	Fulvimarina	WP_341871890.1	343	343.4	42.2% / GCF_000153705.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Fulvimarina thalattae	Alphaproteobacteria	Aurantimonadaceae	Fulvimarina	WP_349940201.1	446	406.1	40.6% / GCF_040239565.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Fulvimarina uroteuthidis	Alphaproteobacteria	Aurantimonadaceae	Fulvimarina	WP_322185446.1	446	388.7	36.0% / GCF_034321785.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Halodurantibacterium daqingense	Alphaproteobacteria	Paracoccaceae	Halodurantibacterium	WP_377402784.1	403	296.6	37.2% / GCF_042666235.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Halodurantibacterium flavum	Alphaproteobacteria	Paracoccaceae	Halodurantibacterium	WP_390260308.1	411	328.5	36.8% / GCF_042681825.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Halodurantibacterium rhizosphaerae	Alphaproteobacteria	Paracoccaceae	Halodurantibacterium	WP_519059595.1	413	385.0	42.9% / GCF_008711135.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella avicenniae	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_233719103.1	430	417.8	39.2% / GCF_021390325.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Jiella endophytica	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_134761897.1	427	423.9	38.4% / GCF_004519335.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella flava	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_207258548.1	415	411.6	39.5% / GCF_017349315.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella mangrovi	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_209593242.1	430	408.4	37.4% / GCF_017815135.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella marina	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_255337820.1	426	424.5	40.1% / GCF_024359545.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella pacifica	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_163461156.1	430	412.0	38.3% / GCF_010500815.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Jiella pelagia	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_268880709.1	430	420.4	38.5% / GCF_026898155.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Jiella soli	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_229153539.1	425	440.5	42.2% / GCF_020615385.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Jiella sonneratiae	Alphaproteobacteria	Aurantimonadaceae	Jiella	WP_207352571.1	432	418.4	39.0% / GCF_017353515.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Lichenibacterium dinghuense	Alphaproteobacteria	Lichenihabitantaceae	Lichenibacterium	WP_237481573.1	417	407.6	38.3% / GCF_021730615.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Lichenibacterium minor	Alphaproteobacteria	Lichenihabitantaceae	Lichenibacterium	WP_129227190.1	417	412.3	38.6% / GCF_004137685.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Lichenibacterium ramalinae	Alphaproteobacteria	Lichenihabitantaceae	Lichenibacterium	WP_129221574.1	414	423.1	40.1% / GCF_004137085.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Lichenifustis flavocetrariae	Alphaproteobacteria	Lichenihabitantaceae	Lichenifustis	WP_282585042.1	434	448.7	43.4% / GCF_026130545.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Mangrovibrevibacter kandeliae	Alphaproteobacteria	Aurantimonadaceae	Mangrovibrevibacter	WP_256801656.1	424	452.1	44.5% / GCF_024519155.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Mangrovicella endophytica	Alphaproteobacteria	Aurantimonadaceae	Mangrovicella	WP_102959994.1	426	434.0	41.4% / GCF_002893625.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Mesocryomonas fontinalis	Alphaproteobacteria	Aurantimonadaceae	Mesocryomonas	WP_472939730.1	417	435.6	45.1% / GCF_055730125.2	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Mesocryomonas lacus	Alphaproteobacteria	Aurantimonadaceae	Mesocryomonas	WP_472951474.1	417	438.1	44.6% / GCF_055730105.2	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Mesorhizobium hungaricum	Alphaproteobacteria	Phyllobacteriaceae	Mesorhizobium	WP_083237601.1	439	100.9	32.6% / GCF_001705425.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Mesorhizobium liriopis	Alphaproteobacteria	Phyllobacteriaceae	Mesorhizobium	WP_252818147.1	341	391.4	48.1% / GCF_024053505.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Methylobacterium brachythecii	Alphaproteobacteria	Methylobacteriaceae	Methylobacterium	WP_183506685.1	423	115.9	29.7% / GCF_014196345.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Methylocapsa aurea	Alphaproteobacteria	Beijerinckiaceae	Methylocapsa	WP_036261119.1	451	107.5	25.9% / GCF_000746085.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Methylocystis parvus	Alphaproteobacteria	Methylocystaceae	Methylocystis	WP_016918859.1	444	113.6	28.8% / GCF_027571405.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Methylorubrum rhodinum	Alphaproteobacteria	Methylobacteriaceae	Methylorubrum	WP_183571969.1	419	388.8	40.0% / GCF_014199935.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Methylorubrum subtropicum	Alphaproteobacteria	Methylobacteriaceae	Methylorubrum	WP_342153961.1	419	383.4	40.9% / GCF_038442325.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Methylosinus trichosporium	Alphaproteobacteria	Methylocystaceae	Methylosinus	WP_003611884.1	434	105.5	28.8% / GCF_000178815.2	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Mongoliimonas terrestris	Alphaproteobacteria	Pleomorphomonadaceae	Mongoliimonas	WP_075215270.1	432	489.5	45.9% / GCF_001927285.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Neorhizobium turbinariae	Alphaproteobacteria	Rhizobiaceae	Neorhizobium	WP_248682497.1	427	438.2	40.1% / GCF_023223505.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Neoroseomonas marina	Alphaproteobacteria	Acetobacteraceae	Neoroseomonas	WP_170053223.1	427	108.4	26.5% / GCF_012927745.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Neoroseomonas oryzicola	Alphaproteobacteria	Acetobacteraceae	Neoroseomonas	WP_168041657.1	427	119.6	27.0% / GCF_012163135.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Nitratireductor aestuarii	Alphaproteobacteria	Phyllobacteriaceae	Nitratireductor	WP_188721156.1	387	377.1	39.6% / GCF_014641695.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Paracoccus acridae	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_188714139.1	404	330.7	37.1% / GCF_014642735.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus actinidiae	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_306751246.1	404	326.6	37.6% / GCF_030863885.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus aeridis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_136650309.1	405	280.6	37.2% / GCF_004923205.2	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus aerius	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_191310158.1	449	326.0	37.7% / GCF_016757275.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus albicereus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_255328310.1	405	266.1	34.7% / GCF_024359525.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Paracoccus angustae	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_377764515.1	404	316.9	36.4% / GCF_042648745.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus aurantiacus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_186827348.1	368	239.0	36.2% / GCF_007993065.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Paracoccus beibuensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_265501890.1	402	330.8	38.7% / GCF_026162625.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Paracoccus benzoatiresistens	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_268941226.1	411	321.8	37.5% / GCF_026913015.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus bogoriensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_219828975.1	406	269.2	39.5% / GCF_019431455.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Paracoccus endophyticus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_112872820.1	402	293.0	36.1% / GCF_003286075.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus everestensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_234855374.1	404	326.3	37.4% / GCF_021491915.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus fontiphilus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_207467746.1	404	319.2	35.2% / GCF_017356265.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus gahaiensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_169308823.1	411	338.6	37.5% / GCF_005048225.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Paracoccus haematequi	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_206437034.1	308	279.6	40.5% / GCF_900631945.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus haeundaensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_176695052.1	415	298.6	35.3% / GCF_006239215.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	文献でCrtX機能の報告がある種だが(研究計画§3.2、原典確認はscreen12)、現プロファイルでは298.6 bitsで要検討。プロファイルのシード偏り(screen3死角4)の影響が疑われる
+Paracoccus hibiscisoli	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_136856385.1	412	306.0	35.1% / GCF_005048265.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Paracoccus liaowanqingii	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_139616296.1	414	338.5	38.7% / GCF_004683865.2	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Paracoccus lichenicola	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_154762940.1	404	313.7	36.6% / GCF_009708075.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus luteus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_134726322.1	402	285.1	35.7% / GCF_004522155.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Paracoccus marcusii	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_217846420.1	415	295.0	35.0% / GCF_019141545.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Paracoccus marinus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_143796686.1	407	277.5	35.7% / GCF_007018965.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus niistensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_377698285.1	402	290.8	39.9% / GCF_042432925.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus rhizosphaerae	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_265507891.1	431	334.4	39.7% / GCF_042649245.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Paracoccus salipaludis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_095640461.1	402	304.9	41.7% / GCF_002287065.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus shandongensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_207103108.1	353	295.0	37.9% / GCF_017315735.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Paracoccus sphaerophysae	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_052042205.1	399	248.6	35.4% / GCF_000763805.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	要検討	
+Paracoccus subflavus	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_165455714.1	405	314.7	35.9% / GCF_004310345.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus yeei	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_028718803.1	400	300.7	36.6% / GCF_049391125.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Paracoccus yibinensis	Alphaproteobacteria	Paracoccaceae	Paracoccus	WP_306604796.1	404	326.6	36.7% / GCF_030846195.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Plantimonas leprariae	Alphaproteobacteria	Aurantimonadaceae	Plantimonas	WP_210248871.1	420	391.0	40.8% / GCF_008802405.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Pseudorhizobium halotolerans	Alphaproteobacteria	Rhizobiaceae	Pseudorhizobium	WP_142589155.1	413	399.0	40.0% / GCF_902153235.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Pseudorhizobium tarimense	Alphaproteobacteria	Rhizobiaceae	Pseudorhizobium	WP_354532490.1	189	231.8	48.6% / GCF_022968135.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Rhizobium deserti	Alphaproteobacteria	Rhizobiaceae	Rhizobium	WP_133316446.1	417	443.5	40.8% / GCF_004358025.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Rhizobium halophilum	Alphaproteobacteria	Rhizobiaceae	Rhizobium	WP_394801974.1	318	359.2	44.3% / GCF_021648825.1	C40クラスター内	対象外（screen5）	（新規）	要検討	
+Rhizorhabdus phycosphaerae	Alphaproteobacteria	Rhizorhabdaceae	Rhizorhabdus	WP_165324337.1	426	359.7	38.3% / GCF_011044255.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Rhodovastum atsumiense	Alphaproteobacteria	Acetobacteraceae	Rhodovastum	WP_150042016.1	402	328.7	38.6% / GCF_937425535.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseixanthobacter finlandensis	Alphaproteobacteria	Xanthobacteraceae	Roseixanthobacter	WP_394080930.1	417	431.4	41.3% / GCF_043195105.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseixanthobacter glucoisosaccharinicivorans	Alphaproteobacteria	Xanthobacteraceae	Roseixanthobacter	WP_394066240.1	419	429.2	41.4% / GCF_043195095.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseixanthobacter liquoris	Alphaproteobacteria	Xanthobacteraceae	Roseixanthobacter	WP_394041375.1	419	432.5	42.0% / GCF_043195135.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseixanthobacter pseudopolyaromaticivorans	Alphaproteobacteria	Xanthobacteraceae	Roseixanthobacter	WP_394013195.1	419	433.4	41.4% / GCF_043195145.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseixanthobacter psychrophilus	Alphaproteobacteria	Xanthobacteraceae	Roseixanthobacter	WP_429006417.1	419	430.5	41.1% / GCF_043195195.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Roseomonas alba	Alphaproteobacteria	Roseomonadaceae	Roseomonas	WP_219764857.1	427	112.9	28.8% / GCF_019430885.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Sphingomonas abaci	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_343058866.1	433	306.1	39.6% / GCF_014199625.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas aerolata	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_235516409.1	435	326.2	36.2% / GCF_023935825.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas aerophila	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_184058230.1	427	318.9	32.8% / GCF_014199305.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas albertensis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_328805522.1	395	294.4	37.2% / GCF_044501755.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas aliaeris	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_202094618.1	411	324.6	36.5% / GCF_016743815.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas arabinosi	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_332743190.1	448	303.6	37.8% / GCF_036663715.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas aracearum	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_114686439.1	421	289.8	37.0% / GCF_003345355.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas arenae	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_205480359.1	410	347.4	37.6% / GCF_016924655.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas arvum	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_264881195.1	417	371.6	40.1% / GCF_026013565.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas astaxanthinifaciens	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_156957026.1	406	318.2	36.9% / GCF_000711715.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas aurantiaca	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_244185396.1	435	312.0	38.0% / GCF_003050705.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas citricola	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_308461571.1	399	282.7	35.2% / GCF_019429535.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas cynarae	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_344693757.1	410	330.1	38.4% / GCF_039537815.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas endolithica	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_260599420.1	422	319.1	37.7% / GCF_025231525.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas faeni	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_244186804.1	435	323.6	37.2% / GCF_003053745.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas ginkgonis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_239016939.1	414	316.1	36.5% / GCF_003970925.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas ginsengisoli	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_114228200.1	404	324.1	39.8% / GCF_009363895.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas glaciei	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_249504571.1	407	312.8	35.3% / GCF_023380025.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas hominis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_343044480.1	410	328.4	36.5% / GCF_013328205.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas humi	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_344710270.1	393	291.8	36.5% / GCF_039536725.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas kaistensis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_168069034.1	407	310.3	35.6% / GCF_011927725.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas larreae	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_436804919.1	420	307.5	36.8% / GCF_051400595.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas lenta	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_245841467.1	423	352.7	38.0% / GCF_002288825.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas longa	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_204196785.1	418	324.8	37.4% / GCF_016892685.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas mesophila	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_118858238.1	438	385.5	38.4% / GCF_003499275.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Sphingomonas metalli	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_229664484.1	411	309.1	37.9% / GCF_014641735.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas mucosissima	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_245833261.1	320	240.4	38.0% / GCF_002197665.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas piscis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_166412042.1	437	391.0	40.5% / GCF_011300455.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Sphingomonas rosea	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_344697038.1	406	308.4	37.1% / GCF_039538065.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas sandaracina	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_332801303.1	451	320.0	37.8% / GCF_036663695.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Sphingomonas sorbitolis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_332756723.1	395	287.7	37.6% / GCF_036663875.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	要検討	
+Sphingomonas swuensis	Alphaproteobacteria	Sphingomonadaceae	Sphingomonas	WP_344706997.1	406	303.8	36.8% / GCF_039538045.1	±6 CDS以内にcrt遺伝子なし	対象外（screen5）	（新規）	候補	
+Terribium terrae	Alphaproteobacteria	Phyllobacteriaceae	Terribium	WP_024926759.1	439	101.4	32.6% / GCF_008727715.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	
+Tianweitania aestuarii	Alphaproteobacteria	Phyllobacteriaceae	Tianweitania	WP_213982778.1	425	450.6	44.3% / GCF_018457165.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Tianweitania populi	Alphaproteobacteria	Phyllobacteriaceae	Tianweitania	WP_210312965.1	409	438.1	44.6% / GCF_014652875.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Tianweitania sediminis	Alphaproteobacteria	Phyllobacteriaceae	Tianweitania	WP_209333603.1	426	451.1	42.5% / GCF_017813335.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Velazquezella soli	Alphaproteobacteria	Rhizobiaceae	Velazquezella	WP_471891470.1	410	439.4	40.5% / GCF_977018685.1	近傍にカロテノイド関連産物のみ	対象外（screen5）	（新規）	候補	
+Xanthobacter agilis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_237346321.1	421	388.3	40.0% / GCF_030814935.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter albus	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394035306.1	414	395.0	40.0% / GCF_043194895.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter aminoxidans	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394005953.1	421	398.4	41.2% / GCF_043193615.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter autotrophicus	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_138400019.1	418	398.9	39.8% / GCF_005871085.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter cornucopiae	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_393996382.1	419	389.1	41.0% / GCF_043195065.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter dioxanivorans	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_203192573.1	414	389.7	40.8% / GCF_016807805.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter flavus	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_281806548.1	421	396.9	40.5% / GCF_027925205.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter luteus	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_348832621.1	417	393.3	41.2% / GCF_040049235.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter lutulentifluminis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394115022.1	417	396.2	40.9% / GCF_043194675.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter nonsaccharivorans	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_393981389.1	415	393.8	41.2% / GCF_043194755.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter oligotrophicus	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_149577169.1	418	393.3	39.3% / GCF_008364685.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter pollutisoli	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_348839291.1	415	386.3	39.9% / GCF_040044995.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter pseudotagetidis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394019547.1	417	399.0	41.4% / GCF_043194795.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter sediminis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_393990244.1	414	392.1	40.3% / GCF_043195015.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter tagetidis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_147453011.1	416	398.2	41.2% / GCF_014206845.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter versatilis	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394094094.1	418	398.3	39.9% / GCF_043193975.1	C40クラスター内	対象外（screen5）	（新規）	候補	
+Xanthobacter wiegelii	Alphaproteobacteria	Xanthobacteraceae	Xanthobacter	WP_394102603.1	421	399.6	40.5% / GCF_043193855.2	C40クラスター内	対象外（screen5）	（新規）	候補	
+endosymbiont of	Alphaproteobacteria	Holosporaceae		WP_038538409.1	408	101.9	22.0% / GCF_000730245.1	対象外（確実/偽陽性のため文脈確認は未実施）	対象外（screen5）	（新規）	偽陽性の疑い	

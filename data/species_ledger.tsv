@@ -1,0 +1,400 @@
+species	family	genus	taxon_group	crtx_protein_accession	crtx_length_aa	crtx_hmm_bits_ledger_v1.0	identity_vs_akiakane	assembly_accession	assembly_contigs	assembly_n50	subfamily_screen6	cluster_type_screen28	cluster_type_pre_screen28	complete_genome	replicon_screen29	pathway_class_screen19
+Cronobacter condimenti	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	ALB64063.1	423	717.5	53.0% / 7e-139	GCF_001277255.1	2	4347991	SF_unassigned	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	染色体	経路完備
+Cronobacter dublinensis	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	ALB68152.1	424	723.0	53.4% / 9e-137	GCF_001277235.1	2	4431067	SF_unassigned	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	染色体	経路完備
+Cronobacter malonaticus	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	ALX77279.1	424	721.1	51.8% / 1e-133	GCF_001277215.2	3	4294639	SF_unassigned	完全クラスター型	完全クラスター型	no	染色体	経路完備
+Cronobacter muytjensii	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	ALB69421.1	424	722.2	52.9% / 1e-136	GCF_001277195.1	1	4364114	SF_unassigned	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Cronobacter sakazakii	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	PQX74685.1	384	676.4	53.4% / 2e-127	GCF_002974415.1	46	167585	SF_unassigned	部分クラスター型	部分クラスター型	no	未判定	経路完備
+Cronobacter turicensis	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	CBA33697.1	424	721.2	51.3% / 2e-130	GCF_000027065.2	4	4384463	SF_unassigned	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	染色体	経路完備
+Cronobacter universalis	Enterobacteriaceae	Cronobacter	Gammaproteobacteria	STD15021.1	424	722.0	51.4% / 4e-125	GCF_900447325.1	2	4307126	SF_unassigned	完全クラスター型	部分クラスター型	no	未判定	経路完備
+Enterobacter cancerogenus	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	KGT86042.1	423	629.5	45.2% / 3e-113	GCA_000773965.1	101	189269	SF1	部分クラスター型	部分クラスター型	no	未判定	経路完備
+Enterobacter cloacae	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	A0ABP2ZIV4	421	676.4	49.5% / 5e-131	GCF_000496775.1	53	255698	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Enterobacter kobei	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	OLR19596.1	421	726.9	51.2% / 4e-135	GCF_001940295.1	3	2901642	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Enterobacter sp. kpr-6	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	SFR11360.1	413	543.3	44.5% / 4e-100	GCF_900116015.1	18	575830	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Escherichia sp. ESNIH1	Enterobacteriaceae	Escherichia	Gammaproteobacteria	POU04019.1	413	550.7	45.9% / 1e-98	GCF_002918705.1	51	410212	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Franconibacter daqui	Enterobacteriaceae	Franconibacter	Gammaproteobacteria	A0ABV1PK25	419	696.7	53.1% / 4e-131	GCA_040225655.1	252	367501	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Franconibacter helveticus	Enterobacteriaceae	Franconibacter	Gammaproteobacteria	CAZ90574.1	443	677.2	50.7% / 3e-119	GCF_000463115.2	56	300751	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Franconibacter pulveris	Enterobacteriaceae	Franconibacter	Gammaproteobacteria	KMV34607.1	419	697.7	53.7% / 1e-130	GCA_001077855.1	30	314448	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Klebsiella sp. RIT-PI-d	Enterobacteriaceae	Klebsiella	Gammaproteobacteria	KNC08449.1	426	672.9	47.8% / 9e-120	GCA_001187865.1	20	2264346	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Kosakonia cowanii	Enterobacteriaceae	Kosakonia	Gammaproteobacteria	AST69143.1	421	681.2	50.5% / 2e-133	GCF_002250015.1	1	5077975	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Leclercia adecarboxylata	Enterobacteriaceae	Leclercia	Gammaproteobacteria	UPI002B2F9966	404	586.1	47.3% (vs Akiakane) / 54.0% (vs Pantoea)	GCF_032598765.1	3	4807210	SF1	crtX単独型		no	未判定	経路完備
+Leclercia barmai	Enterobacteriaceae	Leclercia	Gammaproteobacteria	A0ABS7RWB7	404	579.8	46.9% / 2e-112	GCA_019913755.1	45	258116	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia pneumoniae	Enterobacteriaceae	Leclercia	Gammaproteobacteria	A0ABX8K0P2	404	580.8	46.2% / 4e-111	GCF_018987305.1	1	4392327	SF1	crtX単独型	crtX単独型	yes	染色体	経路完備
+Leclercia sp. LSNIH1	Enterobacteriaceae	Leclercia	Gammaproteobacteria	AUU86779.1	404	583.4	47.8% / 4e-112	GCF_002902985.1	5	4832521	SF1	crtX単独型	crtX単独型	no	染色体	経路完備
+Leclercia sp. LSNIH2	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POW65811.1	404	583.4	47.8% / 4e-112	GCF_002920235.1	83	281201	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia sp. LSNIH3	Enterobacteriaceae	Leclercia	Gammaproteobacteria	AUY40247.1	404	584.2	47.0% / 3e-114	GCF_002935105.1	5	4781217	SF1	crtX単独型	crtX単独型	no	染色体	経路完備
+Leclercia sp. LSNIH4	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POW71511.1	404	584.2	47.0% / 3e-114	GCF_002920265.1	76	308540	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia sp. LSNIH5	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POV33550.1	404	583.4	47.8% / 4e-112	GCF_002919545.1	70	288660	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia sp. LSNIH6	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POU78194.1	404	587.3	46.9% / 2e-111	GCF_002919525.1	47	514410	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia sp. LSNIH7	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POU76243.1	404	587.3	46.9% / 2e-111	GCF_002919035.1	49	364039	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Leclercia sp. LSNIH8	Enterobacteriaceae	Leclercia	Gammaproteobacteria	POW52939.1	404	587.3	46.9% / 2e-111	GCF_002920195.1	44	543793	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Phytobacter massiliensis	Enterobacteriaceae	Phytobacter	Gammaproteobacteria	VYT80889.1	421	700.4	51.8% / 2e-130	GCF_902652385.1	42	499534	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudenterobacter timonensis	Enterobacteriaceae	Pseudenterobacter	Gammaproteobacteria	A0ABV4ACG3	417	641.9	49.9% / 9e-119	GCA_041089995.1	75	235603	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudescherichia vulneris	Enterobacteriaceae	Pseudescherichia	Gammaproteobacteria	STQ61412.1	413	544.3	45.5% / 2e-97	GCF_900450975.1	2	4427509	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Superficieibacter electus	Enterobacteriaceae	Superficieibacter	Gammaproteobacteria	POP49411.1	429	674.7	47.1% / 8e-122	GCF_002915575.1	89	219643	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Enterobacteriaceae bacterium DC260	Enterobacteriaceae	未分類	Gammaproteobacteria	AAZ73128.1	425	651.0	46.6% / 3e-118				SF1	完全クラスター型	完全クラスター型	no	未判定	判定不能（アセンブリなし）
+Enterobacteriaceae bacterium DC413	Enterobacteriaceae	未分類	Gammaproteobacteria	AAZ73147.1	429	701.3	50.9% / 2e-132				SF1	完全クラスター型	完全クラスター型	no	未判定	判定不能（アセンブリなし）
+Enterobacteriaceae bacterium DC416	Enterobacteriaceae	未分類	Gammaproteobacteria	AAZ73140.1	425	654.6	47.9% / 2e-121				SF1	完全クラスター型	完全クラスター型	no	未判定	判定不能（アセンブリなし）
+Duffyella gerundensis	Erwiniaceae	Duffyella	Gammaproteobacteria	UCB32635.1	424	731.4	56.6% / 2e-155	GCF_020342335.1	3	3748909	SF1	完全クラスター型	ほぼ完全クラスター型	no	染色体	経路完備
+Erwinia aeris	Erwiniaceae	Erwinia	Gammaproteobacteria	A0ABV4E3D1	423	722.6	52.1% / 4e-136	GCA_041224955.1	42	278928	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia plantamica	Erwiniaceae	Erwinia	Gammaproteobacteria	A0ABW7CHT4	423	722.1	52.1% / 7e-136	GCA_043420595.1	157	252191	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia pyri	Erwiniaceae	Erwinia	Gammaproteobacteria	A0AA50DH37	422	696.4	48.5% / 3e-124	GCF_030758455.1	6	4523022	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	染色体	経路完備
+Mixta calida	Erwiniaceae	Mixta	Gammaproteobacteria	KAF0858414.1	421	733.1	52.1% / 3e-131	GCF_009866505.1	86	106252	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Mixta gaviniae	Erwiniaceae	Mixta	Gammaproteobacteria	AUX92180.1	421	728.7	51.7% / 3e-124	GCF_002953195.1	1	4527605	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Mixta intestinalis	Erwiniaceae	Mixta	Gammaproteobacteria	QHM73849.1	422	729.6	51.4% / 5e-132	GCF_009914055.1	2	4699599	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	染色体	経路完備
+Mixta tenebrionis	Erwiniaceae	Mixta	Gammaproteobacteria	A0A506VF87	422	711.6	52.1% / 7e-128	GCF_006517625.1	73	382938	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Mixta theicola	Erwiniaceae	Mixta	Gammaproteobacteria	QHM76864.1	422	711.6	52.1% / 3e-127	GCF_009914075.1	2	4564909	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	染色体	経路完備
+Candidatus Pantoea alvi	Erwiniaceae	Pantoea	Gammaproteobacteria	POW55325.1	429	703.3	50.9% / 2e-131	GCF_002920175.1	70	347536	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea communis	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABX0RPD4	423	628.8	44.2% / 1e-110	GCA_011752685.1	88	233234	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea deserta	Erwiniaceae	Pantoea	Gammaproteobacteria	A0A3N4NKL1	429	700.8	50.1% / 3e-132	GCF_003813865.1	68	221699	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea floridensis	Erwiniaceae	Pantoea	Gammaproteobacteria	A0A286DPG1	425	646.2	46.5% / 2e-118	GCF_900215435.1	5	4409457	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Candidatus Pantoea formicae	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABX0QV54	423	631.3	45.7% / 2e-118	GCA_011752625.1	62	695466	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea gossypiicola	Erwiniaceae	Pantoea	Gammaproteobacteria	A0AB34CMP4	431	724.9	46.0% / 5e-118	GCF_008632075.1	47	268461	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea multigeneris	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABX0RKE8	423	604.5	51.7% / 9e-117	GCA_011752615.1	48	418101	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Candidatus Pantoea soli	Erwiniaceae	Pantoea	Gammaproteobacteria	A0A518XIY2	425	645.1	47.3% / 8e-122	GCF_007833795.1	5	3758528	SF1	完全クラスター型	ほぼ完全クラスター型	no	プラスミド	経路完備
+Candidatus Pantoea symbiotica	Erwiniaceae	Pantoea	Gammaproteobacteria	A0A1I3Z463	425	647.8	45.5% / 4e-116	GCF_900114175.1	27	402499	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Candidatus Pantoea varia	Erwiniaceae	Pantoea	Gammaproteobacteria	SFO06972.1	431	726.0	46.5% / 4e-116	GCF_900115075.1	12	568987	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea agglomerans	Erwiniaceae	Pantoea	Gammaproteobacteria	AAA21261.1	431	720.1	48.3% / 8e-126	GCF_019048385.1	3	3999686	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea alhagi	Erwiniaceae	Pantoea	Gammaproteobacteria	ARJ41356.1	421	716.4	50.9% / 9e-128	GCF_002101395.1	2	4239970	SF1	完全クラスター型	完全クラスター型	no	染色体	経路完備
+Pantoea allii	Erwiniaceae	Pantoea	Gammaproteobacteria	RKT90593.1	431	732.3	48.3% / 9e-130	GCF_003634335.1	19	683509	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea ananatis	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH30779.1	431	727.2	49.1% / 7e-130	GCF_043540155.1	2	4641386	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea anthophila	Erwiniaceae	Pantoea	Gammaproteobacteria	KKB03162.1	430	733.7	46.5% / 7e-117	GCA_000969395.1	16	453410	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea brenneri	Erwiniaceae	Pantoea	Gammaproteobacteria	VXC62996.1	430	724.4	47.8% / 1e-118	GCF_902506485.1	35	4095097	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea conspicua	Erwiniaceae	Pantoea	Gammaproteobacteria	ORM55917.1	430	732.9	49.1% / 1e-118	GCF_002095315.1	128	60215	SF1	ほぼ完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea deleyi	Erwiniaceae	Pantoea	Gammaproteobacteria	A0A506QH67	431	727.4	46.7% / 1e-108	GCF_006494415.1	86	187285	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea dispersa	Erwiniaceae	Pantoea	Gammaproteobacteria	KTR98259.1	425	656.1	47.9% / 1e-121	GCA_001476295.1	42	318516	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea endophytica	Erwiniaceae	Pantoea	Gammaproteobacteria	PLR25773.1	425	646.9	47.4% / 5e-121	GCF_002858935.1	33	300449	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea eucalypti	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABY2ZJR7	431	728.9	46.6% / 1e-114	GCF_006494355.1	104	217306	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea eucrina	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABS1Z5G1	425	644.8	47.1% / 1e-115	GCA_016808375.1	51	244935	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea graminicola	Erwiniaceae	Pantoea	Gammaproteobacteria	PZL95682.1	431	733.6	46.7% / 6e-113	GCF_003236715.1	190	41813	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea latae	Erwiniaceae	Pantoea	Gammaproteobacteria	OQP30621.1	429	696.2	50.8% / 2e-129	GCF_002077695.1	83	204505	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea leporis	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABV2DZD0	425	647.0	47.4% / 3e-121	GCA_040538925.1	30	737083	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea nemavictus	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABU8Q1C3	425	647.3	47.4% / 2e-122	GCF_037479095.1	2	4303592	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea phosphatilytica	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ACS9WJU8	431	729.2	46.4% / 3e-111	GCA_051025615.1	19	530748	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea phytostimulans	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ACH3NDJ7	435	721.5	48.7% / 2e-111	GCF_046118715.1	5	3989142	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	プラスミド	経路完備
+Pantoea piersonii	Erwiniaceae	Pantoea	Gammaproteobacteria	A0AAJ5UC21	429	695.1	49.6% / 3e-129	GCF_027570015.1	4	3881479	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	プラスミド	経路完備
+Pantoea rodasii	Erwiniaceae	Pantoea	Gammaproteobacteria	PJZ07563.1	423	637.6	46.2% / 2e-116	GCF_002811195.1	31	545256	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea rwandensis	Erwiniaceae	Pantoea	Gammaproteobacteria	ORM70154.1	423	630.1	45.4% / 2e-117	GCF_002095475.1	69	145065	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. AG702	Erwiniaceae	Pantoea	Gammaproteobacteria	PWW14062.1	431	732.8	48.3% / 5e-130	GCF_003182295.1	23	571441	SF1	部分クラスター型	部分クラスター型	no	未判定	経路完備
+Pantoea sp. AMG 501	Erwiniaceae	Pantoea	Gammaproteobacteria	OWY75477.1	431	732.3	48.3% / 9e-130	GCF_002215245.1	51	378859	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. ARC270	Erwiniaceae	Pantoea	Gammaproteobacteria	PZL89959.1	430	732.9	46.2% / 7e-117	GCF_003236725.1	91	84956	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. AV62	Erwiniaceae	Pantoea	Gammaproteobacteria	OXM20242.1	430	722.7	47.5% / 1e-118	GCF_002233725.1	57	195579	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. Ae16	Erwiniaceae	Pantoea	Gammaproteobacteria	OIX98283.1	425	642.5	47.1% / 7e-115	GCF_001881025.1	41	293781	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. BL1	Erwiniaceae	Pantoea	Gammaproteobacteria	KJV45524.1	423	625.6	46.9% / 2e-113	GCA_000963985.1	121	130003	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. C1B1Y	Erwiniaceae	Pantoea	Gammaproteobacteria	ABE77351.1	431	725.9	46.6% / 1e-117				SF1	完全クラスター型	完全クラスター型	no	未判定	判定不能（アセンブリなし）
+Pantoea sp. CFSAN033090	Erwiniaceae	Pantoea	Gammaproteobacteria	KOA70011.1	431	730.1	46.8% / 3e-119	GCA_001264395.1	47	175026	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. FDAARGOS_194	Erwiniaceae	Pantoea	Gammaproteobacteria	PNK70296.1	429	706.2	51.2% / 7e-129	GCF_002313185.2	6	4039611	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. ICBG 1758	Erwiniaceae	Pantoea	Gammaproteobacteria	PPC62160.1	425	642.5	47.1% / 7e-115	GCF_002928325.1	35	479536	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. ICBG 828	Erwiniaceae	Pantoea	Gammaproteobacteria	PPC69419.1	425	656.6	47.7% / 2e-119	GCF_002928355.1	35	551420	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. ICBG 985	Erwiniaceae	Pantoea	Gammaproteobacteria	PPC71745.1	425	657.1	47.2% / 1e-118	GCF_002928365.1	33	703296	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. JKS000250	Erwiniaceae	Pantoea	Gammaproteobacteria	PXW15555.1	431	725.7	46.6% / 7e-119	GCF_003201065.1	3	4168242	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Nvir	Erwiniaceae	Pantoea	Gammaproteobacteria	CAK6500851.1	429	703.3	50.9% / 2e-131	GCF_963853465.1	4	3954599	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	プラスミド	経路完備
+Pantoea sp. OXWO6B1	Erwiniaceae	Pantoea	Gammaproteobacteria	OAE03913.1	431	725.0	48.3% / 2e-126	GCF_001641135.1	5	4677766	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. PNA 03-3	Erwiniaceae	Pantoea	Gammaproteobacteria	PXV74150.1	431	728.6	48.6% / 2e-125	GCF_003201175.1	22	706297	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. PNA 14-12	Erwiniaceae	Pantoea	Gammaproteobacteria	TDS67796.1	431	728.6	48.6% / 2e-125	GCF_004364735.1	15	779025	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. PSNIH1	Erwiniaceae	Pantoea	Gammaproteobacteria	AJA71152.1	425	644.8	47.1% / 4e-115	GCF_000784875.1	7	3488376	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. PSNIH2	Erwiniaceae	Pantoea	Gammaproteobacteria	AIX75037.1	421	734.2	52.4% / 2e-131	GCF_000784965.1	6	4271053	SF1	完全クラスター型	完全クラスター型	no	染色体	経路完備
+Pantoea sp. PSNIH3	Erwiniaceae	Pantoea	Gammaproteobacteria	POY65699.1	421	734.2	52.4% / 2e-131	GCF_002922505.1	106	106688	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. PSNIH4	Erwiniaceae	Pantoea	Gammaproteobacteria	POU70319.1	421	734.2	52.4% / 2e-131	GCF_002919015.1	87	145801	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. PSNIH5	Erwiniaceae	Pantoea	Gammaproteobacteria	POU41207.1	421	734.2	52.4% / 2e-131	GCF_002918995.1	84	145801	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. RIT-PI-b	Erwiniaceae	Pantoea	Gammaproteobacteria	KNC05528.1	425	651.2	47.6% / 2e-122	GCA_001187905.1	35	377981	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. SGAir0175	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH80563.1	425	657.4	47.9% / 5e-122	GCF_043547855.1	2	4141595	SF1	完全クラスター型	ほぼ完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SGAir0180	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH70789.1	431	725.9	48.9% / 1e-124	GCF_043546245.1	3	4376985	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SGAir0183	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH66216.1	431	725.3	48.9% / 7e-125	GCF_043545505.1	18	4370279	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SGAir0184	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH61799.1	425	656.0	47.7% / 4e-121	GCF_043544755.1	3	4243860	SF1	完全クラスター型	ほぼ完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SGAir0215	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH51269.1	431	727.1	48.9% / 3e-124	GCF_043543215.1	2	4482463	SF1	完全クラスター型	ほぼ完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SGAir0418	Erwiniaceae	Pantoea	Gammaproteobacteria	XIH04511.1	425	654.8	47.9% / 7e-122	GCF_043529865.1	3	4097846	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea sp. SJZ147	Erwiniaceae	Pantoea	Gammaproteobacteria	TWD38332.1	431	729.4	48.1% / 3e-126	GCF_007828605.1	33	269457	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. SM3	Erwiniaceae	Pantoea	Gammaproteobacteria	KJV28201.1	423	624.8	46.9% / 3e-113	GCA_000963995.1	89	174525	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. VS1	Erwiniaceae	Pantoea	Gammaproteobacteria	OWS74288.1	425	654.3	47.2% / 2e-118	GCF_002207995.1	191	151591	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea stewartii	Erwiniaceae	Pantoea	Gammaproteobacteria	ARF52664.1	431	729.0	49.2% / 9e-126	GCF_002082215.1	12	4528215	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea trifolii	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABT1VRD0	425	639.3	45.5% / 3e-115	GCA_024506435.1	3	4159476	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea vagans	Erwiniaceae	Pantoea	Gammaproteobacteria	AWP34749.1	431	729.9	46.8% / 4e-115	GCF_003203695.1	5	4023751	SF1	完全クラスター型	完全クラスター型	no	プラスミド	経路完備
+Pantoea wallisii	Erwiniaceae	Pantoea	Gammaproteobacteria	ORM73339.1	424	640.8	46.9% / 9e-109	GCF_002095485.1	149	57032	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+[Curtobacterium] plantarum	Erwiniaceae	Pantoea	Gammaproteobacteria	A0ABT9T8V1	431	731.4	46.8% / 2e-118	GCA_030812275.1	21	470855	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Rosenbergiella australiborealis	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	A0ABS5T484	426	625.2	44.8% / 2e-121	GCA_018494035.1	58	191350	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Rosenbergiella gaditana	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	A0ABS5SXS9	428	620.3	44.0% / 9e-116	GCA_018494065.1	103	139193	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Rosenbergiella nectarea	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	SEQ33285.1	426	629.7	45.5% / 1e-121	GCF_900111105.1	30	219124	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Tatumella sp. OPLPL6	Erwiniaceae	Tatumella	Gammaproteobacteria	PIJ45581.1	426	620.6	44.6% / 3e-116	GCF_002752555.1	60	127622	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Chimaeribacter arupi	Yersiniaceae	Chimaeribacter	Gammaproteobacteria	PLR54309.1	427	733.6	54.0% / 1e-143	GCF_002858805.1	121	98550	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Chimaeribacter californicus	Yersiniaceae	Chimaeribacter	Gammaproteobacteria	PLR38752.1	427	736.5	52.9% / 1e-142	GCF_002858675.1	133	198465	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Chimaeribacter coloradensis	Yersiniaceae	Chimaeribacter	Gammaproteobacteria	PLR39353.1	425	733.4	52.8% / 6e-136	GCF_002858715.1	106	152486	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Nissabacter archeti	Yersiniaceae	Nissabacter	Gammaproteobacteria	A0ABS5JEK7	427	734.0	54.0% / 3e-144	GCA_018257325.1	28	287468	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Nissabacter sp. SGAir0207	Yersiniaceae	Nissabacter	Gammaproteobacteria	QCR35664.1	426	721.6	51.9% / 5e-136	GCF_005491205.1	8	3928779	SF1	完全クラスター型	完全クラスター型	no	染色体	経路完備
+Rouxiella chamberiensis	Yersiniaceae	Rouxiella	Gammaproteobacteria	A0ABY7HSS9	425	714.5	51.0% / 1e-135	GCF_026967475.1	1	4639296	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	yes	染色体	経路完備
+bacteria symbiont BFo2 of Frankliniella occidentalis	未分類	未分類	Gammaproteobacteria	KYP94099.1	426	619.2	44.1% / 2e-113	GCA_001602535.1	201	22252	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Azotobacter chroococcum	Pseudomonadaceae	Azotobacter	Gammaproteobacteria	ASL27116.1	427	620.9	49.9% / 3e-121	GCF_002220155.1	4	4575910	SF1	完全クラスター型	ほぼ完全クラスター型	no	染色体	経路完備
+Halopseudomonas xinjiangensis	Pseudomonadaceae	Halopseudomonas	Gammaproteobacteria	A0A1H1Z0C9	427	648.7	54.5% / 5e-146	GCF_900104945.1	1	3537092	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Phytopseudomonas argentinensis	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	A0A1I3NLI5	423	718.3	59.7% / 8e-173	GCF_900113905.1	15	1308850	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Phytopseudomonas flavescens	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	A0A7Y9XK56	423	710.0	60.0% / 2e-172	GCA_013408425.1	1	5951877	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Phytopseudomonas punonensis	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	A0A1M7J389	423	713.9	58.7% / 1e-170	GCF_900142655.1	20	594113	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Phytopseudomonas straminea	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	A0A1I1W3Y7	423	712.6	60.1% / 4e-177	GCF_900112645.1	21	548417	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas alabamensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AMA45862.1	426	616.6	57.0% / 2e-153	GCF_001534745.1	1	4714359	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Pseudomonas alliivorans	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABS4C3G0	426	700.1	56.0% / 2e-167	GCA_017826695.1	31	487261	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas baltica	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0A7X1KRW7	424	698.5	56.0% / 3e-167	GCA_014235765.1	28	639889	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas cannabina	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_007253232.1	426	695.8	55.6% (vs Akiakane)	GCF_016599635.1	2	6103677	SF1	完全クラスター型		no	未判定	経路完備
+Pseudomonas cedrina	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	ONH52343.1	424	688.9	55.4% / 5e-163	GCF_001983175.1	70	484533	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas coleopterorum	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABR9BXK6	424	702.5	55.5% / 1e-163	GCA_014842455.1	26	455236	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas cremoricolorata	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AIR90893.1	421	644.8	61.2% / 8e-164	GCF_000759535.1	1	4780403	SF1	部分クラスター型	部分クラスター型	yes	染色体	経路完備
+Pseudomonas floridensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	ORC62104.1	426	690.2	53.2% / 8e-153	GCF_002087235.1	287	60718	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas fluorescens	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	VVM79181.1	428	681.5	65.2% / 0.0	GCF_902497645.1	164	74352	SF1	完全クラスター型	部分クラスター型	no	未判定	経路完備
+Pseudomonas fulva	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AVF57799.1	425	653.4	99.1% / 0.0	GCF_002951475.1	1	4865091	SF1	ほぼ完全クラスター型	ほぼ完全クラスター型	yes	染色体	経路完備
+Pseudomonas graminis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OCX24847.1	424	675.3	55.0% / 2e-162	GCF_001705435.1	71	344532	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas kuykendallii	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	PZP23004.1	427	638.8	53.6% / 4e-141	GCF_003241145.1	67	156685	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas lutea	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABR9A4H9	424	670.4	54.8% / 2e-158	GCA_014839365.1	38	406793	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas luteola	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	SPZ08513.1	425	600.5	51.1% / 2e-127	GCF_900455515.1	16	578454	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas marginalis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KTC12227.1	426	697.1	56.5% / 2e-170	GCA_001467325.1	134	111563	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas matsuisoli	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0A917PRY0	427	634.8	53.3% / 4e-140	GCF_014647635.1	20	522967	SF1	完全クラスター型	部分クラスター型	no	未判定	経路完備
+Pseudomonas oryzihabitans	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_150338429.1	431	509.0	44.0% (vs Akiakane)	GCF_008693825.1	3	4949413	SF1	完全クラスター型		no	未判定	経路完備
+Pseudomonas parafulva	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AQW68451.1	425	651.7	94.4% / 0.0	GCF_002021815.1	1	4690783	SF1	完全クラスター型	ほぼ完全クラスター型	yes	染色体	経路完備
+Pseudomonas putida	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	POF89159.1	428	679.3	65.4% / 0.0	GCF_002906715.1	33	5269269	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas quercus	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABX0YGH5	426	659.0	53.3% / 4e-129	GCA_012033695.1	50	318449	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pseudomonas reidholzensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	SYX90666.1	426	655.8	65.4% / 4e-174	GCF_900536025.1	45	261911	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas rhizosphaerae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AIS18187.1	424	706.5	55.0% / 3e-163	GCF_000761155.1	1	4688635	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Pseudomonas sp.	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	BBA66854.1	425	649.9	100.0% / 0.0				SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	判定不能（アセンブリなし）
+Pseudomonas sp. 02C 26	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	AUF96234.1	428	679.8	64.7% / 0.0	GCF_002843585.1	1	5404596	SF1	ほぼ完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Pseudomonas sp. 10B238	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KJJ64712.1	429	590.6	49.9% / 2e-117	GCA_000970615.1	72	312794	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. 9Ag	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	VXC12535.1	429	596.3	51.3% / 1e-120	GCF_902506445.1	4	4620394	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. Bi70	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	CAH0176538.1	423	719.3	58.7% / 7e-170	GCF_918698015.1	236	35153	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. Choline-3u-10	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	PKG94812.1	429	595.9	49.9% / 2e-120	GCF_002836195.1	67	341495	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. E102	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	YAF60419.1	432	674.6	55.2% / 1e-158	GCF_052660185.1	1	5739887	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Pseudomonas sp. EpS/L25	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KUM44765.1	422	506.7	44.2% / 1e-86	GCF_001512295.1	18	870358	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. K35	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OCX98829.1	428	595.9	50.7% / 1e-121	GCA_001706005.1	194	47412	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. Leaf127	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KQQ60042.1	425	691.4	57.4% / 2e-167	GCF_001423155.1	26	737721	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. Leaf129	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KQQ62835.1	424	698.4	55.2% / 2e-163	GCF_001423465.1	13	736650	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. MM227	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	CAI3788810.1	424	704.0	56.2% / 4e-168	GCF_947090715.1	1	4620590	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Pseudomonas sp. PA1(2017)	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OLU16918.1	423	711.0	59.7% / 3e-170	GCF_001945375.1	17	627408	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. PA15(2017)	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OLU29410.1	423	715.5	59.9% / 8e-172	GCF_001945395.1	60	189855	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. PA27(2017)	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OLU33828.1	423	710.7	60.4% / 2e-172	GCF_001945445.1	64	204173	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. PGPPP4	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	OYT83639.1	431	510.8	44.3% / 3e-93	GCF_002256045.1	28	346744	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. RIT-PI-a	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KNC15972.1	424	695.8	56.4% / 2e-164	GCA_001187875.1	35	320153	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. SCT	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	GCA54299.1	428	604.1	51.9% / 2e-127	GCF_003864275.1	35	490130	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. Snoq117.2	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	SEO52842.1	422	508.9	43.9% / 1e-93	GCF_900110545.1	49	460119	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. TTU2014-105ASC	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KRW66554.1	428	607.4	51.9% / 1e-129	GCF_001446975.1	30	427889	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. URMO17WK12:I11	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	CRN08096.1	425	653.7	98.6% / 0.0	GCF_001511775.1	1	4835345	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	染色体	経路完備
+Pseudomonas syringae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KFE56476.1	426	651.9	54.5% / 2e-155	GCA_000737245.1	109	126944	SF1	Akiakane型（crtZ分離）	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas syringae group genomosp. 3	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	KPB71265.1	426	695.8	55.6% / 3e-163	GCF_001293575.1	64	200745	SF1	Akiakane型（crtZ分離）	部分クラスター型	no	未判定	経路完備
+Pseudomonas typographi	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABR7Z1D4	427	682.1	51.6% / 5e-134	GCA_014694385.1	209	141379	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pseudomonas viridiflava	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	A0ABU7ND11	426	700.2	57.0% / 8e-171	GCA_036349375.1	112	91505	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas chloritidismutans	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	ESQ99408.1	428	598.2	51.7% / 5e-124	GCF_000495915.1	77	103970	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas decontaminans	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	AHY41271.1	428	600.4	51.4% / 7e-125	GCF_000661915.1	2	4725662	SF1	完全クラスター型	完全クラスター型	no	染色体	経路完備
+Stutzerimonas frequens	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	AWT12574.1	428	603.4	51.9% / 5e-123	GCF_003205815.1	1	4559447	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Stutzerimonas kunmingensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	SFJ42247.1	428	602.1	51.5% / 1e-126	GCF_900114065.1	33	480906	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas stutzeri	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	AWM60240.1	428	606.7	52.2% / 4e-129	GCF_003001655.1	1	4400660	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Stutzerimonas xanthomarina	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	CEG54859.1	428	606.5	51.7% / 2e-125	GCF_000825645.2	70	373475	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+[Pseudomonas] sp. BICA1-14	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	KJS80883.1	428	601.7	51.2% / 4e-124	GCA_000802035.2	175	90530	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pseudomonadaceae bacterium SI-3	Pseudomonadaceae	未分類	Gammaproteobacteria	AZZ46951.1	429	594.5	50.5% / 6e-119	GCF_004010935.1	1	4838607	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Pseudomonadales bacterium RIFCSPHIGHO2_01_FULL_64_12	未分類	未分類	Gammaproteobacteria	OHC16758.1	428	598.4	50.8% / 2e-121	GCA_001828735.1	175	30288	SF1	ほぼ完全クラスター型	完全クラスター型	no	未判定	経路完備
+Coralloluteibacterium stylophorae	Lysobacteraceae	Coralloluteibacterium	Gammaproteobacteria	A0A8J7VUR7	426	616.8	53.6% / 2e-129	GCA_018122625.2	29	342650	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Luteimonas chenhongjianii	Lysobacteraceae	Luteimonas	Gammaproteobacteria	ATD67888.1	426	606.1	51.3% / 2e-121	GCF_002327105.1	1	3351776	SF1	完全クラスター型	完全クラスター型	yes	染色体	経路完備
+Stenotrophomonas maltophilia	Lysobacteraceae	Stenotrophomonas	Gammaproteobacteria	KIP87005.1	426	587.4	51.3% / 1e-133	GCA_000834105.1	145	50104	SF1	ほぼ完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Stenotrophomonas sp. Betaine-02u-21	Lysobacteraceae	Stenotrophomonas	Gammaproteobacteria	PKH74193.1	426	591.6	51.5% / 3e-132	GCF_002836675.1	149	57497	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Stenotrophomonas sp. Betaine-02u-23	Lysobacteraceae	Stenotrophomonas	Gammaproteobacteria	PKH69701.1	426	591.6	51.5% / 3e-132	GCF_002836645.1	162	49385	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Stenotrophomonas sp. Bg11-02	Lysobacteraceae	Stenotrophomonas	Gammaproteobacteria	PKH94606.1	426	591.6	51.5% / 3e-132	GCF_002836635.1	71	161947	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Xanthomonas citri	Lysobacteraceae	Xanthomonas	Gammaproteobacteria	ASR43375.1	426	603.3	53.1% / 2e-130	GCA_002240395.1	1	3865165	SF1	完全クラスター型	ほぼ完全クラスター型	yes	染色体	経路完備
+Lysobacteraceae bacterium NML93-0399	Lysobacteraceae	未分類	Gammaproteobacteria	PBJ81573.1	426	623.5	49.3% / 2e-128	GCF_002307375.1	7	1815295	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Billgrantia antri	Halomonadaceae	Billgrantia	Gammaproteobacteria	A0ABS6ZJ09	419	662.9	55.3% / 8e-147	GCA_019430905.1	12	739263	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas colorata	Halomonadaceae	Halomonas	Gammaproteobacteria	A0ABR9FZ80	426	712.1	53.2% / 1e-136	GCA_014861465.1	194	67999	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas dongshanensis	Halomonadaceae	Halomonas	Gammaproteobacteria	A0ABT2EH42	427	641.1	51.1% / 3e-117	GCA_024790395.1	15	499649	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas kashgarensis	Halomonadaceae	Halomonas	Gammaproteobacteria	A0ACH1WVK1	419	658.9	53.7% / 2e-135	GCF_039691755.1	3	3467491	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	染色体	経路完備
+Halomonas korlensis	Halomonadaceae	Halomonas	Gammaproteobacteria	SFU77846.1	419	649.2	53.2% / 3e-132	GCF_900116705.1	34	240376	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Modicisalibacter luteus	Halomonadaceae	Modicisalibacter	Gammaproteobacteria	A0ABV7LZZ0	432	660.6	55.5% / 5e-139	GCA_042646725.1	50	398229	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Modicisalibacter xianhensis	Halomonadaceae	Modicisalibacter	Gammaproteobacteria	TDX31689.1	434	653.6	51.8% / 4e-138	GCF_004366455.1	50	255662	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Salinicola sp. MIT1003	Halomonadaceae	Salinicola	Gammaproteobacteria	OHZ03211.1	430	687.2	52.2% / 2e-135	GCF_001858555.1	60	145719	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Salinicola sp. NYA28a	Halomonadaceae	Salinicola	Gammaproteobacteria	CAO1659581.1	430	692.3	53.4% / 1e-139	GCF_976982775.1	2	4250844	SF1	ほぼ完全クラスター型	完全クラスター型	no	染色体	経路完備
+Vreelandella aquamarina	Halomonadaceae	Vreelandella	Gammaproteobacteria	A0ACC5VQR9	425	721.0	52.9% / 2e-131	GCA_020075495.1	74	425968	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella malpeensis	Halomonadaceae	Vreelandella	Gammaproteobacteria	A0ABS8DP62	429	643.0	50.1% / 1e-124	GCA_020622355.1	18	410886	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella nanhaiensis	Halomonadaceae	Vreelandella	Gammaproteobacteria	A0A3S0W3N5	432	690.3	48.8% / 5e-129	GCF_003990185.1	29	309143	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Vreelandella populi	Halomonadaceae	Vreelandella	Gammaproteobacteria	A0A3S0YL35	432	697.0	49.8% / 1e-131	GCF_003990195.1	12	421827	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Vreelandella songnenensis	Halomonadaceae	Vreelandella	Gammaproteobacteria	PRY66827.1	425	713.3	50.7% / 1e-125	GCF_003002925.1	34	302546	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella sulfidaeris	Halomonadaceae	Vreelandella	Gammaproteobacteria	A0A365TQ34	425	714.6	50.7% / 3e-130	GCF_003298795.1	49	242485	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Hydrocarboniclastica marina	Alteromonadaceae	Hydrocarboniclastica	Gammaproteobacteria	WP_136550273.1	433	650.7	54.6% / 5e-145	GCF_004851605.1	2	4138060	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Enterobacter sp. C2	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	UPI001CA4026B	413	547.1	45.5% / 5e-103				SF1	判定不能	未判定	no	未判定	判定不能（アセンブリなし）
+Enterobacter sp. ENT03	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	UPI001C46435F	421	716.0	49.9% / 2e-129	GCA_019218745.1	73	193177	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Enterobacter sp. MF024	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	UPI001106D3EF	404	578.6	46.9% / 2e-111	GCF_005843915.1	36	318255	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Enterobacter sp. PGRG2	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	UPI002ABEA093	421	734.2	51.2% / 3e-131	GCF_030291195.1	1	4411285	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Enterobacter sp. Sphag1F	Enterobacteriaceae	Enterobacter	Gammaproteobacteria	UPI0015CED8FE	425	650.5	46.5% / 8e-118	GCA_014193275.1	17	602965	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Kosakonia sp. 1610	Enterobacteriaceae	Kosakonia	Gammaproteobacteria	UPI003D1FFB87	421	680.3	50.9% / 6e-134	GCA_050435845.1	30	525528	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Kosakonia sp. CCTCC M2018092	Enterobacteriaceae	Kosakonia	Gammaproteobacteria	UPI000F60AB2E	421	683.6	50.5% / 8e-132	GCF_003864115.1	1	4789478	SF1	完全クラスター型	ほぼ完全クラスター型	yes	未判定	経路完備
+Kosakonia sp. HypNH10	Enterobacteriaceae	Kosakonia	Gammaproteobacteria	UPI0024499330	421	685.0	50.5% / 8e-132	GCA_029850615.1	23	647824	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Leclercia sp. 119287	Enterobacteriaceae	Leclercia	Gammaproteobacteria	UPI0012E1DA79	404	578.5	46.4% / 7e-110	GCF_009734485.1	1	4873875	SF1	crtX単独型	crtX単独型	yes	未判定	経路完備
+Leclercia sp. G3L	Enterobacteriaceae	Leclercia	Gammaproteobacteria	UPI001E437D44	405	585.2	46.2% / 3e-107	GCF_021117075.1	3	4828706	SF1	crtX単独型	判定不能	no	未判定	経路完備
+Leclercia sp. W6	Enterobacteriaceae	Leclercia	Gammaproteobacteria	UPI000DF25D04	404	587.3	47.1% / 4e-112	GCF_003336345.1	1	4945486	SF1	crtX単独型	crtX単独型	yes	未判定	経路完備
+Pseudescherichia sp. L3	Enterobacteriaceae	Pseudescherichia	Gammaproteobacteria	UPI002150150D	413	546.9	45.3% / 6e-103	GCA_024656065.1	10	2389350	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Superficieibacter sp. 1612_C1	Enterobacteriaceae	Superficieibacter	Gammaproteobacteria	UPI0018844944	429	675.0	47.2% / 3e-122	GCF_015234305.1	17	615571	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Superficieibacter sp. BNK-5	Enterobacteriaceae	Superficieibacter	Gammaproteobacteria	UPI0039BFED48	428	679.9	48.3% / 2e-122	GCF_047456055.1	1	4877264	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Superficieibacter sp. HKU1	Enterobacteriaceae	Superficieibacter	Gammaproteobacteria	UPI0023E1B4B2	428	678.7	48.0% / 2e-123	GCF_029319185.1	3	4870704	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Type-D symbiont	Enterobacteriaceae	未分類	Gammaproteobacteria	UPI00073E4759	423	617.4	45.6% / 1e-113	GCF_059731125.1	4	4376828	SF1	完全クラスター型	部分クラスター型	no	未判定	経路完備
+Erwinia artemisiae	Erwiniaceae	Erwinia	Gammaproteobacteria	WP_301250882.1	423	721.3	52.1% / 2e-135	GCF_051400835.1	27	512114	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia magellanica	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI003192E626	422	687.5	48.2% / 7e-126	GCA_039023495.1	23	947247	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia oleae	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI00055618D3	423	701.5	51.9% / 8e-128	GCF_000770305.1	185	50759	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia phyllosphaerae	Erwiniaceae	Erwinia	Gammaproteobacteria	WP_246759543.1	423	708.7	53.3% / 1e-139	GCF_019132875.1	34	413798	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia psychrophila	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI003195650A	425	719.9	51.4% / 2e-133	GCA_039023475.1	34	468406	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia sp. 9145	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI0005576F57	423	700.4	51.4% / 8e-127	GCF_000745075.1	1	4254300	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Erwinia sp. CGal63	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI003008B84D	423	714.1	52.2% / 9e-131	GCF_037026505.1	25	568874	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia sp. MMLR14_017	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI00299073AA	422	690.0	48.1% / 3e-126	GCA_033657285.1	23	378099	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia sp. S59	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI00190DBD75	423	628.7	46.9% / 1e-114	GCA_016625125.1	58	210063	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia sp. S63	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI00190ABBED	423	623.8	44.0% / 8e-109	GCA_016625195.1	62	255009	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia sp. STN24	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI0035224895	423	721.8	52.1% / 2e-135	GCA_041320675.1	40	508976	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Erwinia wuhanensis	Erwiniaceae	Erwinia	Gammaproteobacteria	UPI00264D58C2	423	722.6	52.4% / 1e-135	GCA_030484085.1	26	489674	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Mixta sp. BE291	Erwiniaceae	Mixta	Gammaproteobacteria	UPI002856F30A	421	703.8	50.9% / 8e-122	GCA_031457955.1	20	531715	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Mixta sp. Marseille-Q2659	Erwiniaceae	Mixta	Gammaproteobacteria	UPI0023B8C448	419	721.5	51.9% / 6e-135	GCF_940807255.1	71	126006	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Candidatus Pantoea bituminis	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_215848554.1	435	722.2	48.5% / 1e-110	GCF_018842675.1	5	4008183	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Candidatus Pantoea rara	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003EBBCF89	431	723.6	46.8% / 2e-116	GCF_051136265.1	3	3928191	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea alfalfae	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_222925828.1	431	722.7	46.0% / 4e-117	GCF_019880205.1	9	3973606	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea bangladeshensis	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_427105442.1	431	728.0	46.7% / 6e-118	GCF_062084274.1	4	3813138	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea citricola	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_161735409.1	431	727.0	46.0% / 3e-117	GCF_056678915.1	33	262827	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea folii	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_479403243.1	423	630.8	45.2% / 4e-114	GCF_056678875.1	47	197091	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea osteomyelitidis	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_397217452.1	427	720.1	53.6% / 2e-143	GCF_044342975.1	17	570836	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea phyllosphaerae	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003DA046F7	429	709.3	51.5% / 1e-129	GCA_051025595.1	39	244128	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea pleuroti	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_115758208.1	431	729.5	46.8% / 4e-120	GCF_014156615.1	37	473335	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea septica	Erwiniaceae	Pantoea	Gammaproteobacteria	WP_096074187.1	429	706.2	51.2% / 4e-129	GCF_902386985.1	6	4039592	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. 1B4	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001AA818F9	431	731.9	47.2% / 8e-118	GCA_016925765.1	6	4118251	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. 9140	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0005356198	431	725.4	46.6% / 3e-119	GCF_000745295.1	3	4167112	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. AG1095	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI000DA2479A	425	644.1	47.2% / 2e-119	GCF_003208415.1	25	359866	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Acro-807	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI00141A4B4B	425	641.9	47.8% / 1e-114	GCA_011752675.1	33	459904	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. Ap-870	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001419F053	425	651.0	46.7% / 2e-117	GCA_011752515.1	40	460846	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. B270	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001BFF1BC7	425	654.8	47.9% / 8e-122	GCA_018726825.1	5	3448974	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. BRR-3P	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0031F5A63A	425	647.0	46.7% / 1e-117	GCF_039621635.1	5	4241285	SF1	完全クラスター型	判定不能	no	未判定	経路完備
+Pantoea sp. CCBC3-3-1	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0011BDCB7B	416	648.5	50.7% / 5e-120	GCF_007981265.1	4	5008525	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Cy-640	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0014198431	425	657.9	47.9% / 6e-122	GCA_011752635.1	34	478141	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. DY-15	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001C97D936	425	645.7	47.4% / 3e-121	GCA_019795935.1	21	584542	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. DY-17	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001C96F209	425	643.4	46.5% / 5e-118	GCA_019795975.1	15	843149	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. DY-5	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001C94F2C7	425	647.0	47.6% / 3e-122	GCA_019795955.1	27	578584	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. EA-12	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0024B60056	423	621.5	45.9% / 4e-114	GCA_030053355.1	45	310796	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. EABMAA-21	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0024B567E0	423	627.2	45.7% / 1e-112	GCA_030053335.1	55	255343	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. EEL5	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003CF3D081	431	732.4	48.1% / 3e-129	GCA_049892805.1	21	578848	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. EKM10T	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI00142D7992	431	728.4	46.8% / 1e-118	GCF_011800685.1	48	387357	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. FN0302	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003CF7D8CE	421	715.4	50.4% / 2e-125	GCA_050113775.1	14	2260127	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. FN0305	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003CF16C4E	421	715.5	50.8% / 1e-125	GCA_050113845.1	26	439991	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. FN0307	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003CE7431E	421	716.1	50.8% / 5e-127	GCA_050113815.1	11	625342	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. FN060301	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003D16F193	425	717.0	50.7% / 1e-132	GCF_050410775.1	1	4165734	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pantoea sp. GL120224-02	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI000BC57199	423	631.3	45.9% / 2e-113	GCF_900215395.1	27	410249	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. GM01	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0002711E06	425	649.4	47.4% / 2e-121	GCF_000282675.1	102	91591	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. GbtcB22	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001C2F2F36	425	647.1	47.4% / 2e-120	GCF_019091025.1	1131	606720	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Haah2121	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI002FFF3558	431	729.8	47.1% / 4e-117	GCF_036961635.1	41	433976	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. JK	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0022378591	425	645.7	46.2% / 7e-117	GCA_026130245.1	25	396129	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. JV6	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI00221E5079	431	731.9	46.8% / 4e-119	GCA_025910055.1	39	462721	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. LMR881	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0022AEE43B	431	718.4	47.4% / 2e-114	GCA_027157825.1	7	3800158	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Lij88	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0024B9AB4A	431	730.8	46.8% / 2e-121	GCF_030062155.1	3	3943517	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Lu_F5_004	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003EB9BDC3	431	731.1	46.8% / 4e-119	GCF_051136245.1	3	4091553	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. MBD-2R	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0031833A0D	416	648.1	50.7% / 2e-120	GCF_039134845.1	1	4673651	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pantoea sp. M_9	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0012327098	425	643.4	46.8% / 4e-114	GCF_008631385.1	28	239156	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. NSTU24	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003CFF70A5	431	728.0	46.7% / 1e-117	GCA_050157905.1	3	3812991	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. OVA07A	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001CBCC99A	431	730.6	46.8% / 6e-119	GCF_019969975.1	39	551595	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. PNT01	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI00177D3271	431	728.8	46.8% / 4e-115	GCA_014852315.1	42	554697	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. PNT03	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0017817426	425	643.8	47.2% / 6e-120	GCA_014852515.1	37	813438	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. R102	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0010A7A19E	425	653.5	47.9% / 6e-121	GCF_004916815.1	313	23723	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備（断片確認を含む）
+Pantoea sp. R13S299	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI003AEE1D9C	431	731.1	46.1% / 1e-115	GCA_048515925.1	13	757820	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. RG18	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0022208E78	431	729.0	46.8% / 3e-118	GCA_025910075.1	44	403043	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. RIT413	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI000D360B98	425	640.9	46.8% / 2e-114	GCF_003057675.1	35	395048	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. S18	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI002B21A57B	425	647.4	46.1% / 4e-116	GCF_045689705.1	3	4294637	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. S61	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001909CAAA	423	625.5	46.6% / 4e-113	GCA_016625145.1	83	236021	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. SIMBA_079	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0026F13085	425	643.4	46.6% / 6e-118	GCF_046940275.1	1059	216903	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Pantoea sp. SOD02	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI002156F8ED	425	649.2	45.8% / 1e-115	GCF_024707505.1	2	4227027	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. SS70	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0024530C5F	425	644.7	46.2% / 2e-116	GCF_029866845.1	4	4223253	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. Seng	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001322DC64	423	630.2	46.2% / 5e-114	GCA_009829935.1	49	203102	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. Taur	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001354268B	423	630.9	45.2% / 4e-113	GCA_009830025.1	70	232705	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. WEP	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0035690E5A	425	651.3	47.4% / 2e-120	GCF_041678305.1	2	4111630	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. X85	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0024135337	425	647.0	46.2% / 1e-116	GCF_029623675.1	2	4217669	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. XY16	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0021A85797	431	726.8	46.0% / 5e-117	GCA_025153065.1	28	314224	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pantoea sp. paga	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI00117D0A5A	431	731.2	46.8% / 2e-116	GCF_007558755.1	52	580527	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pantoea sp. sgz302252	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI0036D25F8B	423	717.7	52.4% / 2e-135	GCF_042610525.1	44	414434	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+[Erwinia] mediterraneensis	Erwiniaceae	Pantoea	Gammaproteobacteria	UPI001030D0A2	427	695.2	52.7% / 1e-137	GCF_900604315.1	4	3872156	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Rosenbergiella collisarenosi	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	WP_071432229.1	423	616.8	45.4% / 5e-120	GCF_018494085.1	50	317856	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Rosenbergiella epipactidis	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	UPI0006647A84	426	619.2	44.1% / 2e-113	GCA_001078095.1	757	7971	SF1	完全クラスター型	完全クラスター型	no	未判定	経路完備
+Rosenbergiella metrosideri	Erwiniaceae	Rosenbergiella	Gammaproteobacteria	WP_241646143.1	426	618.0	44.8% / 2e-115	GCF_022602565.1	164	169123	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Rouxiella sp. T17	Yersiniaceae	Rouxiella	Gammaproteobacteria	UPI002FC81E3A	425	709.7	49.8% / 2e-132	GCF_036663475.1	42	243229	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudoxanthomonas composti	Lysobacteraceae	Pseudoxanthomonas	Gammaproteobacteria	WP_129472336.1	424	567.3	50.4% / 7e-126	GCF_004122095.1	25	409705	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stenotrophomonas lacuserhaii	Lysobacteraceae	Stenotrophomonas	Gammaproteobacteria	WP_191768544.1	426	591.1	51.5% / 9e-134	GCF_014836545.1	36	166192	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Billgrantia hypersalina	Halomonadaceae	Billgrantia	Gammaproteobacteria	WP_445212332.1	419	642.7	53.0% / 9e-134	GCF_052584175.1	21	356546	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Billgrantia lactosivorans	Halomonadaceae	Billgrantia	Gammaproteobacteria	WP_111413571.1	428	629.7	51.9% / 1e-126	GCF_003254665.1	47	446414	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Billgrantia sp. C5P2	Halomonadaceae	Billgrantia	Gammaproteobacteria	UPI003DA52A11	419	646.4	52.2% / 7e-132	GCF_051062895.2	1	4762915	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Halomonas cerina	Halomonadaceae	Halomonas	Gammaproteobacteria	WP_183325278.1	434	640.9	53.2% / 1e-129	GCF_014192215.1	53	193435	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas shantousis	Halomonadaceae	Halomonas	Gammaproteobacteria	WP_459866948.1	431	646.5	53.3% / 3e-135	GCF_054654615.1	2	3917584	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas sp. 707D4	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI0020A10DE2	408	613.8	50.0% / 3e-119	GCA_024158685.1	764	6372	SF1	判定不能	判定不能	no	未判定	経路完備
+Halomonas sp. 707D7	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI00209C7363	429	636.4	49.4% / 8e-120	GCA_024158715.1	354	18041	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas sp. GD1P12	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI0021E36321	430	643.4	47.8% / 4e-117	GCF_025725645.1	1	3779310	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Halomonas sp. HMF6819	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI003793FA94	430	648.3	50.4% / 1e-118	GCA_044335525.1	27	864863	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas sp. HNIBRBA4712	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI0037457B04	430	648.0	52.6% / 1e-121	GCA_043558675.1	40	484188	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halomonas sp. PAMB 3232	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI0028988034	430	642.3	47.5% / 4e-116	GCF_031954225.1	1	3696834	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Halomonas sp. PAMB 3264	Halomonadaceae	Halomonas	Gammaproteobacteria	UPI00289E4373	430	640.7	47.5% / 5e-116	GCF_031954245.1	1	3734192	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Litchfieldella xinjiangensis	Halomonadaceae	Litchfieldella	Gammaproteobacteria	WP_043529730.1	424	633.7	54.0% / 3e-143	GCF_000759345.1	9	1036292	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Phytohalomonas tamaricis	Halomonadaceae	Phytohalomonas	Gammaproteobacteria	WP_106476893.1	431	584.9	46.7% / 8e-119	GCF_003012345.1	24	639256	SF1	crtX単独型	crtX単独型	no	未判定	経路完備
+Pistricoccus aurantiacus	Halomonadaceae	Pistricoccus	Gammaproteobacteria	WP_147182764.1	434	661.2	54.1% / 1e-141	GCF_007954585.1	1	3781193	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Salinicola aestuarinus	Halomonadaceae	Salinicola	Gammaproteobacteria	WP_110687723.1	455	665.8	51.1% / 2e-136	GCF_003206645.1	33	480424	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Salinicola avicenniae	Halomonadaceae	Salinicola	Gammaproteobacteria	WP_251979126.1	431	593.3	50.9% / 2e-119	GCF_023736115.1	11	616878	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Salinicola halophilus	Halomonadaceae	Salinicola	Gammaproteobacteria	WP_110669151.1	463	676.3	51.8% / 9e-142	GCF_003206155.1	14	659543	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Salinicola rhizosphaerae	Halomonadaceae	Salinicola	Gammaproteobacteria	WP_189446108.1	434	633.7	53.6% / 2e-140	GCF_014652715.1	25	568438	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Salinicola salarius	Halomonadaceae	Salinicola	Gammaproteobacteria	WP_110635334.1	425	685.6	52.7% / 1e-135	GCF_003206135.1	40	232782	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella halophytica	Halomonadaceae	Vreelandella	Gammaproteobacteria	WP_447957190.1	430	648.5	47.7% / 6e-114	GCF_968193635.1	1	3860807	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Vreelandella mediterranea	Halomonadaceae	Vreelandella	Gammaproteobacteria	WP_447527792.1	430	648.3	47.5% / 5e-117	GCF_970647075.1	2	3721309	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella xerophytica	Halomonadaceae	Vreelandella	Gammaproteobacteria	WP_447555309.1	430	656.0	48.0% / 2e-123	GCF_968048975.1	1	3785665	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Vreelandella zhanjiangensis	Halomonadaceae	Vreelandella	Gammaproteobacteria	UPI00035E2162	426	708.4	52.7% / 1e-134	GCF_000377665.1	16	383086	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Vreelandella zhuhanensis	Halomonadaceae	Vreelandella	Gammaproteobacteria	WP_160418965.1	434	633.3	52.4% / 4e-129	GCF_009793355.1	23	349321	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Azorhizophilus paspali	Pseudomonadaceae	Azorhizophilus	Gammaproteobacteria	WP_376948816.1	427	620.2	49.9% / 8e-125	GCF_043587585.2	2	4651599	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Azotobacter salinestris	Pseudomonadaceae	Azotobacter	Gammaproteobacteria	WP_152389290.1	427	621.5	50.8% / 2e-124	GCF_009363155.1	3	4929889	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Halopseudomonas pertucinogena	Pseudomonadaceae	Halopseudomonas	Gammaproteobacteria	WP_188636791.1	428	667.9	52.8% / 3e-144	GCF_014646575.1	24	582132	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Phytopseudomonas seleniipraecipitans	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	WP_092369422.1	423	712.9	59.5% / 1e-170	GCF_900102335.1	18	402243	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas flavescens	Pseudomonadaceae	Phytopseudomonas	Gammaproteobacteria	WP_084303261.1	423	707.1	59.0% / 9e-169	GCF_002091575.1	63	207323	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas aestiva	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_133859454.1	431	506.5	44.6% / 3e-91	GCF_039908605.1	1	4982159	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas algeriensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_420763614.1	432	675.1	55.2% / 7e-158	GCF_048847255.1	37	313618	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas artemisiae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_483831416.1	427	653.6	52.8% / 6e-137	GCF_057128685.1	42	206099	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas asturiensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00090EE798	426	685.9	56.3% / 2e-165	GCF_900143095.1	42	320220	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas asuensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_188865775.1	425	601.7	50.0% / 1e-125	GCF_014646755.1	108	462293	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas azadiae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_169375018.1	424	686.1	55.2% / 1e-160	GCF_019145355.1	3	3611432	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas benzopyrenica	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_338546534.1	422	510.3	43.6% / 7e-94	GCF_036884265.1	1	5060308	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas bohemica	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_110951263.1	424	679.0	55.2% / 9e-165	GCF_002934685.1	121	149954	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas boreofloridensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_304485336.1	428	579.4	59.1% / 3e-167	GCF_030580795.1	49	312910	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas californiensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_231654335.1	426	684.4	55.8% / 4e-160	GCF_021147775.1	147	169570	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas cistanchae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_458984085.1	428	663.8	53.4% / 1e-137	GCF_054483635.1	11	670341	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas duriflava	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_145143001.1	430	575.1	49.2% / 2e-114	GCF_007830155.1	65	274898	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas flavocrustae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_280307006.1	431	506.7	44.4% / 3e-90	GCF_029872515.1	24	390692	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas gebzensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_322463695.1	420	635.5	63.0% / 0.0	GCF_034427815.1	60	403420	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas japonica	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0015E3F3E2	427	669.4	55.0% / 1e-145	GCA_013522925.1	60	322747	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pseudomonas maioricensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_243247522.1	424	652.1	54.6% / 4e-160	GCF_022790535.1	41	305570	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas massiliensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0005916C79	427	665.4	54.1% / 8e-134	GCF_000826105.1	7	1010626	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas nanhaiensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001CC0A2A2	428	660.3	52.8% / 7e-145	GCF_020025155.1	1	3653147	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas ovata	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_109513608.1	425	690.2	57.3% / 4e-167	GCF_003131185.1	72	214983	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas petrae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_237253163.1	424	673.7	54.7% / 4e-161	GCF_021728295.1	36	400414	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas phoenicis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_413047528.1	420	651.6	63.2% / 8e-180	GCF_047302395.1	1	4879390	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas profundi	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0012392E1C	428	667.4	53.2% / 1e-144	GCF_008638305.1	56	278124	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas rhizoryzae	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_058787330.1	422	512.6	45.4% / 7e-91	GCF_005250615.1	45	368693	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas saliphila	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00123C0106	428	658.3	52.9% / 5e-144	GCF_008638345.1	59	223600	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas saudimassiliensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0004ED7C47	428	665.8	53.9% / 7e-144	GCA_000945315.1	3	3338867	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pseudomonas saudiphocaensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_037023996.1	427	583.9	49.4% / 1e-121	GCF_000756775.1	1	3673759	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas shirazensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_447734321.1	428	678.9	64.7% / 0.0	GCF_976997645.1	1	5244918	SF1	ほぼ完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas songnenensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_122097853.1	428	611.1	51.7% / 6e-129	GCF_003696315.1	25	779547	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. AG1028	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0011AD80E1	423	714.8	60.6% / 6e-175	GCF_007993955.1	28	384898	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 13602	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00177FDAF9	424	704.4	56.9% / 1e-168	GCA_014842725.1	25	519163	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 13710	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0017864471	424	703.1	56.9% / 2e-168	GCA_014842235.1	35	515861	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 13719	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00177E8734	424	702.9	55.5% / 3e-166	GCA_014842095.1	32	936460	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 13727	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00178610C2	424	701.1	56.2% / 4e-167	GCA_014841915.1	17	671980	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 8758	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001780608E	424	704.9	57.1% / 4e-169	GCA_014841725.1	23	519787	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CFBP 8771	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0017866B6D	424	700.9	56.4% / 8e-168	GCA_014841695.1	32	514081	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. CNPSo 3701	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI002363A220	423	713.1	59.7% / 2e-175	GCA_028674975.1	39	650953	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. DC3200b2	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI003CF47F9F	427	669.6	54.6% / 3e-135	GCF_049895785.1	23	729743	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. G34	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00280820F8	423	718.2	59.2% / 8e-170	GCA_031119625.1	30	353980	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. KNUC1026	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001F2C1AAE	424	703.5	53.9% / 3e-141	GCF_021650705.1	1	5221221	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas sp. ME-P-057	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI002553C297	424	672.9	55.0% / 2e-159				SF1	判定不能	未判定	no	未判定	判定不能（アセンブリなし）
+Pseudomonas sp. MGal98	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0032EC7F74	423	717.0	59.0% / 1e-169	GCA_040225695.1	19	433944	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. MM211	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001CEE01D0	422	705.7	58.8% / 2e-169	GCF_020386635.1	1	5281862	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas sp. OIL-1	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0013A76C38	428	669.6	53.4% / 4e-145	GCF_010669185.1	1	4226320	SF1	完全クラスター型	ほぼ完全クラスター型	yes	未判定	経路完備
+Pseudomonas sp. PDM11	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0017877B04	423	711.4	59.9% / 8e-175	GCA_014851505.1	26	464927	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. PDM12	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00178452C0	423	717.8	59.0% / 6e-171	GCA_014852485.1	26	1756060	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. PS01301	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI00249A0014	424	699.9	55.2% / 3e-160	GCF_029960215.1	167	92351	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. PvP001	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI003392E57E	424	701.2	55.2% / 1e-162	GCA_040546375.1	1	4849397	SF1	完全クラスター型	Akiakane型（crtZ分離）	yes	未判定	経路完備
+Pseudomonas sp. RIT-PI-S	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0021DAB178	427	663.3	54.3% / 2e-130	GCF_025642975.1	50	260801	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas sp. S36	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001913F821	425	625.1	72.2% / 0.0	GCA_016647875.1	138	91183	SF1	完全クラスター型	ほぼ完全クラスター型	no	未判定	経路完備
+Pseudomonas sp. URMO17WK12:I4	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI0004BA3714	423	713.2	59.4% / 3e-175				SF1	判定不能	未判定	no	未判定	判定不能（アセンブリなし）
+Pseudomonas sp. sia0905	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	UPI001C46B225	423	714.3	59.9% / 2e-176	GCA_019219245.1	25	951598	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas urmiensis	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_186553249.1	424	658.4	63.4% / 0.0	GCF_014268815.2	9	5577211	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas marianensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_243604121.1	429	586.5	50.1% / 8e-121	GCF_022810315.1	103	367017	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas nosocomialis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_138406892.1	429	614.3	51.8% / 4e-132	GCF_005876855.1	86	107156	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas tarimensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_386360964.1	428	625.3	55.1% / 7e-146	GCF_042648805.1	36	331807	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas tianxiuensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_448258904.1	429	592.6	51.1% / 5e-125	GCF_053470365.1	36	243481	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas urumqiensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_120994739.1	429	589.7	51.9% / 1e-121	GCF_003640395.1	18	507659	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Stutzerimonas zhaodongensis	Pseudomonadaceae	Stutzerimonas	Gammaproteobacteria	WP_122163577.1	429	580.5	50.4% / 2e-116	GCF_003696365.1	27	1235615	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+gamma proteobacterium	未分類	未分類	Gammaproteobacteria	WP_058776106.1	425	654.1	46.7% / 1e-117	GCF_059730845.1	3	4252125	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas capeferrum	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_181131912.1	426		59.5% / 0.0	GCF_013523055.1	95	216552	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Pseudomonas plecoglossicida	Pseudomonadaceae	Pseudomonas	Gammaproteobacteria	WP_181107112.1	428		65.2% / 0.0	GCF_013522855.1	86	191778	SF1	完全クラスター型	Akiakane型（crtZ分離）	no	未判定	経路完備
+Chthonobacter rhizosphaerae	Pleomorphomonadaceae	Chthonobacter	Alphaproteobacteria	WP_210272665.1	424	501.5	45.2% / GCF_013839525.1	GCF_013839525.1	37	400700	SF1	完全クラスター型		no	未判定	経路完備
